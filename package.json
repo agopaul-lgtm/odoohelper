@@ -1,0 +1,50 @@
+{
+  "name": "rsl-odoo-academy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "tsx watch server/src/index.ts",
+    "dev:web": "vite web",
+    "build": "vite build web && tsc -p tsconfig.server.json",
+    "start": "node dist/index.js",
+    "migrate": "tsx server/src/migrate.ts",
+    "migrate:prod": "node dist/migrate.js",
+    "seed": "tsx server/src/seed.ts",
+    "import": "tsx server/src/import-cli.ts",
+    "import:prod": "node dist/import-cli.js",
+    "typecheck": "tsc -p tsconfig.server.json --noEmit && tsc -p tsconfig.test.json && tsc -p web/tsconfig.json",
+    "test": "tsx --test --test-concurrency=1 server/test/*.test.ts"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.24.0",
+    "@fastify/cookie": "^11.1.6",
+    "@fastify/helmet": "^13.2.1",
+    "@fastify/rate-limit": "^11.3.1",
+    "@fastify/static": "^11.0.0",
+    "csv-parse": "^7.0.3",
+    "dotenv": "^18.0.10",
+    "fastify": "^5.12.10",
+    "openid-client": "^6.9.1",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "jose": "^6.3.1",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.5"
+  }
+}

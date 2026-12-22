@@ -1,0 +1,68 @@
+{
+  "items": [
+    {
+      "code": "SAMPLE-Q-1",
+      "course_code": "SAMPLE-CRM",
+      "assessment_code": "SAMPLE-A-CRM",
+      "assessment_title": "SAMPLE: CRM check",
+      "prompt": "What shows the stage an opportunity has reached?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Its column in the pipeline"
+        },
+        {
+          "id": "B",
+          "text": "The invoice number"
+        },
+        {
+          "id": "C",
+          "text": "The user's password"
+        }
+      ],
+      "correct_option": "A",
+      "explanation": "Pipeline columns represent stages.",
+      "position": 1
+    },
+    {
+      "code": "SAMPLE-Q-2",
+      "course_code": "SAMPLE-CRM",
+      "assessment_code": "SAMPLE-A-CRM",
+      "assessment_title": "SAMPLE: CRM check",
+      "prompt": "Where should practical exercises be performed?",
+      "options": [
+        {
+          "id": "A",
+          "text": "In production"
+        },
+        {
+          "id": "B",
+          "text": "In a training database"
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Training data must not affect real records.",
+      "position": 2
+    },
+    {
+      "code": "SAMPLE-Q-3",
+      "course_code": "SAMPLE-ACC",
+      "assessment_code": "SAMPLE-A-ACC",
+      "assessment_title": "SAMPLE: Invoice check",
+      "prompt": "Which action posts a draft invoice?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Preview"
+        },
+        {
+          "id": "B",
+          "text": "Confirm"
+        }
+      ],
+      "correct_option": "B",
+      "explanation": "Confirm posts the invoice.",
+      "position": 1
+    }
+  ]
+}

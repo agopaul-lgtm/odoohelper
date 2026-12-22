@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "course_code": "SAMPLE-CRM",
+      "group_code": "TG02",
+      "sequence": 1,
+      "due_date": "2027-02-15"
+    },
+    {
+      "course_code": "SAMPLE-ACC",
+      "group_code": "TG06",
+      "sequence": 1,
+      "due_date": "2027-02-15"
+    }
+  ]
+}

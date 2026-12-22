@@ -1,0 +1,5679 @@
+{
+ "items": [
+  {
+   "code": "VID-GEN-001",
+   "title": "Odoo FULL Beginners Tutorial 2026 (Brockbank Consulting, third party)",
+   "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+   "duration_seconds": 5525,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 12,
+     "label": "Plans and pricing"
+    },
+    {
+     "seconds": 65,
+     "label": "Odoo explained"
+    },
+    {
+     "seconds": 129,
+     "label": "Apps view UI"
+    },
+    {
+     "seconds": 306,
+     "label": "Apps UI"
+    },
+    {
+     "seconds": 921,
+     "label": "Records view UI"
+    },
+    {
+     "seconds": 1200,
+     "label": "Record view UI"
+    },
+    {
+     "seconds": 1899,
+     "label": "Demonstration"
+    },
+    {
+     "seconds": 2900,
+     "label": "Email Marketing"
+    },
+    {
+     "seconds": 2999,
+     "label": "SMS Marketing"
+    },
+    {
+     "seconds": 3058,
+     "label": "Survey"
+    },
+    {
+     "seconds": 3102,
+     "label": "Social Marketing"
+    },
+    {
+     "seconds": 3155,
+     "label": "CRM"
+    },
+    {
+     "seconds": 3233,
+     "label": "Sales"
+    },
+    {
+     "seconds": 3315,
+     "label": "POS and Restaurant"
+    },
+    {
+     "seconds": 3388,
+     "label": "Subscriptions"
+    },
+    {
+     "seconds": 3462,
+     "label": "Rentals"
+    },
+    {
+     "seconds": 3536,
+     "label": "Projects"
+    },
+    {
+     "seconds": 3662,
+     "label": "Timesheets"
+    },
+    {
+     "seconds": 3719,
+     "label": "Planning and FSM"
+    },
+    {
+     "seconds": 3855,
+     "label": "Helpdesk"
+    },
+    {
+     "seconds": 3929,
+     "label": "Appointments"
+    },
+    {
+     "seconds": 3979,
+     "label": "Accounting"
+    },
+    {
+     "seconds": 4093,
+     "label": "Sign"
+    },
+    {
+     "seconds": 4205,
+     "label": "Inventory"
+    },
+    {
+     "seconds": 4320,
+     "label": "Manufacturing"
+    },
+    {
+     "seconds": 4591,
+     "label": "Purchase"
+    },
+    {
+     "seconds": 4760,
+     "label": "Employees"
+    },
+    {
+     "seconds": 4854,
+     "label": "Payroll"
+    },
+    {
+     "seconds": 4948,
+     "label": "Website"
+    },
+    {
+     "seconds": 5005,
+     "label": "Settings and configuration"
+    },
+    {
+     "seconds": 5102,
+     "label": "AI"
+    },
+    {
+     "seconds": 5164,
+     "label": "Automations"
+    },
+    {
+     "seconds": 5306,
+     "label": "Mobile app"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-001",
+   "title": "Getting started",
+   "url": "https://www.youtube.com/watch?v=CZOXYz73gZM",
+   "duration_seconds": 438,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 47,
+     "label": "Settings and fiscal localizations"
+    },
+    {
+     "seconds": 121,
+     "label": "Dashboard, Customers, Vendors menus"
+    },
+    {
+     "seconds": 191,
+     "label": "Accounting basics"
+    },
+    {
+     "seconds": 322,
+     "label": "Accounting, Review, Reporting, Configuration menus"
+    },
+    {
+     "seconds": 424,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-002",
+   "title": "Chart of accounts",
+   "url": "https://www.youtube.com/watch?v=XjQZDubLzJA",
+   "duration_seconds": 343,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 90,
+     "label": "Chart of accounts"
+    },
+    {
+     "seconds": 143,
+     "label": "Accounts"
+    },
+    {
+     "seconds": 234,
+     "label": "Account description"
+    },
+    {
+     "seconds": 321,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-003",
+   "title": "Update your chart of accounts",
+   "url": "https://www.youtube.com/watch?v=p-PKOa7XHL8",
+   "duration_seconds": 273,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-004",
+   "title": "Import an opening balance",
+   "url": "https://www.youtube.com/watch?v=VEmb4DrI_Pw",
+   "duration_seconds": 619,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-005",
+   "title": "Issue a customer invoice",
+   "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+   "duration_seconds": 324,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 27,
+     "label": "Invoice creation"
+    },
+    {
+     "seconds": 147,
+     "label": "Journal items tab"
+    },
+    {
+     "seconds": 173,
+     "label": "Confirmation and sending"
+    },
+    {
+     "seconds": 230,
+     "label": "Invoice list view"
+    },
+    {
+     "seconds": 270,
+     "label": "To review by accountant"
+    },
+    {
+     "seconds": 312,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-006",
+   "title": "Customer invoice from sales order",
+   "url": "https://www.youtube.com/watch?v=14AIEJ_B7rA",
+   "duration_seconds": 277,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-007",
+   "title": "Issue a credit note",
+   "url": "https://www.youtube.com/watch?v=TEYLpHVcbdY",
+   "duration_seconds": 292,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-008",
+   "title": "Register a vendor bill",
+   "url": "https://www.youtube.com/watch?v=5NVXNP19fCQ",
+   "duration_seconds": 272,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-009",
+   "title": "Vendor bill digitization",
+   "url": "https://www.youtube.com/watch?v=--wsuIKjPjY",
+   "duration_seconds": 300,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-010",
+   "title": "Payment terms and terms and conditions",
+   "url": "https://www.youtube.com/watch?v=GzPRSxlYNQw",
+   "duration_seconds": 362,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-011",
+   "title": "Payments and outstanding accounts",
+   "url": "https://www.youtube.com/watch?v=Xl_TkVccuxs",
+   "duration_seconds": 609,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Payment statuses"
+    },
+    {
+     "seconds": 45,
+     "label": "Outstanding accounts"
+    },
+    {
+     "seconds": 105,
+     "label": "Bank journal configuration"
+    },
+    {
+     "seconds": 150,
+     "label": "Register multiple payments"
+    },
+    {
+     "seconds": 237,
+     "label": "Register single payments from invoice or bill"
+    },
+    {
+     "seconds": 302,
+     "label": "Register single payments manually"
+    },
+    {
+     "seconds": 441,
+     "label": "No bank reconciliation"
+    },
+    {
+     "seconds": 530,
+     "label": "Summary"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-012",
+   "title": "Online payments",
+   "url": "https://www.youtube.com/watch?v=WpfLINarbVE",
+   "duration_seconds": 285,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-013",
+   "title": "Cash discounts",
+   "url": "https://www.youtube.com/watch?v=kQGs985Kmes",
+   "duration_seconds": 351,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-014",
+   "title": "Bank configuration",
+   "url": "https://www.youtube.com/watch?v=tVhhXw-VnGE",
+   "duration_seconds": 363,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-015",
+   "title": "Bank transactions and synchronization",
+   "url": "https://www.youtube.com/watch?v=97Skkg-wjwQ",
+   "duration_seconds": 446,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 42,
+     "label": "Transaction overview and chatter"
+    },
+    {
+     "seconds": 130,
+     "label": "Bank statements"
+    },
+    {
+     "seconds": 199,
+     "label": "Bank journal synchronization"
+    },
+    {
+     "seconds": 280,
+     "label": "Statement import"
+    },
+    {
+     "seconds": 367,
+     "label": "Manual creation, editing, deleting"
+    },
+    {
+     "seconds": 430,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-016",
+   "title": "Bank reconciliation",
+   "url": "https://www.youtube.com/watch?v=P8EItiKqm5k",
+   "duration_seconds": 468,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 31,
+     "label": "Transaction journal entries"
+    },
+    {
+     "seconds": 115,
+     "label": "Transaction overview"
+    },
+    {
+     "seconds": 214,
+     "label": "Reconciliation examples"
+    },
+    {
+     "seconds": 410,
+     "label": "Edit and unreconcile"
+    },
+    {
+     "seconds": 451,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-017",
+   "title": "Bank reconciliation models",
+   "url": "https://www.youtube.com/watch?v=U43jzqotC9Y",
+   "duration_seconds": 438,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 40,
+     "label": "Model overview"
+    },
+    {
+     "seconds": 116,
+     "label": "Model form view"
+    },
+    {
+     "seconds": 257,
+     "label": "Model use"
+    },
+    {
+     "seconds": 344,
+     "label": "Automatic model creation"
+    },
+    {
+     "seconds": 423,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-018",
+   "title": "SEPA credit transfer",
+   "url": "https://www.youtube.com/watch?v=n_T0dnPz4Fg",
+   "duration_seconds": 266,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-019",
+   "title": "SEPA direct debit",
+   "url": "https://www.youtube.com/watch?v=aEJqDP-B7EE",
+   "duration_seconds": 241,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-020",
+   "title": "Taxes and VAT",
+   "url": "https://www.youtube.com/watch?v=Pk5D_40CW80",
+   "duration_seconds": 373,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-021",
+   "title": "Customer payment follow-up",
+   "url": "https://www.youtube.com/watch?v=WgtcfHFvIZo",
+   "duration_seconds": 317,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 46,
+     "label": "Follow-up levels"
+    },
+    {
+     "seconds": 134,
+     "label": "Invoice follow-ups"
+    },
+    {
+     "seconds": 163,
+     "label": "Follow-ups for one customer"
+    },
+    {
+     "seconds": 274,
+     "label": "Follow-ups for all customers due"
+    },
+    {
+     "seconds": 306,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-022",
+   "title": "Cash basis",
+   "url": "https://www.youtube.com/watch?v=hEgG4ExZt70",
+   "duration_seconds": 286,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-023",
+   "title": "Fiscal positions",
+   "url": "https://www.youtube.com/watch?v=gROf9hemmlo",
+   "duration_seconds": 335,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 53,
+     "label": "Tax mapping"
+    },
+    {
+     "seconds": 109,
+     "label": "Account mapping"
+    },
+    {
+     "seconds": 167,
+     "label": "Using fiscal positions"
+    },
+    {
+     "seconds": 318,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-024",
+   "title": "Tax report and return",
+   "url": "https://www.youtube.com/watch?v=fpFP7LeZjkg",
+   "duration_seconds": 645,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 97,
+     "label": "Tax return journal"
+    },
+    {
+     "seconds": 256,
+     "label": "Return checks review"
+    },
+    {
+     "seconds": 449,
+     "label": "Submit and pay"
+    },
+    {
+     "seconds": 591,
+     "label": "Tax lock date"
+    },
+    {
+     "seconds": 637,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-025",
+   "title": "Extra taxes (Invoicing)",
+   "url": "https://www.youtube.com/watch?v=JHXeK-FPQow",
+   "duration_seconds": 265,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-026",
+   "title": "Asset creation and management",
+   "url": "https://www.youtube.com/watch?v=y1-jDIwahyE",
+   "duration_seconds": 473,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-027",
+   "title": "Asset models and automation",
+   "url": "https://www.youtube.com/watch?v=kbTt8YiT5q0",
+   "duration_seconds": 314,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-028",
+   "title": "Expense and revenue recognition",
+   "url": "https://www.youtube.com/watch?v=7h27klDRjG8",
+   "duration_seconds": 337,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-029",
+   "title": "Analytic budgets",
+   "url": "https://www.youtube.com/watch?v=Rq0q4qPAE5U",
+   "duration_seconds": 514,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-030",
+   "title": "Analytic accounting",
+   "url": "https://www.youtube.com/watch?v=XXd5ZxPgOsM",
+   "duration_seconds": 434,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-031",
+   "title": "US tax compliance - Avatax",
+   "url": "https://www.youtube.com/watch?v=HLiuk0OwOuo",
+   "duration_seconds": 621,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-032",
+   "title": "Multi-company and branch management",
+   "url": "https://www.youtube.com/watch?v=5YieUrBCoMU",
+   "duration_seconds": 554,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-033",
+   "title": "Financial reports",
+   "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+   "duration_seconds": 711,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 17,
+     "label": "Reporting menu and filters"
+    },
+    {
+     "seconds": 161,
+     "label": "Financial budgets"
+    },
+    {
+     "seconds": 291,
+     "label": "More accounting reports"
+    },
+    {
+     "seconds": 332,
+     "label": "Download and save reports"
+    },
+    {
+     "seconds": 356,
+     "label": "Journal audit report"
+    },
+    {
+     "seconds": 457,
+     "label": "Audit report"
+    },
+    {
+     "seconds": 695,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-034",
+   "title": "Inventory valuation",
+   "url": "https://www.youtube.com/watch?v=_iWuppq7klY",
+   "duration_seconds": 430,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-035",
+   "title": "Inventory valuation (Continental)",
+   "url": "https://www.youtube.com/watch?v=rjyRpnp8hlI",
+   "duration_seconds": 350,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-036",
+   "title": "Inventory valuation (Anglo-Saxon)",
+   "url": "https://www.youtube.com/watch?v=WDxmu3tuoiw",
+   "duration_seconds": 463,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-037",
+   "title": "Multi-currency realized gains and losses",
+   "url": "https://www.youtube.com/watch?v=2FIHBXqq99k",
+   "duration_seconds": 525,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-038",
+   "title": "Multi-currency unrealized gains and losses",
+   "url": "https://www.youtube.com/watch?v=yxPUqt9TPMA",
+   "duration_seconds": 206,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-039",
+   "title": "Closing the fiscal year",
+   "url": "https://www.youtube.com/watch?v=_-ydqXCp4N8",
+   "duration_seconds": 661,
+   "timestamps": []
+  },
+  {
+   "code": "VID-ACC-040",
+   "title": "Configurez la facturation electronique (French)",
+   "url": "https://www.youtube.com/watch?v=A0i0FDZ6U8c",
+   "duration_seconds": 711,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 47,
+     "label": "Creer une base de donnees"
+    },
+    {
+     "seconds": 125,
+     "label": "Activer la facturation electronique"
+    },
+    {
+     "seconds": 231,
+     "label": "Verification d'identite"
+    },
+    {
+     "seconds": 303,
+     "label": "Signature de l'attestation"
+    },
+    {
+     "seconds": 356,
+     "label": "Finalisation de l'inscription"
+    },
+    {
+     "seconds": 389,
+     "label": "Creer une facture electronique"
+    },
+    {
+     "seconds": 520,
+     "label": "Envoyer une facture electronique"
+    },
+    {
+     "seconds": 584,
+     "label": "Recevoir une facture electronique"
+    },
+    {
+     "seconds": 622,
+     "label": "Envoyer l'e-reporting"
+    },
+    {
+     "seconds": 662,
+     "label": "Activer la base de donnees"
+    }
+   ]
+  },
+  {
+   "code": "VID-ACC-041",
+   "title": "Automate sales taxes in North America (Avalara)",
+   "url": "https://www.youtube.com/watch?v=TiIq161PVoY",
+   "duration_seconds": 1240,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-001",
+   "title": "Inventory basics: receive and store stock",
+   "url": "https://www.youtube.com/watch?v=0r575dWbkMk",
+   "duration_seconds": 576,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 36,
+     "label": "Configure product"
+    },
+    {
+     "seconds": 129,
+     "label": "Configure locations"
+    },
+    {
+     "seconds": 233,
+     "label": "Inventory dashboard"
+    },
+    {
+     "seconds": 275,
+     "label": "Receive and store products"
+    },
+    {
+     "seconds": 460,
+     "label": "Check and adjust stock levels"
+    },
+    {
+     "seconds": 550,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-002",
+   "title": "Warehouse operations overview",
+   "url": "https://www.youtube.com/watch?v=tO0cIpiFV8Q",
+   "duration_seconds": 563,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 75,
+     "label": "Dashboard overview"
+    },
+    {
+     "seconds": 159,
+     "label": "Operation type configuration"
+    },
+    {
+     "seconds": 303,
+     "label": "Lots and serial numbers"
+    },
+    {
+     "seconds": 358,
+     "label": "Locations, batch transfers, packages"
+    },
+    {
+     "seconds": 422,
+     "label": "Incoming and outgoing shipments"
+    },
+    {
+     "seconds": 473,
+     "label": "Routes"
+    },
+    {
+     "seconds": 540,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-003",
+   "title": "Inventory adjustments and cycle counts",
+   "url": "https://www.youtube.com/watch?v=vR4-iTmo1UI",
+   "duration_seconds": 493,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 74,
+     "label": "Manually adjust stock"
+    },
+    {
+     "seconds": 179,
+     "label": "Annual stock count"
+    },
+    {
+     "seconds": 218,
+     "label": "Perform inventory audit"
+    },
+    {
+     "seconds": 370,
+     "label": "Request a count"
+    },
+    {
+     "seconds": 405,
+     "label": "Cycle count setup"
+    },
+    {
+     "seconds": 478,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-004",
+   "title": "Manual reordering rules",
+   "url": "https://www.youtube.com/watch?v=deIREJ1FFj4",
+   "duration_seconds": 360,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 51,
+     "label": "Setup"
+    },
+    {
+     "seconds": 164,
+     "label": "Manual reordering rules"
+    },
+    {
+     "seconds": 210,
+     "label": "Show vendor lead times"
+    },
+    {
+     "seconds": 261,
+     "label": "Order to max"
+    },
+    {
+     "seconds": 291,
+     "label": "Review purchase orders"
+    },
+    {
+     "seconds": 337,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-005",
+   "title": "Automatic reordering rules",
+   "url": "https://www.youtube.com/watch?v=XEJZrCjoXaU",
+   "duration_seconds": 430,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 36,
+     "label": "Create reordering rule"
+    },
+    {
+     "seconds": 162,
+     "label": "Trigger via scheduler"
+    },
+    {
+     "seconds": 288,
+     "label": "Trigger via sales order"
+    },
+    {
+     "seconds": 409,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-006",
+   "title": "Working with perishable products (2023)",
+   "url": "https://www.youtube.com/watch?v=8zAlNcdg0ig",
+   "duration_seconds": 456,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 56,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 232,
+     "label": "Create purchase order"
+    },
+    {
+     "seconds": 358,
+     "label": "Create sales order"
+    },
+    {
+     "seconds": 441,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-007",
+   "title": "Push and pull rules",
+   "url": "https://www.youtube.com/watch?v=qkhDUezyZuc",
+   "duration_seconds": 464,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 112,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 174,
+     "label": "Push and pull rules"
+    },
+    {
+     "seconds": 232,
+     "label": "Configuring a route"
+    },
+    {
+     "seconds": 406,
+     "label": "Create a sales order"
+    },
+    {
+     "seconds": 437,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-008",
+   "title": "Closest location removal strategy",
+   "url": "https://www.youtube.com/watch?v=wrSIHzmHnZM",
+   "duration_seconds": 373,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 65,
+     "label": "Enable storage locations"
+    },
+    {
+     "seconds": 98,
+     "label": "Location names"
+    },
+    {
+     "seconds": 167,
+     "label": "Set closest location"
+    },
+    {
+     "seconds": 212,
+     "label": "Stock by location"
+    },
+    {
+     "seconds": 268,
+     "label": "Closest location flow"
+    },
+    {
+     "seconds": 351,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-009",
+   "title": "Least packages removal strategy",
+   "url": "https://www.youtube.com/watch?v=XAGgrZJO-ak",
+   "duration_seconds": 399,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 62,
+     "label": "Enable packages"
+    },
+    {
+     "seconds": 120,
+     "label": "Check packages and on-hand stock"
+    },
+    {
+     "seconds": 173,
+     "label": "Set removal strategy"
+    },
+    {
+     "seconds": 211,
+     "label": "Least packages flow"
+    },
+    {
+     "seconds": 273,
+     "label": "Partial packages flow"
+    },
+    {
+     "seconds": 365,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-010",
+   "title": "FEFO removal strategy",
+   "url": "https://www.youtube.com/watch?v=PnE5JOPIi7E",
+   "duration_seconds": 376,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 63,
+     "label": "Lots and expiration dates"
+    },
+    {
+     "seconds": 100,
+     "label": "Configure product"
+    },
+    {
+     "seconds": 165,
+     "label": "Check expiration with lots"
+    },
+    {
+     "seconds": 244,
+     "label": "Removal strategy on category"
+    },
+    {
+     "seconds": 316,
+     "label": "FEFO flow"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-011",
+   "title": "Packaging (2024)",
+   "url": "https://www.youtube.com/watch?v=V17k5KdzB7c",
+   "duration_seconds": 406,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 49,
+     "label": "Enable packagings"
+    },
+    {
+     "seconds": 77,
+     "label": "Create packaging"
+    },
+    {
+     "seconds": 170,
+     "label": "All packaging"
+    },
+    {
+     "seconds": 194,
+     "label": "Sales flow"
+    },
+    {
+     "seconds": 270,
+     "label": "Purchases"
+    },
+    {
+     "seconds": 321,
+     "label": "Receipts"
+    },
+    {
+     "seconds": 388,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-012",
+   "title": "2-step receipt",
+   "url": "https://www.youtube.com/watch?v=6AJHG7irp-w",
+   "duration_seconds": 470,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 46,
+     "label": "Setup"
+    },
+    {
+     "seconds": 119,
+     "label": "Locations"
+    },
+    {
+     "seconds": 145,
+     "label": "Putaway rules"
+    },
+    {
+     "seconds": 191,
+     "label": "Create PO"
+    },
+    {
+     "seconds": 322,
+     "label": "Receive input to stock"
+    },
+    {
+     "seconds": 446,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-013",
+   "title": "3-step receipt",
+   "url": "https://www.youtube.com/watch?v=xsm0Eia6CEQ",
+   "duration_seconds": 360,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 84,
+     "label": "Multi-step routes"
+    },
+    {
+     "seconds": 111,
+     "label": "Enable 3-step receipts"
+    },
+    {
+     "seconds": 134,
+     "label": "Storage locations"
+    },
+    {
+     "seconds": 152,
+     "label": "Step 1 input"
+    },
+    {
+     "seconds": 242,
+     "label": "Step 2 quality control"
+    },
+    {
+     "seconds": 302,
+     "label": "Step 3 stock"
+    },
+    {
+     "seconds": 345,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-014",
+   "title": "2-step delivery with batch picking",
+   "url": "https://www.youtube.com/watch?v=4VTQnye4Q6g",
+   "duration_seconds": 450,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 40,
+     "label": "Setup"
+    },
+    {
+     "seconds": 111,
+     "label": "Locations"
+    },
+    {
+     "seconds": 170,
+     "label": "Create SO"
+    },
+    {
+     "seconds": 235,
+     "label": "Add to batch"
+    },
+    {
+     "seconds": 292,
+     "label": "Batch transfer"
+    },
+    {
+     "seconds": 333,
+     "label": "Stock to output"
+    },
+    {
+     "seconds": 392,
+     "label": "Output to customer"
+    },
+    {
+     "seconds": 432,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-015",
+   "title": "Barcode: inventory adjustments",
+   "url": "https://www.youtube.com/watch?v=clejuGyrF3Y",
+   "duration_seconds": 371,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-016",
+   "title": "Barcode: receipts and deliveries",
+   "url": "https://www.youtube.com/watch?v=myzf7yEq8Hg",
+   "duration_seconds": 400,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 78,
+     "label": "Enable barcodes"
+    },
+    {
+     "seconds": 129,
+     "label": "Add barcodes to products"
+    },
+    {
+     "seconds": 234,
+     "label": "Receipts"
+    },
+    {
+     "seconds": 322,
+     "label": "Deliveries"
+    },
+    {
+     "seconds": 380,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-017",
+   "title": "Consignment",
+   "url": "https://www.youtube.com/watch?v=9j1zvMuPFMk",
+   "duration_seconds": 229,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-018",
+   "title": "3-step delivery with packages",
+   "url": "https://www.youtube.com/watch?v=pjztXAbuxD0",
+   "duration_seconds": 520,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 53,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 113,
+     "label": "Set 3-step delivery"
+    },
+    {
+     "seconds": 157,
+     "label": "Move entire package"
+    },
+    {
+     "seconds": 201,
+     "label": "Auto print package barcode"
+    },
+    {
+     "seconds": 255,
+     "label": "Confirm sales order"
+    },
+    {
+     "seconds": 282,
+     "label": "Picking"
+    },
+    {
+     "seconds": 316,
+     "label": "Pick with Barcode app"
+    },
+    {
+     "seconds": 414,
+     "label": "Pack with Barcode app"
+    },
+    {
+     "seconds": 464,
+     "label": "Deliver with Barcode"
+    },
+    {
+     "seconds": 495,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-019",
+   "title": "Cluster picking",
+   "url": "https://www.youtube.com/watch?v=xUwEzgmfXsg",
+   "duration_seconds": 513,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 72,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 119,
+     "label": "2-step delivery"
+    },
+    {
+     "seconds": 156,
+     "label": "Cluster package"
+    },
+    {
+     "seconds": 215,
+     "label": "Create cluster batch"
+    },
+    {
+     "seconds": 268,
+     "label": "Process cluster batch"
+    },
+    {
+     "seconds": 410,
+     "label": "Delivery"
+    },
+    {
+     "seconds": 467,
+     "label": "Package traceability"
+    },
+    {
+     "seconds": 496,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-020",
+   "title": "Packages (2024)",
+   "url": "https://www.youtube.com/watch?v=iDWcOuuZ8yw",
+   "duration_seconds": 397,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 42,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 55,
+     "label": "Group products in operation"
+    },
+    {
+     "seconds": 137,
+     "label": "Package traceability"
+    },
+    {
+     "seconds": 223,
+     "label": "Manage packages"
+    },
+    {
+     "seconds": 310,
+     "label": "Create sales order"
+    },
+    {
+     "seconds": 382,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-021",
+   "title": "Lead times",
+   "url": "https://www.youtube.com/watch?v=z_YjeJxAO04",
+   "duration_seconds": 497,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 52,
+     "label": "Reordering rules"
+    },
+    {
+     "seconds": 100,
+     "label": "Customer lead time"
+    },
+    {
+     "seconds": 147,
+     "label": "Sales security lead time"
+    },
+    {
+     "seconds": 183,
+     "label": "Sales order fields"
+    },
+    {
+     "seconds": 219,
+     "label": "Scheduled delivery date"
+    },
+    {
+     "seconds": 247,
+     "label": "Purchase lead time"
+    },
+    {
+     "seconds": 278,
+     "label": "Purchase security lead time"
+    },
+    {
+     "seconds": 312,
+     "label": "Days to purchase"
+    },
+    {
+     "seconds": 352,
+     "label": "Delivery date"
+    },
+    {
+     "seconds": 412,
+     "label": "Order deadline"
+    },
+    {
+     "seconds": 449,
+     "label": "Expected arrival"
+    },
+    {
+     "seconds": 480,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-022",
+   "title": "Wave picking",
+   "url": "https://www.youtube.com/watch?v=Gcmuw4qR5Wc",
+   "duration_seconds": 435,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 88,
+     "label": "Setup"
+    },
+    {
+     "seconds": 138,
+     "label": "Create sales order"
+    },
+    {
+     "seconds": 193,
+     "label": "Create wave"
+    },
+    {
+     "seconds": 293,
+     "label": "Process wave transfers"
+    },
+    {
+     "seconds": 368,
+     "label": "Sort into orders"
+    },
+    {
+     "seconds": 412,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-023",
+   "title": "Print shipping labels",
+   "url": "https://www.youtube.com/watch?v=UmpGUNpAM7Q",
+   "duration_seconds": 443,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-024",
+   "title": "Integrate landed costs (2024)",
+   "url": "https://www.youtube.com/watch?v=Yp4Kl2JAL3Q",
+   "duration_seconds": 586,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 50,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 153,
+     "label": "Landed cost product"
+    },
+    {
+     "seconds": 253,
+     "label": "Purchase imported product"
+    },
+    {
+     "seconds": 306,
+     "label": "Product valuation"
+    },
+    {
+     "seconds": 345,
+     "label": "Create bill and landed costs"
+    },
+    {
+     "seconds": 496,
+     "label": "Updated valuation"
+    },
+    {
+     "seconds": 559,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-025",
+   "title": "Cross-docking",
+   "url": "https://www.youtube.com/watch?v=xssYTTyH2Mo",
+   "duration_seconds": 355,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 45,
+     "label": "Configure cross-dock route"
+    },
+    {
+     "seconds": 135,
+     "label": "Configure product"
+    },
+    {
+     "seconds": 175,
+     "label": "Cross-dock workflow"
+    },
+    {
+     "seconds": 335,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-026",
+   "title": "Shipping policy",
+   "url": "https://www.youtube.com/watch?v=o9987zzf9Rg",
+   "duration_seconds": 375,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 51,
+     "label": "Picking policy setting"
+    },
+    {
+     "seconds": 78,
+     "label": "Ship all products workflow"
+    },
+    {
+     "seconds": 267,
+     "label": "Backorder workflow"
+    },
+    {
+     "seconds": 363,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-027",
+   "title": "Custom returns operation",
+   "url": "https://www.youtube.com/watch?v=EXzYonqzDSw",
+   "duration_seconds": 383,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 60,
+     "label": "Configure returns operation"
+    },
+    {
+     "seconds": 174,
+     "label": "Add to delivery operation"
+    },
+    {
+     "seconds": 243,
+     "label": "Process return order"
+    },
+    {
+     "seconds": 370,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-028",
+   "title": "Resupplying a warehouse",
+   "url": "https://www.youtube.com/watch?v=5KjbxYNlQ9k",
+   "duration_seconds": 382,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 33,
+     "label": "Enable features"
+    },
+    {
+     "seconds": 59,
+     "label": "Warehouse configuration"
+    },
+    {
+     "seconds": 152,
+     "label": "Routes and replenishment"
+    },
+    {
+     "seconds": 214,
+     "label": "Trigger reordering rule"
+    },
+    {
+     "seconds": 275,
+     "label": "Resupply from another warehouse"
+    },
+    {
+     "seconds": 366,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-029",
+   "title": "Barcode: picking with reserved lots and serials",
+   "url": "https://www.youtube.com/watch?v=DxBkKs4wxo4",
+   "duration_seconds": 477,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 35,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 104,
+     "label": "Benefits of reserved lots"
+    },
+    {
+     "seconds": 130,
+     "label": "Reserve on a delivery order"
+    },
+    {
+     "seconds": 212,
+     "label": "Scan reserved lots"
+    },
+    {
+     "seconds": 282,
+     "label": "Scan a non-reserved lot"
+    },
+    {
+     "seconds": 302,
+     "label": "Check validated delivery"
+    },
+    {
+     "seconds": 341,
+     "label": "Scan any available lots"
+    },
+    {
+     "seconds": 463,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-030",
+   "title": "Barcode: scan barcodes on product packaging",
+   "url": "https://www.youtube.com/watch?v=1p82qk8cMpg",
+   "duration_seconds": 384,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 58,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 96,
+     "label": "Packaging types"
+    },
+    {
+     "seconds": 200,
+     "label": "Packaging on a purchase order"
+    },
+    {
+     "seconds": 300,
+     "label": "Scan packaging"
+    },
+    {
+     "seconds": 371,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-031",
+   "title": "Units of measure (Jan 2025)",
+   "url": "https://www.youtube.com/watch?v=BmNBFYpegmw",
+   "duration_seconds": 401,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 60,
+     "label": "Inventory settings"
+    },
+    {
+     "seconds": 81,
+     "label": "Units and packagings"
+    },
+    {
+     "seconds": 114,
+     "label": "Reference unit"
+    },
+    {
+     "seconds": 154,
+     "label": "Creating a unit"
+    },
+    {
+     "seconds": 218,
+     "label": "Units in product and vendor"
+    },
+    {
+     "seconds": 263,
+     "label": "Conversion demo"
+    },
+    {
+     "seconds": 337,
+     "label": "Receiving and conversion"
+    },
+    {
+     "seconds": 357,
+     "label": "Forecasted report"
+    },
+    {
+     "seconds": 388,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-032",
+   "title": "Inventory basics and outgoing shipments",
+   "url": "https://www.youtube.com/watch?v=I341PwdY-jY",
+   "duration_seconds": 503,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 31,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 138,
+     "label": "Barcode field"
+    },
+    {
+     "seconds": 181,
+     "label": "Picking list"
+    },
+    {
+     "seconds": 238,
+     "label": "Picking in Barcode"
+    },
+    {
+     "seconds": 403,
+     "label": "Delivery orders"
+    },
+    {
+     "seconds": 481,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-033",
+   "title": "Product type",
+   "url": "https://www.youtube.com/watch?v=l6j0ZkP5mLM",
+   "duration_seconds": 465,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-034",
+   "title": "Product packaging (2025)",
+   "url": "https://www.youtube.com/watch?v=P_STnXMLIHU",
+   "duration_seconds": 498,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 16,
+     "label": "Unit versus packaging"
+    },
+    {
+     "seconds": 63,
+     "label": "Configuring units and packaging"
+    },
+    {
+     "seconds": 97,
+     "label": "Units, reference units, packaging"
+    },
+    {
+     "seconds": 160,
+     "label": "Conversions"
+    },
+    {
+     "seconds": 220,
+     "label": "Product configuration and count"
+    },
+    {
+     "seconds": 196,
+     "label": "Vendors in purchase tab"
+    },
+    {
+     "seconds": 247,
+     "label": "Nested packaging"
+    },
+    {
+     "seconds": 283,
+     "label": "Nested reference units"
+    },
+    {
+     "seconds": 338,
+     "label": "Vendor units and pricing"
+    },
+    {
+     "seconds": 363,
+     "label": "PO with vendor packaging"
+    },
+    {
+     "seconds": 420,
+     "label": "Receiving and conversion"
+    },
+    {
+     "seconds": 444,
+     "label": "Forecasted count"
+    },
+    {
+     "seconds": 474,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-035",
+   "title": "Storage categories (2025)",
+   "url": "https://www.youtube.com/watch?v=nwQlbBvrtPE",
+   "duration_seconds": 406,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 32,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 58,
+     "label": "Define storage category"
+    },
+    {
+     "seconds": 97,
+     "label": "Assign to location"
+    },
+    {
+     "seconds": 149,
+     "label": "Add to putaway rule"
+    },
+    {
+     "seconds": 312,
+     "label": "Use storage categories"
+    },
+    {
+     "seconds": 384,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-036",
+   "title": "Basic warehouse setup",
+   "url": "https://www.youtube.com/watch?v=ZfixUdS64j8",
+   "duration_seconds": 331,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 60,
+     "label": "Team roles"
+    },
+    {
+     "seconds": 108,
+     "label": "One-step receipt"
+    },
+    {
+     "seconds": 123,
+     "label": "Two-step receipt"
+    },
+    {
+     "seconds": 148,
+     "label": "Three-step receipt"
+    },
+    {
+     "seconds": 185,
+     "label": "One-step delivery"
+    },
+    {
+     "seconds": 201,
+     "label": "Two-step delivery"
+    },
+    {
+     "seconds": 212,
+     "label": "Three-step delivery"
+    },
+    {
+     "seconds": 254,
+     "label": "Start configuration"
+    },
+    {
+     "seconds": 303,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-037",
+   "title": "FIFO, AVCO, Standard manufacturing costs",
+   "url": "https://www.youtube.com/watch?v=cTk1jTgM2Og",
+   "duration_seconds": 689,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 45,
+     "label": "Standard price"
+    },
+    {
+     "seconds": 173,
+     "label": "Average cost"
+    },
+    {
+     "seconds": 339,
+     "label": "FIFO"
+    },
+    {
+     "seconds": 520,
+     "label": "FIFO and returns"
+    },
+    {
+     "seconds": 621,
+     "label": "How to choose"
+    },
+    {
+     "seconds": 661,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-038",
+   "title": "Lots and serial numbers",
+   "url": "https://www.youtube.com/watch?v=XWJjWc0Vl04",
+   "duration_seconds": 592,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 112,
+     "label": "Enable feature"
+    },
+    {
+     "seconds": 142,
+     "label": "Product configuration"
+    },
+    {
+     "seconds": 220,
+     "label": "Receiving from a PO"
+    },
+    {
+     "seconds": 267,
+     "label": "Adding lot numbers"
+    },
+    {
+     "seconds": 332,
+     "label": "Adding serial numbers"
+    },
+    {
+     "seconds": 407,
+     "label": "Reception traceability"
+    },
+    {
+     "seconds": 429,
+     "label": "Selling tracked products"
+    },
+    {
+     "seconds": 475,
+     "label": "Sold traceability"
+    },
+    {
+     "seconds": 504,
+     "label": "Inventory traceability"
+    },
+    {
+     "seconds": 568,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-039",
+   "title": "Expiration dates",
+   "url": "https://www.youtube.com/watch?v=alUnAL4PNDw",
+   "duration_seconds": 561,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 60,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 117,
+     "label": "Setting expiration dates"
+    },
+    {
+     "seconds": 249,
+     "label": "Receiving perishables"
+    },
+    {
+     "seconds": 360,
+     "label": "Viewing expiration dates"
+    },
+    {
+     "seconds": 390,
+     "label": "FEFO"
+    },
+    {
+     "seconds": 460,
+     "label": "Picking with expiry"
+    },
+    {
+     "seconds": 540,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-040",
+   "title": "Barcode commands and operations",
+   "url": "https://www.youtube.com/watch?v=Xsq2lf9O7aQ",
+   "duration_seconds": 551,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-041",
+   "title": "Printing barcodes",
+   "url": "https://www.youtube.com/watch?v=hpd2vpcovuc",
+   "duration_seconds": 405,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-042",
+   "title": "Barcode basics",
+   "url": "https://www.youtube.com/watch?v=LGJJemFE-C0",
+   "duration_seconds": 440,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-043",
+   "title": "Packages (2025)",
+   "url": "https://www.youtube.com/watch?v=cXHGO6080dI",
+   "duration_seconds": 524,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-044",
+   "title": "Reservation methods",
+   "url": "https://www.youtube.com/watch?v=neyn_3ShmdM",
+   "duration_seconds": 561,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 50,
+     "label": "Reservation versus removal strategies"
+    },
+    {
+     "seconds": 73,
+     "label": "Three reservation types"
+    },
+    {
+     "seconds": 94,
+     "label": "At confirmation"
+    },
+    {
+     "seconds": 262,
+     "label": "Manually"
+    },
+    {
+     "seconds": 357,
+     "label": "Before scheduled date"
+    },
+    {
+     "seconds": 524,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-045",
+   "title": "Assigning product barcodes",
+   "url": "https://www.youtube.com/watch?v=fvIcbQpZq9c",
+   "duration_seconds": 576,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-046",
+   "title": "Access rights for inventory teams",
+   "url": "https://www.youtube.com/watch?v=gTBdKnX3IQw",
+   "duration_seconds": 427,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 60,
+     "label": "Warehouse manager profile"
+    },
+    {
+     "seconds": 180,
+     "label": "Warehouse operator profile"
+    },
+    {
+     "seconds": 271,
+     "label": "Manage purchase orders"
+    },
+    {
+     "seconds": 317,
+     "label": "Validate receipt"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-047",
+   "title": "Warehouses and locations",
+   "url": "https://www.youtube.com/watch?v=SM0NBkX_V2s",
+   "duration_seconds": 416,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-048",
+   "title": "Inventory basics: receive and store stock (newer)",
+   "url": "https://www.youtube.com/watch?v=6_mi7NKfzpA",
+   "duration_seconds": 522,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-049",
+   "title": "Inventory basics and outgoing shipments (newer)",
+   "url": "https://www.youtube.com/watch?v=zIswRW3wIkw",
+   "duration_seconds": 561,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-050",
+   "title": "Integrate landed costs (newer)",
+   "url": "https://www.youtube.com/watch?v=u_JhVbCjslA",
+   "duration_seconds": 594,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-051",
+   "title": "Removal strategies: FIFO and LIFO",
+   "url": "https://www.youtube.com/watch?v=rV6iGcv7qW0",
+   "duration_seconds": 563,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-052",
+   "title": "Working with perishable products (2026)",
+   "url": "https://www.youtube.com/watch?v=N8--9n9i43c",
+   "duration_seconds": 650,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-053",
+   "title": "Storage categories (2026)",
+   "url": "https://www.youtube.com/watch?v=N9PK8FgBvxI",
+   "duration_seconds": 512,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-054",
+   "title": "Units of measure (2026)",
+   "url": "https://www.youtube.com/watch?v=nDfTxCAihFs",
+   "duration_seconds": 454,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-055",
+   "title": "Reordering rules (2026)",
+   "url": "https://www.youtube.com/watch?v=nJ2grHTSOwo",
+   "duration_seconds": 373,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-056",
+   "title": "Product packaging (2026)",
+   "url": "https://www.youtube.com/watch?v=t5pyxwbDG6Q",
+   "duration_seconds": 448,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-057",
+   "title": "Make-to-order (MTO)",
+   "url": "https://www.youtube.com/watch?v=sBtSYPszKfM",
+   "duration_seconds": 291,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-058",
+   "title": "Inventory adjustments and cycle counts (2026)",
+   "url": "https://www.youtube.com/watch?v=3kRnqfKyljk",
+   "duration_seconds": 518,
+   "timestamps": []
+  },
+  {
+   "code": "VID-INV-059",
+   "title": "Dispatch management system",
+   "url": "https://www.youtube.com/watch?v=QvGcaPxRYhs",
+   "duration_seconds": 880,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 57,
+     "label": "Enable inventory settings"
+    },
+    {
+     "seconds": 155,
+     "label": "Delivery in two steps"
+    },
+    {
+     "seconds": 237,
+     "label": "Set dock location"
+    },
+    {
+     "seconds": 309,
+     "label": "Vehicle categories"
+    },
+    {
+     "seconds": 374,
+     "label": "Assign category to vehicle"
+    },
+    {
+     "seconds": 419,
+     "label": "Sort by customer type"
+    },
+    {
+     "seconds": 626,
+     "label": "Assign orders to batches"
+    },
+    {
+     "seconds": 794,
+     "label": "Mapping"
+    },
+    {
+     "seconds": 862,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-060",
+   "title": "Consignment notes (CMRs)",
+   "url": "https://www.youtube.com/watch?v=YCuhjW5JVHE",
+   "duration_seconds": 415,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 49,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 169,
+     "label": "Add order to batch"
+    },
+    {
+     "seconds": 257,
+     "label": "Package products and print CMR"
+    },
+    {
+     "seconds": 391,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-INV-061",
+   "title": "Inventory valuation: impact of operations",
+   "url": "https://www.youtube.com/watch?v=lR-heAbxKPo",
+   "duration_seconds": 870,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-001",
+   "title": "Online quotations",
+   "url": "https://www.youtube.com/watch?v=SNsRDT9qB34",
+   "duration_seconds": 680,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-002",
+   "title": "Coupons",
+   "url": "https://www.youtube.com/watch?v=KW5cZHg10jQ",
+   "duration_seconds": 495,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-003",
+   "title": "Promotion basics and discounts",
+   "url": "https://www.youtube.com/watch?v=RdniKQlnxTQ",
+   "duration_seconds": 601,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-004",
+   "title": "Invoicing policies",
+   "url": "https://www.youtube.com/watch?v=Nk3Ro_2vqP4",
+   "duration_seconds": 610,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-005",
+   "title": "Sales tax part 1",
+   "url": "https://www.youtube.com/watch?v=d97m_ns40qU",
+   "duration_seconds": 448,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-006",
+   "title": "Sales tax part 2",
+   "url": "https://www.youtube.com/watch?v=gNuXCNm3kH0",
+   "duration_seconds": 603,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-007",
+   "title": "Delivery prices",
+   "url": "https://www.youtube.com/watch?v=fyFPOUx2LJc",
+   "duration_seconds": 746,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-008",
+   "title": "Sales tax part 3",
+   "url": "https://www.youtube.com/watch?v=PwbZ-6gDxmg",
+   "duration_seconds": 146,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-009",
+   "title": "Delivery lead times",
+   "url": "https://www.youtube.com/watch?v=X5lTOpEsoT8",
+   "duration_seconds": 451,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-010",
+   "title": "Dropshipping",
+   "url": "https://www.youtube.com/watch?v=V4BdvVcuajY",
+   "duration_seconds": 453,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-011",
+   "title": "Create stunning quotations",
+   "url": "https://www.youtube.com/watch?v=kKSkRR7fogE",
+   "duration_seconds": 113,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-012",
+   "title": "Sales basics",
+   "url": "https://www.youtube.com/watch?v=IwvVR2H7gvE",
+   "duration_seconds": 178,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 41,
+     "label": "Dashboard"
+    },
+    {
+     "seconds": 63,
+     "label": "Settings"
+    },
+    {
+     "seconds": 85,
+     "label": "Reporting"
+    },
+    {
+     "seconds": 105,
+     "label": "Products"
+    },
+    {
+     "seconds": 140,
+     "label": "To invoice"
+    },
+    {
+     "seconds": 152,
+     "label": "Orders"
+    },
+    {
+     "seconds": 159,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-013",
+   "title": "Your first quotation",
+   "url": "https://www.youtube.com/watch?v=Q0MKrE5YfnQ",
+   "duration_seconds": 403,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 21,
+     "label": "Create quotation"
+    },
+    {
+     "seconds": 31,
+     "label": "Quotation form"
+    },
+    {
+     "seconds": 106,
+     "label": "Order lines tab"
+    },
+    {
+     "seconds": 229,
+     "label": "Optional products tab"
+    },
+    {
+     "seconds": 259,
+     "label": "Quote builder tab"
+    },
+    {
+     "seconds": 293,
+     "label": "Other info tab"
+    },
+    {
+     "seconds": 306,
+     "label": "Notes tab"
+    },
+    {
+     "seconds": 316,
+     "label": "Preview"
+    },
+    {
+     "seconds": 344,
+     "label": "Send and confirm"
+    },
+    {
+     "seconds": 386,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-014",
+   "title": "Create products",
+   "url": "https://www.youtube.com/watch?v=LvGCY5rXISg",
+   "duration_seconds": 562,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 25,
+     "label": "Create products"
+    },
+    {
+     "seconds": 76,
+     "label": "General information tab"
+    },
+    {
+     "seconds": 334,
+     "label": "Attributes and variants"
+    },
+    {
+     "seconds": 351,
+     "label": "Sales tab"
+    },
+    {
+     "seconds": 459,
+     "label": "Inventory and accounting tabs"
+    },
+    {
+     "seconds": 501,
+     "label": "Publish product"
+    },
+    {
+     "seconds": 549,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-015",
+   "title": "Create product variants",
+   "url": "https://www.youtube.com/watch?v=_XMyu9EKnPo",
+   "duration_seconds": 485,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 31,
+     "label": "Settings"
+    },
+    {
+     "seconds": 61,
+     "label": "Attributes"
+    },
+    {
+     "seconds": 119,
+     "label": "Create attributes"
+    },
+    {
+     "seconds": 320,
+     "label": "Adding attributes to products"
+    },
+    {
+     "seconds": 475,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-016",
+   "title": "Loyalty programs",
+   "url": "https://www.youtube.com/watch?v=CymB_sD11bI",
+   "duration_seconds": 608,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 64,
+     "label": "Configure promotions, loyalty, gift cards"
+    },
+    {
+     "seconds": 118,
+     "label": "Loyalty programs"
+    },
+    {
+     "seconds": 177,
+     "label": "Point rules"
+    },
+    {
+     "seconds": 347,
+     "label": "Rewards"
+    },
+    {
+     "seconds": 464,
+     "label": "Loyalty cards"
+    },
+    {
+     "seconds": 500,
+     "label": "Points in action"
+    },
+    {
+     "seconds": 587,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-017",
+   "title": "Quotation templates",
+   "url": "https://www.youtube.com/watch?v=MBrOVjjfdJw",
+   "duration_seconds": 599,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 39,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 92,
+     "label": "Template page"
+    },
+    {
+     "seconds": 121,
+     "label": "Template form"
+    },
+    {
+     "seconds": 439,
+     "label": "Use templates"
+    },
+    {
+     "seconds": 581,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-018",
+   "title": "PDF quote builder",
+   "url": "https://www.youtube.com/watch?v=SIvlo2JFU_U",
+   "duration_seconds": 624,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 70,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 93,
+     "label": "Headers and footers"
+    },
+    {
+     "seconds": 195,
+     "label": "Dynamic fields"
+    },
+    {
+     "seconds": 290,
+     "label": "Field names"
+    },
+    {
+     "seconds": 354,
+     "label": "Exporting and uploading PDFs"
+    },
+    {
+     "seconds": 394,
+     "label": "Configuring dynamic fields"
+    },
+    {
+     "seconds": 450,
+     "label": "Header page"
+    },
+    {
+     "seconds": 506,
+     "label": "Customized quotes"
+    },
+    {
+     "seconds": 530,
+     "label": "Quote builder tab"
+    },
+    {
+     "seconds": 590,
+     "label": "View PDF quote"
+    },
+    {
+     "seconds": 608,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-019",
+   "title": "Gift card programs",
+   "url": "https://www.youtube.com/watch?v=zjUHM0TSKZ0",
+   "duration_seconds": 456,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-020",
+   "title": "Pipeline management for a B2B equipment supplier",
+   "url": "https://www.youtube.com/watch?v=8V2DXRZH9qo",
+   "duration_seconds": 556,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 54,
+     "label": "Website"
+    },
+    {
+     "seconds": 192,
+     "label": "CRM"
+    },
+    {
+     "seconds": 258,
+     "label": "Sales"
+    },
+    {
+     "seconds": 351,
+     "label": "Schedule activities"
+    },
+    {
+     "seconds": 459,
+     "label": "Inventory"
+    },
+    {
+     "seconds": 491,
+     "label": "Invoicing"
+    },
+    {
+     "seconds": 535,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-021",
+   "title": "Pricelists",
+   "url": "https://www.youtube.com/watch?v=VeQxtSIfMuc",
+   "duration_seconds": 377,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 37,
+     "label": "Setting"
+    },
+    {
+     "seconds": 57,
+     "label": "Pricelists"
+    },
+    {
+     "seconds": 91,
+     "label": "Create pricelist"
+    },
+    {
+     "seconds": 280,
+     "label": "Show discount on website"
+    },
+    {
+     "seconds": 328,
+     "label": "Simple pricelist config"
+    },
+    {
+     "seconds": 362,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-022",
+   "title": "Product documents",
+   "url": "https://www.youtube.com/watch?v=dhlNDmD3l-o",
+   "duration_seconds": 361,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 42,
+     "label": "Product documents"
+    },
+    {
+     "seconds": 89,
+     "label": "Documents smart button"
+    },
+    {
+     "seconds": 106,
+     "label": "New document"
+    },
+    {
+     "seconds": 194,
+     "label": "Upload document"
+    },
+    {
+     "seconds": 294,
+     "label": "Documents on website"
+    },
+    {
+     "seconds": 338,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-023",
+   "title": "Sales calls with VoIP",
+   "url": "https://www.youtube.com/watch?v=F53iQcG-24s",
+   "duration_seconds": 325,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 58,
+     "label": "Make a sales call"
+    },
+    {
+     "seconds": 120,
+     "label": "Work during a call"
+    },
+    {
+     "seconds": 160,
+     "label": "Email during a call"
+    },
+    {
+     "seconds": 188,
+     "label": "End a call"
+    },
+    {
+     "seconds": 214,
+     "label": "Take a call"
+    },
+    {
+     "seconds": 236,
+     "label": "Make a quotation"
+    },
+    {
+     "seconds": 273,
+     "label": "Schedule follow-up"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-024",
+   "title": "Gelato connector",
+   "url": "https://www.youtube.com/watch?v=l_wf90mwWo0",
+   "duration_seconds": 526,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 43,
+     "label": "API and webhook"
+    },
+    {
+     "seconds": 210,
+     "label": "Connector in Odoo"
+    },
+    {
+     "seconds": 245,
+     "label": "Syncing products"
+    },
+    {
+     "seconds": 423,
+     "label": "Order from Odoo"
+    },
+    {
+     "seconds": 508,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-025",
+   "title": "Commission plans",
+   "url": "https://www.youtube.com/watch?v=0F0hlB6dl-Q",
+   "duration_seconds": 446,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 46,
+     "label": "Overview"
+    },
+    {
+     "seconds": 80,
+     "label": "New commission plan"
+    },
+    {
+     "seconds": 435,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-026",
+   "title": "Quote calculator basics",
+   "url": "https://www.youtube.com/watch?v=W_0-gUc87WI",
+   "duration_seconds": 585,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-027",
+   "title": "Headers and footers with PDF quote builder",
+   "url": "https://www.youtube.com/watch?v=Gp1XSLuXMB4",
+   "duration_seconds": 491,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-028",
+   "title": "Headers and footers on quote templates and products",
+   "url": "https://www.youtube.com/watch?v=pJ7YgbYToD0",
+   "duration_seconds": 506,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-029",
+   "title": "Product import template",
+   "url": "https://www.youtube.com/watch?v=U1nFe6wYfxA",
+   "duration_seconds": 355,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-030",
+   "title": "Plan services from a sales order (Planning 19.4)",
+   "url": "https://www.youtube.com/watch?v=CbH3weDMQok",
+   "duration_seconds": 346,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 44,
+     "label": "Shift from a sales order"
+    },
+    {
+     "seconds": 153,
+     "label": "Auto-plan"
+    },
+    {
+     "seconds": 186,
+     "label": "Assigning the shift"
+    },
+    {
+     "seconds": 329,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-SAL-031",
+   "title": "Shopify connector: set up",
+   "url": "https://www.youtube.com/watch?v=6SHsfl8gVbk",
+   "duration_seconds": 356,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-032",
+   "title": "Shopify connector account",
+   "url": "https://www.youtube.com/watch?v=n0_MO0CWo6s",
+   "duration_seconds": 481,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-033",
+   "title": "Shopify connector delivery flow (Odoo 19)",
+   "url": "https://www.youtube.com/watch?v=PYTLui2GWjY",
+   "duration_seconds": 543,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-034",
+   "title": "Shopify account form overview",
+   "url": "https://www.youtube.com/watch?v=xkinWzs6zA0",
+   "duration_seconds": 420,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-035",
+   "title": "Plan services from a project (Planning 19.4)",
+   "url": "https://www.youtube.com/watch?v=G9ywTuUIrpw",
+   "duration_seconds": 389,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-036",
+   "title": "Field service products, roles, worksheets (19.4)",
+   "url": "https://www.youtube.com/watch?v=32q1sHe9ANQ",
+   "duration_seconds": 380,
+   "timestamps": []
+  },
+  {
+   "code": "VID-SAL-037",
+   "title": "Quotation templates for sales teams",
+   "url": "https://www.youtube.com/watch?v=0_2HOLaGS7A",
+   "duration_seconds": 623,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-001",
+   "title": "MRP overview",
+   "url": "https://www.youtube.com/watch?v=XvAe_B29mB8",
+   "duration_seconds": 466,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-002",
+   "title": "Work center controls and parameters",
+   "url": "https://www.youtube.com/watch?v=uieYaraELOQ",
+   "duration_seconds": 693,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-003",
+   "title": "Replenishment methods for manufacturing",
+   "url": "https://www.youtube.com/watch?v=vtjeMGcG8aM",
+   "duration_seconds": 488,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 85,
+     "label": "Reordering rules"
+    },
+    {
+     "seconds": 212,
+     "label": "MO and RFQ generation"
+    },
+    {
+     "seconds": 312,
+     "label": "0,0 rules on manufacturing route"
+    },
+    {
+     "seconds": 452,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-004",
+   "title": "Manufacturing efficiency",
+   "url": "https://www.youtube.com/watch?v=GPMH4r3CpDo",
+   "duration_seconds": 302,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-005",
+   "title": "Unbuild orders (2024)",
+   "url": "https://www.youtube.com/watch?v=GvzVKID1Wro",
+   "duration_seconds": 385,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 53,
+     "label": "Check product counts"
+    },
+    {
+     "seconds": 96,
+     "label": "View BoM"
+    },
+    {
+     "seconds": 135,
+     "label": "Create unbuild order"
+    },
+    {
+     "seconds": 250,
+     "label": "Re-check counts"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-006",
+   "title": "Production analysis",
+   "url": "https://www.youtube.com/watch?v=7y2P8Qugag4",
+   "duration_seconds": 420,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-007",
+   "title": "Overall equipment effectiveness",
+   "url": "https://www.youtube.com/watch?v=ZBBDLRoRPcs",
+   "duration_seconds": 486,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-008",
+   "title": "Allocation reports (2024)",
+   "url": "https://www.youtube.com/watch?v=RWY3nh16T_E",
+   "duration_seconds": 414,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-009",
+   "title": "Scrap orders (2024)",
+   "url": "https://www.youtube.com/watch?v=XddbBYkDAl4",
+   "duration_seconds": 488,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 43,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 120,
+     "label": "One-step workflow"
+    },
+    {
+     "seconds": 265,
+     "label": "Scrap finished product"
+    },
+    {
+     "seconds": 307,
+     "label": "Two and three-step workflow"
+    },
+    {
+     "seconds": 473,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-010",
+   "title": "Flexible consumption",
+   "url": "https://www.youtube.com/watch?v=yP2Tji_WyNY",
+   "duration_seconds": 486,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 60,
+     "label": "Enable"
+    },
+    {
+     "seconds": 120,
+     "label": "Workflow"
+    },
+    {
+     "seconds": 260,
+     "label": "Shop floor"
+    },
+    {
+     "seconds": 471,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-011",
+   "title": "Product kits",
+   "url": "https://www.youtube.com/watch?v=nyXngfghtaY",
+   "duration_seconds": 350,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 45,
+     "label": "Create kit BoM"
+    },
+    {
+     "seconds": 95,
+     "label": "Kit inventory count"
+    },
+    {
+     "seconds": 147,
+     "label": "Sell kit"
+    },
+    {
+     "seconds": 222,
+     "label": "Use kit in MO"
+    },
+    {
+     "seconds": 334,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-012",
+   "title": "Sub-assemblies",
+   "url": "https://www.youtube.com/watch?v=a8Dl1Ip0jtI",
+   "duration_seconds": 401,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 76,
+     "label": "Product configuration"
+    },
+    {
+     "seconds": 198,
+     "label": "Sub-assembly MO"
+    },
+    {
+     "seconds": 275,
+     "label": "Planning"
+    },
+    {
+     "seconds": 390,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-013",
+   "title": "Sales order to manufacturing order",
+   "url": "https://www.youtube.com/watch?v=ILpbH7X6vzo",
+   "duration_seconds": 358,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 42,
+     "label": "MTO configuration"
+    },
+    {
+     "seconds": 125,
+     "label": "MTO workflow"
+    },
+    {
+     "seconds": 204,
+     "label": "0,0,1 rule configuration"
+    },
+    {
+     "seconds": 275,
+     "label": "0,0,1 workflow"
+    },
+    {
+     "seconds": 345,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-014",
+   "title": "By-products",
+   "url": "https://www.youtube.com/watch?v=J65h3-WFIKU",
+   "duration_seconds": 269,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 60,
+     "label": "Enable setting"
+    },
+    {
+     "seconds": 78,
+     "label": "Add to BoM"
+    },
+    {
+     "seconds": 176,
+     "label": "Process MO"
+    },
+    {
+     "seconds": 234,
+     "label": "Check counts"
+    },
+    {
+     "seconds": 252,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-015",
+   "title": "Split and merge manufacturing orders",
+   "url": "https://www.youtube.com/watch?v=c5cFwTaD2I8",
+   "duration_seconds": 302,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 27,
+     "label": "Split"
+    },
+    {
+     "seconds": 210,
+     "label": "Merge"
+    },
+    {
+     "seconds": 284,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-016",
+   "title": "Maintenance requests",
+   "url": "https://www.youtube.com/watch?v=yj6ko6AVjqQ",
+   "duration_seconds": 428,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 32,
+     "label": "Create request"
+    },
+    {
+     "seconds": 120,
+     "label": "Request form"
+    },
+    {
+     "seconds": 326,
+     "label": "Manage request"
+    },
+    {
+     "seconds": 384,
+     "label": "Calendar"
+    },
+    {
+     "seconds": 414,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-017",
+   "title": "Recurrent maintenance",
+   "url": "https://www.youtube.com/watch?v=6zUVbOa5arY",
+   "duration_seconds": 298,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 27,
+     "label": "Create request"
+    },
+    {
+     "seconds": 103,
+     "label": "Configure recurrence"
+    },
+    {
+     "seconds": 166,
+     "label": "Manage recurrent requests"
+    },
+    {
+     "seconds": 285,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-018",
+   "title": "Manufacturing steps",
+   "url": "https://www.youtube.com/watch?v=grZ9oj8CqNI",
+   "duration_seconds": 357,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 43,
+     "label": "One-step workflow"
+    },
+    {
+     "seconds": 171,
+     "label": "Step setting"
+    },
+    {
+     "seconds": 240,
+     "label": "Two and three-step"
+    },
+    {
+     "seconds": 341,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-019",
+   "title": "Manufacturing backorders",
+   "url": "https://www.youtube.com/watch?v=OIrkwN0RXRo",
+   "duration_seconds": 353,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 50,
+     "label": "Create MO"
+    },
+    {
+     "seconds": 110,
+     "label": "Shop Floor backorders"
+    },
+    {
+     "seconds": 233,
+     "label": "Backend MO"
+    },
+    {
+     "seconds": 317,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-020",
+   "title": "Barcode: process and cancel MOs",
+   "url": "https://www.youtube.com/watch?v=6zBz93AIXBo",
+   "duration_seconds": 306,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 46,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 66,
+     "label": "Create an MO"
+    },
+    {
+     "seconds": 166,
+     "label": "Open an MO"
+    },
+    {
+     "seconds": 213,
+     "label": "Process an MO"
+    },
+    {
+     "seconds": 260,
+     "label": "Cancel an MO"
+    },
+    {
+     "seconds": 280,
+     "label": "Close an MO"
+    },
+    {
+     "seconds": 295,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-021",
+   "title": "Processing returns for repairs (2024)",
+   "url": "https://www.youtube.com/watch?v=oAWC8x7ij7U",
+   "duration_seconds": 475,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 55,
+     "label": "Reviewing the product"
+    },
+    {
+     "seconds": 95,
+     "label": "Selling"
+    },
+    {
+     "seconds": 161,
+     "label": "Repair request"
+    },
+    {
+     "seconds": 408,
+     "label": "Return"
+    },
+    {
+     "seconds": 457,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-022",
+   "title": "Shop Floor: manufacturing time and costs",
+   "url": "https://www.youtube.com/watch?v=ecR7gxBP_Vo",
+   "duration_seconds": 491,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-023",
+   "title": "Shop Floor: process an MO (2023)",
+   "url": "https://www.youtube.com/watch?v=NBH30rhhXiI",
+   "duration_seconds": 390,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-024",
+   "title": "Shop Floor overview (2023)",
+   "url": "https://www.youtube.com/watch?v=RgUrM-np8v8",
+   "duration_seconds": 464,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 57,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 145,
+     "label": "Overview"
+    },
+    {
+     "seconds": 172,
+     "label": "View MO"
+    },
+    {
+     "seconds": 282,
+     "label": "Organize and filter"
+    },
+    {
+     "seconds": 445,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-025",
+   "title": "Manufacturing order and work order basics",
+   "url": "https://www.youtube.com/watch?v=r5JewejnfQ4",
+   "duration_seconds": 449,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 58,
+     "label": "Create MO"
+    },
+    {
+     "seconds": 245,
+     "label": "Confirm MO"
+    },
+    {
+     "seconds": 370,
+     "label": "Start work orders"
+    },
+    {
+     "seconds": 408,
+     "label": "Complete work orders"
+    },
+    {
+     "seconds": 420,
+     "label": "Close MO"
+    },
+    {
+     "seconds": 429,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-026",
+   "title": "Consuming components using barcodes",
+   "url": "https://www.youtube.com/watch?v=2ojxIbTq41Q",
+   "duration_seconds": 551,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 48,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 104,
+     "label": "Start MOs in Barcode"
+    },
+    {
+     "seconds": 147,
+     "label": "Consume all"
+    },
+    {
+     "seconds": 172,
+     "label": "Consume individual"
+    },
+    {
+     "seconds": 470,
+     "label": "Add components"
+    },
+    {
+     "seconds": 540,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-027",
+   "title": "Production costs",
+   "url": "https://www.youtube.com/watch?v=G4elSiAOLlY",
+   "duration_seconds": 614,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 43,
+     "label": "Employee labor costs"
+    },
+    {
+     "seconds": 89,
+     "label": "Costing and valuation"
+    },
+    {
+     "seconds": 196,
+     "label": "Operation duration"
+    },
+    {
+     "seconds": 224,
+     "label": "Work center costs"
+    },
+    {
+     "seconds": 272,
+     "label": "Process an MO"
+    },
+    {
+     "seconds": 320,
+     "label": "Cost breakdown"
+    },
+    {
+     "seconds": 402,
+     "label": "Procurement cost"
+    },
+    {
+     "seconds": 528,
+     "label": "Update cost from BoM"
+    },
+    {
+     "seconds": 579,
+     "label": "Cost analysis"
+    },
+    {
+     "seconds": 597,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-028",
+   "title": "Batch transfers",
+   "url": "https://www.youtube.com/watch?v=oGTIn2TOdkY",
+   "duration_seconds": 651,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 95,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 165,
+     "label": "Warehouse setup"
+    },
+    {
+     "seconds": 215,
+     "label": "Automatic batches"
+    },
+    {
+     "seconds": 273,
+     "label": "Assign batches"
+    },
+    {
+     "seconds": 427,
+     "label": "Batch picking in Barcode"
+    },
+    {
+     "seconds": 546,
+     "label": "Sort into orders"
+    },
+    {
+     "seconds": 605,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-029",
+   "title": "Manufacture in 2 or 3 steps",
+   "url": "https://www.youtube.com/watch?v=qqNEEBNtArA",
+   "duration_seconds": 435,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-030",
+   "title": "Engineer to order",
+   "url": "https://www.youtube.com/watch?v=f-w5sVsl0Vg",
+   "duration_seconds": 1174,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 118,
+     "label": "Analytic account"
+    },
+    {
+     "seconds": 146,
+     "label": "Employee costs"
+    },
+    {
+     "seconds": 187,
+     "label": "Project template"
+    },
+    {
+     "seconds": 256,
+     "label": "Product configuration"
+    },
+    {
+     "seconds": 327,
+     "label": "Sales order"
+    },
+    {
+     "seconds": 450,
+     "label": "Design and review"
+    },
+    {
+     "seconds": 625,
+     "label": "Work center costs"
+    },
+    {
+     "seconds": 679,
+     "label": "Project BoM"
+    },
+    {
+     "seconds": 890,
+     "label": "Manufacturing order"
+    },
+    {
+     "seconds": 997,
+     "label": "Deliver"
+    },
+    {
+     "seconds": 1073,
+     "label": "Invoice"
+    },
+    {
+     "seconds": 1112,
+     "label": "Analytic accounting"
+    },
+    {
+     "seconds": 1148,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-031",
+   "title": "Manufacturing lead times",
+   "url": "https://www.youtube.com/watch?v=Vd1MDPaA4hk",
+   "duration_seconds": 521,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 85,
+     "label": "Lead time setup"
+    },
+    {
+     "seconds": 237,
+     "label": "Summary"
+    },
+    {
+     "seconds": 266,
+     "label": "Sales flow and forecast"
+    },
+    {
+     "seconds": 395,
+     "label": "Manufacturing order"
+    },
+    {
+     "seconds": 467,
+     "label": "Deliver"
+    },
+    {
+     "seconds": 498,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-032",
+   "title": "Manufacturing planning (2025)",
+   "url": "https://www.youtube.com/watch?v=4laFf9MnH6I",
+   "duration_seconds": 566,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-033",
+   "title": "Manufacture with product variants",
+   "url": "https://www.youtube.com/watch?v=5Pn9iBsXQBo",
+   "duration_seconds": 415,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 91,
+     "label": "Settings"
+    },
+    {
+     "seconds": 119,
+     "label": "Variant configuration"
+    },
+    {
+     "seconds": 160,
+     "label": "Variant BoMs"
+    },
+    {
+     "seconds": 235,
+     "label": "Selling a variant"
+    },
+    {
+     "seconds": 281,
+     "label": "Variant MO"
+    },
+    {
+     "seconds": 325,
+     "label": "Shop Floor"
+    },
+    {
+     "seconds": 386,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-034",
+   "title": "Manufacture with lots and serial numbers",
+   "url": "https://www.youtube.com/watch?v=UUr5EK3ocxU",
+   "duration_seconds": 321,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-035",
+   "title": "Bill of materials basics",
+   "url": "https://www.youtube.com/watch?v=EQMjhnHTV5s",
+   "duration_seconds": 509,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-036",
+   "title": "Work center basics",
+   "url": "https://www.youtube.com/watch?v=7Sfp9zO3IaQ",
+   "duration_seconds": 409,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 66,
+     "label": "Work order settings"
+    },
+    {
+     "seconds": 92,
+     "label": "Overview page"
+    },
+    {
+     "seconds": 167,
+     "label": "Create a work center"
+    },
+    {
+     "seconds": 276,
+     "label": "General information tab"
+    },
+    {
+     "seconds": 324,
+     "label": "Product capacities tab"
+    },
+    {
+     "seconds": 380,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-037",
+   "title": "Shop Floor overview (May 2026 a)",
+   "url": "https://www.youtube.com/watch?v=jdCEOpNXsrk",
+   "duration_seconds": 470,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-038",
+   "title": "Shop Floor overview (May 2026 b)",
+   "url": "https://www.youtube.com/watch?v=hRTlVBlyNn8",
+   "duration_seconds": 470,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-039",
+   "title": "Alternative work centers",
+   "url": "https://www.youtube.com/watch?v=rEB-GIz-etI",
+   "duration_seconds": 308,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-040",
+   "title": "Processing returns for repairs (2026)",
+   "url": "https://www.youtube.com/watch?v=M3Cb_86Rtbo",
+   "duration_seconds": 615,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 57,
+     "label": "Helpdesk team"
+    },
+    {
+     "seconds": 124,
+     "label": "Tickets"
+    },
+    {
+     "seconds": 154,
+     "label": "Return and repair flow"
+    },
+    {
+     "seconds": 538,
+     "label": "Returning the product"
+    },
+    {
+     "seconds": 600,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-041",
+   "title": "Make-to-order manufacturing",
+   "url": "https://www.youtube.com/watch?v=XOq9meepDQ8",
+   "duration_seconds": 387,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 96,
+     "label": "Enable MTO"
+    },
+    {
+     "seconds": 128,
+     "label": "Configure product"
+    },
+    {
+     "seconds": 197,
+     "label": "Confirm SO"
+    },
+    {
+     "seconds": 303,
+     "label": "Wrap up"
+    },
+    {
+     "seconds": 359,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-042",
+   "title": "Work order dependencies",
+   "url": "https://www.youtube.com/watch?v=d8GUY9jLEmc",
+   "duration_seconds": 317,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 51,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 87,
+     "label": "Setting dependencies"
+    },
+    {
+     "seconds": 204,
+     "label": "MO planning"
+    },
+    {
+     "seconds": 287,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-043",
+   "title": "Resupply subcontractor",
+   "url": "https://www.youtube.com/watch?v=okZLvUoUhqg",
+   "duration_seconds": 433,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 81,
+     "label": "Vendor pricelist"
+    },
+    {
+     "seconds": 165,
+     "label": "Create BoM"
+    },
+    {
+     "seconds": 225,
+     "label": "Add components"
+    },
+    {
+     "seconds": 269,
+     "label": "Create and confirm PO"
+    },
+    {
+     "seconds": 355,
+     "label": "Validate resupply"
+    },
+    {
+     "seconds": 381,
+     "label": "Validate receipt"
+    },
+    {
+     "seconds": 414,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-044",
+   "title": "Basic subcontracting",
+   "url": "https://www.youtube.com/watch?v=wV2rYy2QMBY",
+   "duration_seconds": 363,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 64,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 85,
+     "label": "Vendor pricelist"
+    },
+    {
+     "seconds": 185,
+     "label": "BoM"
+    },
+    {
+     "seconds": 237,
+     "label": "Create and confirm PO"
+    },
+    {
+     "seconds": 310,
+     "label": "Validate receipt"
+    },
+    {
+     "seconds": 348,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-045",
+   "title": "Shop Floor: process an MO (2026)",
+   "url": "https://www.youtube.com/watch?v=Jh-hvxXaiq8",
+   "duration_seconds": 534,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 70,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 103,
+     "label": "Operations tab"
+    },
+    {
+     "seconds": 205,
+     "label": "Process the MO"
+    },
+    {
+     "seconds": 515,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-046",
+   "title": "Dropship to subcontractor",
+   "url": "https://www.youtube.com/watch?v=WnivsvI6IYI",
+   "duration_seconds": 482,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 75,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 117,
+     "label": "Vendor pricelist"
+    },
+    {
+     "seconds": 194,
+     "label": "Create BoM"
+    },
+    {
+     "seconds": 222,
+     "label": "Components"
+    },
+    {
+     "seconds": 319,
+     "label": "Create and confirm PO"
+    },
+    {
+     "seconds": 376,
+     "label": "Confirm component order"
+    },
+    {
+     "seconds": 408,
+     "label": "Validate dropship"
+    },
+    {
+     "seconds": 422,
+     "label": "Validate receipt"
+    },
+    {
+     "seconds": 458,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-047",
+   "title": "Work center parameters",
+   "url": "https://www.youtube.com/watch?v=W4kmt-YFAF0",
+   "duration_seconds": 660,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 75,
+     "label": "Time efficiency"
+    },
+    {
+     "seconds": 183,
+     "label": "Setup and cleanup times"
+    },
+    {
+     "seconds": 230,
+     "label": "Product capacities"
+    },
+    {
+     "seconds": 317,
+     "label": "Demo"
+    },
+    {
+     "seconds": 348,
+     "label": "Set time efficiency"
+    },
+    {
+     "seconds": 395,
+     "label": "Capacity and setup fields"
+    },
+    {
+     "seconds": 454,
+     "label": "Create an MO"
+    },
+    {
+     "seconds": 516,
+     "label": "Expected duration"
+    },
+    {
+     "seconds": 611,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-048",
+   "title": "Master Production Schedule part 1",
+   "url": "https://www.youtube.com/watch?v=SBpBYwP-3Mo",
+   "duration_seconds": 458,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 58,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 101,
+     "label": "MPS dashboard"
+    },
+    {
+     "seconds": 254,
+     "label": "Row calculations"
+    },
+    {
+     "seconds": 358,
+     "label": "Track demand and replenishment"
+    },
+    {
+     "seconds": 425,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-MRP-049",
+   "title": "Continuous production",
+   "url": "https://www.youtube.com/watch?v=ODaJVe93vbQ",
+   "duration_seconds": 368,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-050",
+   "title": "Allocation reports (newer)",
+   "url": "https://www.youtube.com/watch?v=cf45--A55po",
+   "duration_seconds": 383,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-051",
+   "title": "Manufacturing in one step",
+   "url": "https://www.youtube.com/watch?v=Ha_iKYLFsYk",
+   "duration_seconds": 489,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-052",
+   "title": "Scrap orders (newer)",
+   "url": "https://www.youtube.com/watch?v=S4s_cGdzXyM",
+   "duration_seconds": 372,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-053",
+   "title": "Unbuild orders (newer)",
+   "url": "https://www.youtube.com/watch?v=2Y6FDX8V_tA",
+   "duration_seconds": 330,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-054",
+   "title": "Master Production Schedule part 2",
+   "url": "https://www.youtube.com/watch?v=tkU9KHZQOtY",
+   "duration_seconds": 421,
+   "timestamps": []
+  },
+  {
+   "code": "VID-MRP-055",
+   "title": "Manufacturing planning (newer)",
+   "url": "https://www.youtube.com/watch?v=NFTX095BEy4",
+   "duration_seconds": 560,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-001",
+   "title": "CRM basics: pipelines and opportunities",
+   "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+   "duration_seconds": 572,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 56,
+     "label": "Pipelines"
+    },
+    {
+     "seconds": 170,
+     "label": "Create opportunities"
+    },
+    {
+     "seconds": 268,
+     "label": "Scheduled activities"
+    },
+    {
+     "seconds": 414,
+     "label": "Moving opportunities"
+    },
+    {
+     "seconds": 468,
+     "label": "Opportunity form"
+    },
+    {
+     "seconds": 555,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-CRM-002",
+   "title": "Lead generation",
+   "url": "https://www.youtube.com/watch?v=7i_p4xMpPJQ",
+   "duration_seconds": 1013,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-003",
+   "title": "Sales teams",
+   "url": "https://www.youtube.com/watch?v=zMEzqMR3f8s",
+   "duration_seconds": 684,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-004",
+   "title": "Gamification (2022)",
+   "url": "https://www.youtube.com/watch?v=XL4-or5_T9Y",
+   "duration_seconds": 527,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-005",
+   "title": "Reporting and forecasting",
+   "url": "https://www.youtube.com/watch?v=1AB7FGuNn-k",
+   "duration_seconds": 405,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-006",
+   "title": "Predictive lead scoring (2022)",
+   "url": "https://www.youtube.com/watch?v=5fMrMIjcqso",
+   "duration_seconds": 468,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-007",
+   "title": "Activities (2022)",
+   "url": "https://www.youtube.com/watch?v=WStp80x8hIE",
+   "duration_seconds": 739,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-008",
+   "title": "Probabilities and sales teams",
+   "url": "https://www.youtube.com/watch?v=eFe-yv_fkFI",
+   "duration_seconds": 542,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 84,
+     "label": "Probability"
+    },
+    {
+     "seconds": 286,
+     "label": "Sales teams"
+    },
+    {
+     "seconds": 525,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-CRM-009",
+   "title": "Gamification (2024)",
+   "url": "https://www.youtube.com/watch?v=Hs08DaYWI3M",
+   "duration_seconds": 522,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 75,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 123,
+     "label": "Goal definitions"
+    },
+    {
+     "seconds": 201,
+     "label": "Goal challenges"
+    },
+    {
+     "seconds": 505,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-CRM-010",
+   "title": "Marketing attribution report",
+   "url": "https://www.youtube.com/watch?v=lKvueXqSNmQ",
+   "duration_seconds": 387,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-011",
+   "title": "Sales teams setup and lead assignment",
+   "url": "https://www.youtube.com/watch?v=27UYtZJ9HKI",
+   "duration_seconds": 475,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-012",
+   "title": "CRM basics part 2: activities and moving opportunities",
+   "url": "https://www.youtube.com/watch?v=c0vTFtwZlVI",
+   "duration_seconds": 423,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 40,
+     "label": "Recap"
+    },
+    {
+     "seconds": 53,
+     "label": "Activities from Kanban"
+    },
+    {
+     "seconds": 76,
+     "label": "Schedule an activity"
+    },
+    {
+     "seconds": 183,
+     "label": "Chatter history"
+    },
+    {
+     "seconds": 220,
+     "label": "Move stages"
+    },
+    {
+     "seconds": 256,
+     "label": "Stages overview"
+    },
+    {
+     "seconds": 300,
+     "label": "Card details"
+    },
+    {
+     "seconds": 377,
+     "label": "Updating opportunities"
+    },
+    {
+     "seconds": 400,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-CRM-013",
+   "title": "Sales team reporting",
+   "url": "https://www.youtube.com/watch?v=uypSO1MBMrw",
+   "duration_seconds": 561,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-014",
+   "title": "CRM scheduling activities",
+   "url": "https://www.youtube.com/watch?v=pPNuQNZzSLY",
+   "duration_seconds": 378,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 48,
+     "label": "Pipeline"
+    },
+    {
+     "seconds": 62,
+     "label": "Activities overview"
+    },
+    {
+     "seconds": 133,
+     "label": "Schedule an activity"
+    },
+    {
+     "seconds": 192,
+     "label": "Calendar integration"
+    },
+    {
+     "seconds": 243,
+     "label": "Share availability"
+    },
+    {
+     "seconds": 284,
+     "label": "Chatter"
+    },
+    {
+     "seconds": 303,
+     "label": "Attendee view"
+    },
+    {
+     "seconds": 345,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-CRM-015",
+   "title": "CRM activity automations and reporting",
+   "url": "https://www.youtube.com/watch?v=r9NEJ7fWfWQ",
+   "duration_seconds": 591,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 40,
+     "label": "Activities overview"
+    },
+    {
+     "seconds": 55,
+     "label": "Activity types"
+    },
+    {
+     "seconds": 69,
+     "label": "Type settings"
+    },
+    {
+     "seconds": 210,
+     "label": "Next activity automations"
+    },
+    {
+     "seconds": 345,
+     "label": "Triggered flow"
+    },
+    {
+     "seconds": 383,
+     "label": "Schedule activity"
+    },
+    {
+     "seconds": 404,
+     "label": "Chatter and completion"
+    },
+    {
+     "seconds": 465,
+     "label": "Activity reports"
+    },
+    {
+     "seconds": 512,
+     "label": "List view"
+    },
+    {
+     "seconds": 533,
+     "label": "Pivot table"
+    },
+    {
+     "seconds": 558,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-CRM-016",
+   "title": "Predictive lead scoring (2025)",
+   "url": "https://www.youtube.com/watch?v=cSML0JkQ0Hg",
+   "duration_seconds": 510,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-017",
+   "title": "CRM leads",
+   "url": "https://www.youtube.com/watch?v=B3EESqfAoVE",
+   "duration_seconds": 466,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 22,
+     "label": "Leads versus opportunities"
+    },
+    {
+     "seconds": 66,
+     "label": "Enabling leads"
+    },
+    {
+     "seconds": 94,
+     "label": "Dashboard"
+    },
+    {
+     "seconds": 107,
+     "label": "Email alias"
+    },
+    {
+     "seconds": 129,
+     "label": "Create leads manually"
+    },
+    {
+     "seconds": 147,
+     "label": "Configuration and scoring"
+    },
+    {
+     "seconds": 251,
+     "label": "Probability"
+    },
+    {
+     "seconds": 297,
+     "label": "Sales team priority"
+    },
+    {
+     "seconds": 330,
+     "label": "Tags"
+    },
+    {
+     "seconds": 370,
+     "label": "Qualification filter"
+    },
+    {
+     "seconds": 418,
+     "label": "Team organization"
+    },
+    {
+     "seconds": 446,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-CRM-018",
+   "title": "Won and lost opportunities",
+   "url": "https://www.youtube.com/watch?v=u6kfb1oyneU",
+   "duration_seconds": 417,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-019",
+   "title": "CRM basics: all about activities",
+   "url": "https://www.youtube.com/watch?v=rr4kezi9w28",
+   "duration_seconds": 393,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-020",
+   "title": "CRM leads from websites",
+   "url": "https://www.youtube.com/watch?v=y3ZVeeM3WEc",
+   "duration_seconds": 430,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-021",
+   "title": "Activity plans",
+   "url": "https://www.youtube.com/watch?v=7QmhZrmA7SA",
+   "duration_seconds": 344,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-022",
+   "title": "Custom activities",
+   "url": "https://www.youtube.com/watch?v=FSG9fOkxxBM",
+   "duration_seconds": 475,
+   "timestamps": []
+  },
+  {
+   "code": "VID-CRM-023",
+   "title": "CRM pipeline analysis reports",
+   "url": "https://www.youtube.com/watch?v=WsOAEc89BwY",
+   "duration_seconds": 513,
+   "timestamps": []
+  },
+  {
+   "code": "VID-PUR-001",
+   "title": "Purchase and RFQ basics",
+   "url": "https://www.youtube.com/watch?v=LX_kRgiqUj0",
+   "duration_seconds": 346,
+   "timestamps": []
+  },
+  {
+   "code": "VID-PUR-002",
+   "title": "Paying your first vendor",
+   "url": "https://www.youtube.com/watch?v=fge0ttQ94Xg",
+   "duration_seconds": 391,
+   "timestamps": []
+  },
+  {
+   "code": "VID-PUR-003",
+   "title": "Vendor pricelist",
+   "url": "https://www.youtube.com/watch?v=MtO2XNCE-xw",
+   "duration_seconds": 287,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 31,
+     "label": "Vendor pricelist per product"
+    },
+    {
+     "seconds": 86,
+     "label": "Vendor discount"
+    },
+    {
+     "seconds": 152,
+     "label": "Import vendor pricelist"
+    },
+    {
+     "seconds": 230,
+     "label": "Automatic price adjustment"
+    },
+    {
+     "seconds": 274,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-PUR-004",
+   "title": "Approvals and warnings",
+   "url": "https://www.youtube.com/watch?v=VubhZlCYDp0",
+   "duration_seconds": 431,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 47,
+     "label": "PO approval setup"
+    },
+    {
+     "seconds": 83,
+     "label": "User settings"
+    },
+    {
+     "seconds": 132,
+     "label": "Warnings setup"
+    },
+    {
+     "seconds": 248,
+     "label": "Blocking message"
+    },
+    {
+     "seconds": 303,
+     "label": "Warnings and blocks"
+    },
+    {
+     "seconds": 377,
+     "label": "Approve RFQ"
+    },
+    {
+     "seconds": 410,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-PUR-005",
+   "title": "Alternative RFQs",
+   "url": "https://www.youtube.com/watch?v=YUTArZ4STcM",
+   "duration_seconds": 413,
+   "timestamps": []
+  },
+  {
+   "code": "VID-PUR-006",
+   "title": "Blanket orders",
+   "url": "https://www.youtube.com/watch?v=qybxkC1tENs",
+   "duration_seconds": 482,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 54,
+     "label": "Create blanket order"
+    },
+    {
+     "seconds": 175,
+     "label": "Create RFQ or orders"
+    },
+    {
+     "seconds": 282,
+     "label": "Reporting"
+    },
+    {
+     "seconds": 344,
+     "label": "Bill blanket order"
+    },
+    {
+     "seconds": 456,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-PUR-007",
+   "title": "Bill control",
+   "url": "https://www.youtube.com/watch?v=Yu48MWUVxgI",
+   "duration_seconds": 326,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 44,
+     "label": "Control policy (company)"
+    },
+    {
+     "seconds": 97,
+     "label": "Control policy (product)"
+    },
+    {
+     "seconds": 137,
+     "label": "Received quantities"
+    },
+    {
+     "seconds": 240,
+     "label": "Ordered quantities"
+    },
+    {
+     "seconds": 306,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-PUR-008",
+   "title": "Purchase templates",
+   "url": "https://www.youtube.com/watch?v=xjdqJVy6VUo",
+   "duration_seconds": 272,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 42,
+     "label": "Configuration"
+    },
+    {
+     "seconds": 60,
+     "label": "Create template"
+    },
+    {
+     "seconds": 150,
+     "label": "Existing orders"
+    },
+    {
+     "seconds": 195,
+     "label": "Conclusion"
+    }
+   ]
+  },
+  {
+   "code": "VID-PUR-009",
+   "title": "EDI purchase to sales order",
+   "url": "https://www.youtube.com/watch?v=KI78WxaAJg8",
+   "duration_seconds": 255,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 55,
+     "label": "Create purchase order"
+    },
+    {
+     "seconds": 106,
+     "label": "Create XML file"
+    },
+    {
+     "seconds": 180,
+     "label": "Upload XML file"
+    },
+    {
+     "seconds": 239,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-PUR-010",
+   "title": "Suggested quantities on purchase orders",
+   "url": "https://www.youtube.com/watch?v=LK1UpEUBOCw",
+   "duration_seconds": 473,
+   "timestamps": []
+  },
+  {
+   "code": "VID-PUR-011",
+   "title": "Call for tenders (alternative RFQs)",
+   "url": "https://www.youtube.com/watch?v=Z0Y9Xo6rSjI",
+   "duration_seconds": 559,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-001",
+   "title": "Product creation",
+   "url": "https://www.youtube.com/watch?v=b5eVusXHEvg",
+   "duration_seconds": 353,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-002",
+   "title": "Product variants",
+   "url": "https://www.youtube.com/watch?v=afMyzJIKVw8",
+   "duration_seconds": 323,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-003",
+   "title": "Product combos (Jan 2026)",
+   "url": "https://www.youtube.com/watch?v=H8e2CakLhaQ",
+   "duration_seconds": 395,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 42,
+     "label": "Combo choices"
+    },
+    {
+     "seconds": 245,
+     "label": "Combo creation and use"
+    },
+    {
+     "seconds": 380,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-004",
+   "title": "Receipts and invoices",
+   "url": "https://www.youtube.com/watch?v=w_DKgHcIV0U",
+   "duration_seconds": 438,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 27,
+     "label": "Settings"
+    },
+    {
+     "seconds": 164,
+     "label": "Invoice generation"
+    },
+    {
+     "seconds": 420,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-005",
+   "title": "Payment methods (2025)",
+   "url": "https://www.youtube.com/watch?v=eHr4tS8Wmss",
+   "duration_seconds": 273,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-006",
+   "title": "Online food delivery",
+   "url": "https://www.youtube.com/watch?v=nN0YiLXjr3c",
+   "duration_seconds": 322,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-007",
+   "title": "Set up pricelists",
+   "url": "https://www.youtube.com/watch?v=C10IWU7oEQU",
+   "duration_seconds": 341,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-008",
+   "title": "Build loyalty",
+   "url": "https://www.youtube.com/watch?v=cBh_hZjkPIU",
+   "duration_seconds": 355,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-009",
+   "title": "Preparation display",
+   "url": "https://www.youtube.com/watch?v=mgzo2HgmN5U",
+   "duration_seconds": 243,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-010",
+   "title": "Set up printers",
+   "url": "https://www.youtube.com/watch?v=CqV29x-7tRE",
+   "duration_seconds": 305,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-011",
+   "title": "Payment terminals (Viva.com)",
+   "url": "https://www.youtube.com/watch?v=nfnekkigFXs",
+   "duration_seconds": 310,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-012",
+   "title": "Sell products",
+   "url": "https://www.youtube.com/watch?v=3pfUEX2B3Z4",
+   "duration_seconds": 166,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-013",
+   "title": "Refund customers",
+   "url": "https://www.youtube.com/watch?v=rQrjFex8-yg",
+   "duration_seconds": 198,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-014",
+   "title": "Handle quotations",
+   "url": "https://www.youtube.com/watch?v=RTHx4qY6AJ4",
+   "duration_seconds": 266,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-015",
+   "title": "Ship later",
+   "url": "https://www.youtube.com/watch?v=QeUI8d0RBfE",
+   "duration_seconds": 228,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-016",
+   "title": "Manage presets",
+   "url": "https://www.youtube.com/watch?v=mTXTgpBuLBY",
+   "duration_seconds": 479,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 40,
+     "label": "Preset form"
+    },
+    {
+     "seconds": 316,
+     "label": "Presets use"
+    },
+    {
+     "seconds": 464,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-017",
+   "title": "Booking",
+   "url": "https://www.youtube.com/watch?v=t_MCzbETS4k",
+   "duration_seconds": 573,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 32,
+     "label": "Settings and appointment type"
+    },
+    {
+     "seconds": 449,
+     "label": "Booking management"
+    },
+    {
+     "seconds": 555,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-018",
+   "title": "Floors and tables",
+   "url": "https://www.youtube.com/watch?v=XVhrrXhenwY",
+   "duration_seconds": 235,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-019",
+   "title": "Courses",
+   "url": "https://www.youtube.com/watch?v=5W2S9HwSrDQ",
+   "duration_seconds": 356,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 19,
+     "label": "Course creation"
+    },
+    {
+     "seconds": 252,
+     "label": "Course transfer"
+    },
+    {
+     "seconds": 343,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-020",
+   "title": "Self-ordering kiosk",
+   "url": "https://www.youtube.com/watch?v=pdtrg1Lt-FQ",
+   "duration_seconds": 248,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-021",
+   "title": "Bill splitting",
+   "url": "https://www.youtube.com/watch?v=njUpZPk4VNo",
+   "duration_seconds": 258,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 25,
+     "label": "Bill splitting"
+    },
+    {
+     "seconds": 247,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-022",
+   "title": "Blackbox",
+   "url": "https://www.youtube.com/watch?v=q5gbbepaxPE",
+   "duration_seconds": 888,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-023",
+   "title": "Adyen",
+   "url": "https://www.youtube.com/watch?v=g5h3rcVjlpw",
+   "duration_seconds": 386,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-024",
+   "title": "Cash drawer",
+   "url": "https://www.youtube.com/watch?v=CWeUR7W2QBY",
+   "duration_seconds": 205,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-025",
+   "title": "Worldline",
+   "url": "https://www.youtube.com/watch?v=pjTH_RvQJY0",
+   "duration_seconds": 488,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-026",
+   "title": "Scales",
+   "url": "https://www.youtube.com/watch?v=vGNe-PmulAA",
+   "duration_seconds": 429,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-027",
+   "title": "Stripe",
+   "url": "https://www.youtube.com/watch?v=5RkyU-hhr2M",
+   "duration_seconds": 489,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-028",
+   "title": "Barcode scanner",
+   "url": "https://www.youtube.com/watch?v=-Yjq_Am4dc0",
+   "duration_seconds": 233,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-029",
+   "title": "Ingenico",
+   "url": "https://www.youtube.com/watch?v=CVdF2552568",
+   "duration_seconds": 435,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-030",
+   "title": "Customer display",
+   "url": "https://www.youtube.com/watch?v=shC0LJAhSDQ",
+   "duration_seconds": 397,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-031",
+   "title": "Receipt printers without IoT",
+   "url": "https://www.youtube.com/watch?v=OUUi6N_xT-U",
+   "duration_seconds": 726,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-032",
+   "title": "Receipt printers with IoT",
+   "url": "https://www.youtube.com/watch?v=ORojunUs5Bs",
+   "duration_seconds": 317,
+   "timestamps": []
+  },
+  {
+   "code": "VID-POS-033",
+   "title": "Automatic SSL certificate configuration",
+   "url": "https://www.youtube.com/watch?v=v8IiyE0ucug",
+   "duration_seconds": 257,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "What you need to know"
+    },
+    {
+     "seconds": 73,
+     "label": "Configuration"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-034",
+   "title": "Fundamentals of the IoT",
+   "url": "https://www.youtube.com/watch?v=XKuDb685LIQ",
+   "duration_seconds": 1068,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Introduction"
+    },
+    {
+     "seconds": 25,
+     "label": "What is IoT"
+    },
+    {
+     "seconds": 57,
+     "label": "Working without IoT"
+    },
+    {
+     "seconds": 97,
+     "label": "Types"
+    },
+    {
+     "seconds": 129,
+     "label": "Physical IoT configuration"
+    },
+    {
+     "seconds": 298,
+     "label": "DNS"
+    },
+    {
+     "seconds": 318,
+     "label": "Pairing code"
+    },
+    {
+     "seconds": 345,
+     "label": "Test connection"
+    },
+    {
+     "seconds": 378,
+     "label": "Best practices"
+    },
+    {
+     "seconds": 424,
+     "label": "Virtual IoT"
+    },
+    {
+     "seconds": 570,
+     "label": "Firewall"
+    },
+    {
+     "seconds": 640,
+     "label": "Principles"
+    },
+    {
+     "seconds": 706,
+     "label": "SSL certificate"
+    },
+    {
+     "seconds": 734,
+     "label": "IoT homepage"
+    },
+    {
+     "seconds": 776,
+     "label": "Troubleshooting"
+    },
+    {
+     "seconds": 981,
+     "label": "Restart"
+    },
+    {
+     "seconds": 1027,
+     "label": "Uninstall virtual IoT"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-035",
+   "title": "Setting up a kiosk",
+   "url": "https://www.youtube.com/watch?v=qwQ695rO-eA",
+   "duration_seconds": 416,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 49,
+     "label": "Hardware"
+    },
+    {
+     "seconds": 131,
+     "label": "Kiosk configuration"
+    },
+    {
+     "seconds": 199,
+     "label": "Orders and tickets"
+    },
+    {
+     "seconds": 259,
+     "label": "Payment integration"
+    },
+    {
+     "seconds": 336,
+     "label": "Troubleshooting"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-036",
+   "title": "Local network access",
+   "url": "https://www.youtube.com/watch?v=FwOAZlOo1hQ",
+   "duration_seconds": 449,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 32,
+     "label": "Prerequisites"
+    },
+    {
+     "seconds": 156,
+     "label": "Hardware setup"
+    },
+    {
+     "seconds": 275,
+     "label": "Browser flags and iOS"
+    },
+    {
+     "seconds": 316,
+     "label": "Configure LNA"
+    },
+    {
+     "seconds": 364,
+     "label": "Connect in POS"
+    },
+    {
+     "seconds": 395,
+     "label": "Troubleshooting"
+    },
+    {
+     "seconds": 431,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-037",
+   "title": "Mollie",
+   "url": "https://www.youtube.com/watch?v=fIoW4prnvdc",
+   "duration_seconds": 281,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 27,
+     "label": "Expectations"
+    },
+    {
+     "seconds": 73,
+     "label": "Credentials"
+    },
+    {
+     "seconds": 122,
+     "label": "Payment method"
+    },
+    {
+     "seconds": 158,
+     "label": "Connect terminal"
+    },
+    {
+     "seconds": 200,
+     "label": "Online payments"
+    },
+    {
+     "seconds": 273,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-038",
+   "title": "Android POS system device",
+   "url": "https://www.youtube.com/watch?v=pSehp8HQYA0",
+   "duration_seconds": 465,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 26,
+     "label": "iMin device"
+    },
+    {
+     "seconds": 68,
+     "label": "Supported devices"
+    },
+    {
+     "seconds": 83,
+     "label": "Requirements"
+    },
+    {
+     "seconds": 118,
+     "label": "Preparing device"
+    },
+    {
+     "seconds": 164,
+     "label": "Security certificate"
+    },
+    {
+     "seconds": 208,
+     "label": "Connecting to Odoo"
+    },
+    {
+     "seconds": 329,
+     "label": "Important information"
+    },
+    {
+     "seconds": 438,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-039",
+   "title": "Cash and card payment methods",
+   "url": "https://www.youtube.com/watch?v=5g8SxQlEcls",
+   "duration_seconds": 276,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 17,
+     "label": "Cash methods"
+    },
+    {
+     "seconds": 33,
+     "label": "Creating methods"
+    },
+    {
+     "seconds": 157,
+     "label": "Methods in register"
+    },
+    {
+     "seconds": 258,
+     "label": "Outro"
+    }
+   ]
+  },
+  {
+   "code": "VID-POS-040",
+   "title": "Product combos (Dec 2026)",
+   "url": "https://www.youtube.com/watch?v=j7dtLWTH0PI",
+   "duration_seconds": 270,
+   "timestamps": [
+    {
+     "seconds": 0,
+     "label": "Intro"
+    },
+    {
+     "seconds": 31,
+     "label": "Combo choices"
+    },
+    {
+     "seconds": 124,
+     "label": "Combo product"
+    },
+    {
+     "seconds": 176,
+     "label": "Using at register"
+    },
+    {
+     "seconds": 252,
+     "label": "Outro"
+    }
+   ]
+  }
+ ]
+}

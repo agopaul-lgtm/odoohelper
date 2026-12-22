@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "code": "SAMPLE-CRM",
+      "title": "SAMPLE: CRM first steps",
+      "description": "Sample content demonstrating the format. Generic Odoo, not an RSL procedure.",
+      "module": "CRM",
+      "level": "essential",
+      "status": "published"
+    },
+    {
+      "code": "SAMPLE-ACC",
+      "title": "SAMPLE: Customer invoices",
+      "description": "Sample content demonstrating the format. Generic Odoo, not an RSL procedure.",
+      "module": "Accounting",
+      "level": "essential",
+      "status": "published"
+    }
+  ]
+}

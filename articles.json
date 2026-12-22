@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "code": "SAMPLE-KB-CRM-001",
+      "module": "CRM",
+      "title": "SAMPLE: Create a sales opportunity",
+      "odoo_version": "20.0",
+      "summary": "Sample article for testing search and the assistant.",
+      "prerequisites": [
+        "Access to the CRM app"
+      ],
+      "steps": [
+        "Open the CRM app.",
+        "Click New in the pipeline.",
+        "Enter the opportunity name and customer, then add it."
+      ],
+      "troubleshooting": [
+        "If you cannot see the CRM app, ask IT to check your access."
+      ],
+      "keywords": [
+        "lead",
+        "opportunity",
+        "pipeline",
+        "enquiry"
+      ],
+      "training_groups": [
+        "TG02"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+          "seconds": 170,
+          "label": "Create opportunities"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://www.odoo.com/documentation/20.0/applications/sales/crm.html",
+          "title": "Odoo CRM documentation"
+        }
+      ],
+      "source": "sample"
+    },
+    {
+      "code": "SAMPLE-KB-ACC-001",
+      "module": "Accounting",
+      "title": "SAMPLE: Create and confirm a customer invoice",
+      "odoo_version": "20.0",
+      "summary": "Sample article for testing search and the assistant.",
+      "prerequisites": [
+        "Invoicing access"
+      ],
+      "steps": [
+        "Open Accounting, Customers, Invoices.",
+        "Click New, choose the customer and add lines.",
+        "Review, then click Confirm to post the invoice."
+      ],
+      "troubleshooting": [
+        "If you cannot post, ask Accounting whether a lock date or missing permission applies."
+      ],
+      "keywords": [
+        "invoice",
+        "billing",
+        "post"
+      ],
+      "training_groups": [
+        "TG06"
+      ],
+      "videos": [
+        {
+          "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+          "seconds": 27,
+          "label": "Invoice creation"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/customer_invoices.html",
+          "title": "Customer invoices"
+        }
+      ],
+      "source": "sample"
+    }
+  ]
+}

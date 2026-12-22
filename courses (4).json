@@ -1,0 +1,207 @@
+{
+ "items": [
+  {
+   "code": "CRS-GENERAL-ESS",
+   "title": "General: essential",
+   "module": "General",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-GENERAL-ADV",
+   "title": "General: advanced",
+   "module": "General",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-CONTACTS-ESS",
+   "title": "Contacts: essential",
+   "module": "Contacts",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-CONTACTS-ADV",
+   "title": "Contacts: advanced",
+   "module": "Contacts",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-MULTI-COMPANY-ESS",
+   "title": "Multi-company: essential",
+   "module": "Multi-company",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-MULTI-COMPANY-ADV",
+   "title": "Multi-company: advanced",
+   "module": "Multi-company",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-CRM-ESS",
+   "title": "CRM: essential",
+   "module": "CRM",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-SALES-ESS",
+   "title": "Sales: essential",
+   "module": "Sales",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-SALES-OPT",
+   "title": "Sales: optional",
+   "module": "Sales",
+   "level": "optional",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-PURCHASING-ESS",
+   "title": "Purchasing: essential",
+   "module": "Purchasing",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-PURCHASING-OPT",
+   "title": "Purchasing: optional",
+   "module": "Purchasing",
+   "level": "optional",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-PURCHASING-ADV",
+   "title": "Purchasing: advanced",
+   "module": "Purchasing",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-INVENTORY-ESS",
+   "title": "Inventory: essential",
+   "module": "Inventory",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-INVENTORY-OPT",
+   "title": "Inventory: optional",
+   "module": "Inventory",
+   "level": "optional",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-INVENTORY-ADV",
+   "title": "Inventory: advanced",
+   "module": "Inventory",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-MANUFACTURING-OPT",
+   "title": "Manufacturing: optional",
+   "module": "Manufacturing",
+   "level": "optional",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-MANUFACTURING-ESS",
+   "title": "Manufacturing: essential",
+   "module": "Manufacturing",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-MANUFACTURING-ADV",
+   "title": "Manufacturing: advanced",
+   "module": "Manufacturing",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-POINT-OF-SALE-ESS",
+   "title": "Point of Sale: essential",
+   "module": "Point of Sale",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-POINT-OF-SALE-ADV",
+   "title": "Point of Sale: advanced",
+   "module": "Point of Sale",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-ACCOUNTING-ESS",
+   "title": "Accounting: essential",
+   "module": "Accounting",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-ACCOUNTING-OPT",
+   "title": "Accounting: optional",
+   "module": "Accounting",
+   "level": "optional",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-ACCOUNTING-ADV",
+   "title": "Accounting: advanced",
+   "module": "Accounting",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-REPORTING-ESS",
+   "title": "Reporting: essential",
+   "module": "Reporting",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-ACCESS-ESS",
+   "title": "Access: essential",
+   "module": "Access",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-APPROVALS-OPT",
+   "title": "Approvals: optional",
+   "module": "Approvals",
+   "level": "optional",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-APPROVALS-ADV",
+   "title": "Approvals: advanced",
+   "module": "Approvals",
+   "level": "advanced",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-TROUBLESHOOTING-ESS",
+   "title": "Troubleshooting: essential",
+   "module": "Troubleshooting",
+   "level": "essential",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  },
+  {
+   "code": "CRS-OTHER-APPS-OPT",
+   "title": "Other apps: optional",
+   "module": "Other apps",
+   "level": "optional",
+   "description": "Generic Odoo training converted from research. Review against the RSL configuration before publishing."
+  }
+ ]
+}

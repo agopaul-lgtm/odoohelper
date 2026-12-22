@@ -1,0 +1,564 @@
+{
+ "items": [
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG01",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-CONTACTS-ESS",
+   "group_code": "TG01",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG01",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG01",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-APPROVALS-OPT",
+   "group_code": "TG01",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG02",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-CONTACTS-ESS",
+   "group_code": "TG02",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG02",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-CRM-ESS",
+   "group_code": "TG02",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-SALES-ESS",
+   "group_code": "TG02",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-INVENTORY-ESS",
+   "group_code": "TG02",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "group_code": "TG02",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-REPORTING-ESS",
+   "group_code": "TG02",
+   "sequence": 8
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG02",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-SALES-OPT",
+   "group_code": "TG02",
+   "sequence": 10
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG03",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-CONTACTS-ESS",
+   "group_code": "TG03",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG03",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-PURCHASING-ESS",
+   "group_code": "TG03",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-INVENTORY-ESS",
+   "group_code": "TG03",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "group_code": "TG03",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG03",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-PURCHASING-OPT",
+   "group_code": "TG03",
+   "sequence": 8
+  },
+  {
+   "course_code": "CRS-INVENTORY-OPT",
+   "group_code": "TG03",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-APPROVALS-OPT",
+   "group_code": "TG03",
+   "sequence": 10
+  },
+  {
+   "course_code": "CRS-PURCHASING-ADV",
+   "group_code": "TG03",
+   "sequence": 11
+  },
+  {
+   "course_code": "CRS-INVENTORY-ADV",
+   "group_code": "TG03",
+   "sequence": 12
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "group_code": "TG03",
+   "sequence": 13
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "group_code": "TG03",
+   "sequence": 14
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG04",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG04",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-SALES-ESS",
+   "group_code": "TG04",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-PURCHASING-ESS",
+   "group_code": "TG04",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-INVENTORY-ESS",
+   "group_code": "TG04",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "group_code": "TG04",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG04",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-INVENTORY-OPT",
+   "group_code": "TG04",
+   "sequence": 8
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ADV",
+   "group_code": "TG04",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-INVENTORY-ADV",
+   "group_code": "TG04",
+   "sequence": 10
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG05",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG05",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-INVENTORY-ESS",
+   "group_code": "TG05",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "group_code": "TG05",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG05",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-INVENTORY-OPT",
+   "group_code": "TG05",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-OPT",
+   "group_code": "TG05",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "group_code": "TG05",
+   "sequence": 8
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG06",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-CONTACTS-ESS",
+   "group_code": "TG06",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG06",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-SALES-ESS",
+   "group_code": "TG06",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-PURCHASING-ESS",
+   "group_code": "TG06",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-INVENTORY-ESS",
+   "group_code": "TG06",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "group_code": "TG06",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "group_code": "TG06",
+   "sequence": 8
+  },
+  {
+   "course_code": "CRS-REPORTING-ESS",
+   "group_code": "TG06",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG06",
+   "sequence": 10
+  },
+  {
+   "course_code": "CRS-PURCHASING-OPT",
+   "group_code": "TG06",
+   "sequence": 11
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-OPT",
+   "group_code": "TG06",
+   "sequence": 12
+  },
+  {
+   "course_code": "CRS-APPROVALS-OPT",
+   "group_code": "TG06",
+   "sequence": 13
+  },
+  {
+   "course_code": "CRS-CONTACTS-ADV",
+   "group_code": "TG06",
+   "sequence": 14
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ADV",
+   "group_code": "TG06",
+   "sequence": 15
+  },
+  {
+   "course_code": "CRS-INVENTORY-ADV",
+   "group_code": "TG06",
+   "sequence": 16
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "group_code": "TG06",
+   "sequence": 17
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG07",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-CONTACTS-ESS",
+   "group_code": "TG07",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG07",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-SALES-ESS",
+   "group_code": "TG07",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-INVENTORY-ESS",
+   "group_code": "TG07",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "group_code": "TG07",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG07",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-CRM-ESS",
+   "group_code": "TG07",
+   "sequence": 8
+  },
+  {
+   "course_code": "CRS-SALES-OPT",
+   "group_code": "TG07",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-INVENTORY-OPT",
+   "group_code": "TG07",
+   "sequence": 10
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG08",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG08",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-CRM-ESS",
+   "group_code": "TG08",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-INVENTORY-ESS",
+   "group_code": "TG08",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "group_code": "TG08",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-REPORTING-ESS",
+   "group_code": "TG08",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG08",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-SALES-ESS",
+   "group_code": "TG08",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-SALES-OPT",
+   "group_code": "TG08",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-PURCHASING-ESS",
+   "group_code": "TG08",
+   "sequence": 10
+  },
+  {
+   "course_code": "CRS-INVENTORY-OPT",
+   "group_code": "TG08",
+   "sequence": 11
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-OPT",
+   "group_code": "TG08",
+   "sequence": 12
+  },
+  {
+   "course_code": "CRS-APPROVALS-OPT",
+   "group_code": "TG08",
+   "sequence": 13
+  },
+  {
+   "course_code": "CRS-OTHER-APPS-OPT",
+   "group_code": "TG08",
+   "sequence": 14
+  },
+  {
+   "course_code": "CRS-GENERAL-ADV",
+   "group_code": "TG08",
+   "sequence": 15
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ADV",
+   "group_code": "TG08",
+   "sequence": 16
+  },
+  {
+   "course_code": "CRS-PURCHASING-ADV",
+   "group_code": "TG08",
+   "sequence": 17
+  },
+  {
+   "course_code": "CRS-INVENTORY-ADV",
+   "group_code": "TG08",
+   "sequence": 18
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "group_code": "TG08",
+   "sequence": 19
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "group_code": "TG08",
+   "sequence": 20
+  },
+  {
+   "course_code": "CRS-GENERAL-ESS",
+   "group_code": "TG09",
+   "sequence": 1
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "group_code": "TG09",
+   "sequence": 2
+  },
+  {
+   "course_code": "CRS-REPORTING-ESS",
+   "group_code": "TG09",
+   "sequence": 3
+  },
+  {
+   "course_code": "CRS-ACCESS-ESS",
+   "group_code": "TG09",
+   "sequence": 4
+  },
+  {
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "group_code": "TG09",
+   "sequence": 5
+  },
+  {
+   "course_code": "CRS-SALES-OPT",
+   "group_code": "TG09",
+   "sequence": 6
+  },
+  {
+   "course_code": "CRS-INVENTORY-OPT",
+   "group_code": "TG09",
+   "sequence": 7
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-OPT",
+   "group_code": "TG09",
+   "sequence": 8
+  },
+  {
+   "course_code": "CRS-OTHER-APPS-OPT",
+   "group_code": "TG09",
+   "sequence": 9
+  },
+  {
+   "course_code": "CRS-GENERAL-ADV",
+   "group_code": "TG09",
+   "sequence": 10
+  },
+  {
+   "course_code": "CRS-CONTACTS-ADV",
+   "group_code": "TG09",
+   "sequence": 11
+  },
+  {
+   "course_code": "CRS-MULTI-COMPANY-ADV",
+   "group_code": "TG09",
+   "sequence": 12
+  },
+  {
+   "course_code": "CRS-PURCHASING-ADV",
+   "group_code": "TG09",
+   "sequence": 13
+  },
+  {
+   "course_code": "CRS-INVENTORY-ADV",
+   "group_code": "TG09",
+   "sequence": 14
+  },
+  {
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "group_code": "TG09",
+   "sequence": 15
+  },
+  {
+   "course_code": "CRS-POINT-OF-SALE-ADV",
+   "group_code": "TG09",
+   "sequence": 16
+  },
+  {
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "group_code": "TG09",
+   "sequence": 17
+  },
+  {
+   "course_code": "CRS-APPROVALS-ADV",
+   "group_code": "TG09",
+   "sequence": 18
+  }
+ ]
+}

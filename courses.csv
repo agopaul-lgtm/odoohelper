@@ -1,0 +1,3 @@
+code,title,description,module,level,status
+SAMPLE-CRM,SAMPLE: CRM first steps,"Sample content demonstrating the format. Generic Odoo, not an RSL procedure.",CRM,essential,published
+SAMPLE-ACC,SAMPLE: Customer invoices,"Sample content demonstrating the format. Generic Odoo, not an RSL procedure.",Accounting,essential,published

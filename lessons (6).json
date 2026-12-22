@@ -1,0 +1,632 @@
+{
+ "items": [
+  {
+   "code": "L-KB-NAV-001",
+   "course_code": "CRS-GENERAL-ESS",
+   "title": "Search, filter, group and save views",
+   "position": 1,
+   "walkthrough": "1. Open the app and its list view.\n2. Type in the search bar and pick the field to search on.\n3. Use the search dropdown for Filters, Group By and Favorites.\n4. Remove a preset filter chip if expected records are missing.\n5. For a repeated view, save the current search under Favorites.",
+   "exercise": "In a training database, filter quotations to your own, group by customer and save the search.",
+   "video_codes": [
+    "VID-GEN-001"
+   ]
+  },
+  {
+   "code": "L-KB-NAV-002",
+   "course_code": "CRS-GENERAL-ESS",
+   "title": "Apps, views, records and chatter activities",
+   "position": 2,
+   "walkthrough": "1. Open an app from the home menu.\n2. Switch between list, kanban and other views with the view buttons.\n3. Open a record and read its history in the chatter.\n4. Click Activity at the top of the chatter, choose type, date and assignee, then save.\n5. When finished, click Mark Done and record the outcome.",
+   "exercise": "Schedule a call activity on a training contact, then mark it done with a note.",
+   "video_codes": [
+    "VID-GEN-001"
+   ]
+  },
+  {
+   "code": "L-KB-NAV-003",
+   "course_code": "CRS-GENERAL-ESS",
+   "title": "Sign-in security and two-factor authentication",
+   "position": 3,
+   "walkthrough": "1. Click your avatar, then My Preferences.\n2. Open the Security tab and click Enable 2FA.\n3. Confirm your password, scan the QR code with an authenticator app, enter the code and enable.\n4. At later logins enter the current code after your password.",
+   "exercise": "Describe to a partner who you contact if you lose your authenticator (do not enable on a shared training account).",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-NAV-004",
+   "course_code": "CRS-GENERAL-ADV",
+   "title": "Export and import data safely",
+   "position": 1,
+   "walkthrough": "1. Select records in a list view.\n2. Choose Export from the actions menu.\n3. Pick fields in order; save an export template for repeats.\n4. Click Export.\n5. Test any import on a training database with a few rows before loading more.",
+   "exercise": "Export five training contacts with name and phone using a saved template.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-CON-001",
+   "course_code": "CRS-CONTACTS-ESS",
+   "title": "Create and maintain customer and vendor contacts",
+   "position": 1,
+   "walkthrough": "1. Search for the contact first.\n2. Open Contacts and click New.\n3. Choose person or company and enter name, address, phone and email.\n4. Set salesperson, pricelist or payment terms on the Sales & Purchase tab only if your role allows.\n5. Save.",
+   "exercise": "Create a company with one delivery contact in the training database.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-CON-002",
+   "course_code": "CRS-CONTACTS-ADV",
+   "title": "Merge duplicate contacts",
+   "position": 1,
+   "walkthrough": "1. In Contacts, switch to list view and tick the duplicates.\n2. Open Actions and choose Merge.\n3. Remove any that are not true duplicates and choose the destination contact.\n4. Click Merge Contacts.",
+   "exercise": "Merge two deliberately duplicated training contacts.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-MCO-001",
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "title": "Work in the correct company or branch",
+   "position": 1,
+   "walkthrough": "1. Look at the company selector in the top-right header.\n2. Click it and select the company you are working for.\n3. Confirm the company on the document before saving or confirming.",
+   "exercise": "Switch companies in a training database and note which quotations appear.",
+   "video_codes": [
+    "VID-ACC-032"
+   ]
+  },
+  {
+   "code": "L-KB-MCO-002",
+   "course_code": "CRS-MULTI-COMPANY-ADV",
+   "title": "Inter-company transactions and transfers",
+   "position": 1,
+   "walkthrough": "1. Select the company in the selector and open Settings, Companies section.\n2. Enable Inter-Company Transactions and save.\n3. Choose which counterpart documents are created automatically.\n4. Test a full sale and purchase pair in a training database.",
+   "exercise": "Trace a training inter-company sale to its counterpart purchase.",
+   "video_codes": [
+    "VID-ACC-032"
+   ]
+  },
+  {
+   "code": "L-KB-CRM-001",
+   "course_code": "CRS-CRM-ESS",
+   "title": "Leads and opportunities: create, convert and move",
+   "position": 1,
+   "walkthrough": "1. If Leads is enabled, open CRM, Leads and open the lead.\n2. Check the Similar Leads button before converting.\n3. Click Convert to Opportunity and create or merge.\n4. In the pipeline, move the card to the next stage as the deal progresses.\n5. Schedule the next activity on every open opportunity.",
+   "exercise": "Create a roofing enquiry, convert it and move it two stages.",
+   "video_codes": [
+    "VID-CRM-001",
+    "VID-CRM-012",
+    "VID-CRM-017"
+   ]
+  },
+  {
+   "code": "L-KB-CRM-002",
+   "course_code": "CRS-CRM-ESS",
+   "title": "Won, lost and pipeline follow-up",
+   "position": 2,
+   "walkthrough": "1. Open the opportunity.\n2. Click Won when the customer accepts.\n3. Otherwise click Lost, choose a reason, add a note and click Mark as Lost.\n4. Review lost opportunities by removing default filters and filtering for Lost.",
+   "exercise": "Mark one training opportunity lost with a reason and find it again.",
+   "video_codes": [
+    "VID-CRM-018"
+   ]
+  },
+  {
+   "code": "L-KB-SAL-001",
+   "course_code": "CRS-SALES-ESS",
+   "title": "Create, send and confirm a quotation",
+   "position": 1,
+   "walkthrough": "1. Open Sales and click New (choose a template from the dropdown if offered).\n2. Select the customer and check pricelist, payment terms and expiration.\n3. Add products and quantities; check unit of measure and price.\n4. Preview, then Send.\n5. Click Confirm only after the customer accepts.",
+   "exercise": "Quote two roofing products to a training customer, preview and confirm.",
+   "video_codes": [
+    "VID-SAL-013",
+    "VID-SAL-012"
+   ]
+  },
+  {
+   "code": "L-KB-SAL-002",
+   "course_code": "CRS-SALES-OPT",
+   "title": "Quotation templates and PDF quote builder",
+   "position": 1,
+   "walkthrough": "1. Open Sales, Configuration, Templates and click New.\n2. Add products, sections and notes.\n3. Use the template from the New dropdown when quoting.\n4. For branded PDFs, configure the quote builder headers and footers and preview the result.",
+   "exercise": "Build a template with two sections and use it.",
+   "video_codes": [
+    "VID-SAL-017",
+    "VID-SAL-018",
+    "VID-SAL-037"
+   ]
+  },
+  {
+   "code": "L-KB-SAL-003",
+   "course_code": "CRS-SALES-OPT",
+   "title": "Pricelists and discounts",
+   "position": 2,
+   "walkthrough": "1. In Sales, Configuration, Settings, enable Pricelists and/or Discounts.\n2. Manage pricelists under Sales, Products, Pricelists.\n3. On a quotation select the pricelist and check line prices.\n4. Enter any permitted discount in the Disc.% column.",
+   "exercise": "Create a training pricelist and compare one quote with and without it.",
+   "video_codes": [
+    "VID-SAL-021"
+   ]
+  },
+  {
+   "code": "L-KB-SAL-004",
+   "course_code": "CRS-SALES-ESS",
+   "title": "Invoicing policy and down payments",
+   "position": 2,
+   "walkthrough": "1. Check whether products invoice on ordered or delivered quantities.\n2. On the confirmed order click Create Invoice.\n3. Choose a regular invoice or a down payment.\n4. Click Create Draft, review, then Confirm if you are authorized.",
+   "exercise": "Create a down payment draft on a training order.",
+   "video_codes": [
+    "VID-SAL-004",
+    "VID-ACC-006"
+   ]
+  },
+  {
+   "code": "L-KB-SAL-005",
+   "course_code": "CRS-SALES-ESS",
+   "title": "Customer returns and refunds",
+   "position": 3,
+   "walkthrough": "1. Open the sales order and its Delivery button.\n2. On the validated delivery click Return and set the quantity actually coming back.\n3. Warehouse validates the incoming return after physically receiving and checking goods.\n4. If invoiced, an authorized user issues a credit note from the posted invoice.",
+   "exercise": "Return one unit from a training delivery and follow it to a credit note draft.",
+   "video_codes": [
+    "VID-INV-027"
+   ]
+  },
+  {
+   "code": "L-KB-PUR-001",
+   "course_code": "CRS-PURCHASING-ESS",
+   "title": "Request for quotation to purchase order",
+   "position": 1,
+   "walkthrough": "1. Open Purchase and click New.\n2. Select the vendor and add products, quantities and expected date.\n3. Send the request if a vendor quote is needed.\n4. Check prices and terms, then click Confirm Order.\n5. Follow the receipt from the order.",
+   "exercise": "Create and confirm a training PO for coil stock.",
+   "video_codes": [
+    "VID-PUR-001",
+    "VID-PUR-003"
+   ]
+  },
+  {
+   "code": "L-KB-PUR-002",
+   "course_code": "CRS-PURCHASING-OPT",
+   "title": "Bill control and three-way matching",
+   "position": 1,
+   "walkthrough": "1. Check each product’s Control Policy (ordered or received quantities).\n2. If used, enable 3-way matching in Purchase settings.\n3. Create the bill from the purchase order.\n4. Compare PO, receipt and vendor bill; review Should Be Paid before payment.",
+   "exercise": "Receive half a PO and observe the billable quantity.",
+   "video_codes": [
+    "VID-PUR-007"
+   ]
+  },
+  {
+   "code": "L-KB-PUR-003",
+   "course_code": "CRS-PURCHASING-ADV",
+   "title": "Purchase approvals, warnings, blanket orders and tenders",
+   "position": 1,
+   "walkthrough": "1. Configure purchase order approval thresholds only with management sign-off.\n2. Use a blanket order for repeated buying at agreed terms.\n3. Use alternative requests to compare vendors, then confirm the chosen one.",
+   "exercise": "Compare two alternative training RFQs.",
+   "video_codes": [
+    "VID-PUR-004",
+    "VID-PUR-006",
+    "VID-PUR-011"
+   ]
+  },
+  {
+   "code": "L-KB-INV-001",
+   "course_code": "CRS-INVENTORY-ESS",
+   "title": "Receive goods against a purchase order",
+   "position": 1,
+   "walkthrough": "1. Open Inventory and the Receipts operation, or the Receipt button on the PO.\n2. Count the goods and compare with the document.\n3. Enter actual quantities (and lot or serial numbers if required).\n4. Click Validate; create a backorder if the rest is still expected.",
+   "exercise": "Receive a training PO short by two units and create the backorder.",
+   "video_codes": [
+    "VID-INV-001",
+    "VID-INV-048",
+    "VID-INV-012"
+   ]
+  },
+  {
+   "code": "L-KB-INV-002",
+   "course_code": "CRS-INVENTORY-ESS",
+   "title": "Pick, pack and deliver sales orders",
+   "position": 2,
+   "walkthrough": "1. Open Inventory and the Delivery Orders (or Pick) operation.\n2. Open the transfer and check availability.\n3. Pick the physical goods and enter done quantities.\n4. Validate; for multi-step flows complete each transfer in order.",
+   "exercise": "Deliver a training order partially and check the backorder.",
+   "video_codes": [
+    "VID-INV-032",
+    "VID-INV-049",
+    "VID-INV-026"
+   ]
+  },
+  {
+   "code": "L-KB-INV-003",
+   "course_code": "CRS-INVENTORY-ESS",
+   "title": "Internal transfers and warehouse resupply",
+   "position": 3,
+   "walkthrough": "1. Create an internal transfer or replenishment from the correct operation type.\n2. Set source and destination locations.\n3. Add products and quantities.\n4. Sender and receiver validate their steps as configured.",
+   "exercise": "Transfer five units between two training locations.",
+   "video_codes": [
+    "VID-INV-028"
+   ]
+  },
+  {
+   "code": "L-KB-INV-004",
+   "course_code": "CRS-INVENTORY-ESS",
+   "title": "Physical counts and inventory adjustments",
+   "position": 4,
+   "walkthrough": "1. Open Inventory, Operations, Physical Inventory.\n2. Count the shelf and enter Counted quantities (lot or serial where tracked).\n3. Review differences and investigate large ones.\n4. Click Apply / Apply All only when authorized.",
+   "exercise": "Count three training items and explain one difference.",
+   "video_codes": [
+    "VID-INV-003",
+    "VID-INV-058"
+   ]
+  },
+  {
+   "code": "L-KB-INV-005",
+   "course_code": "CRS-INVENTORY-ESS",
+   "title": "Scrap damaged stock",
+   "position": 5,
+   "walkthrough": "1. Open Inventory, Operations, Scrap and click New (or use Scrap from a transfer).\n2. Select product, quantity and source location.\n3. Confirm.",
+   "exercise": "Scrap one damaged training item and find it in Moves History (admin).",
+   "video_codes": [
+    "VID-MRP-052",
+    "VID-MRP-009"
+   ]
+  },
+  {
+   "code": "L-KB-INV-006",
+   "course_code": "CRS-INVENTORY-OPT",
+   "title": "Reordering rules and replenishment",
+   "position": 1,
+   "walkthrough": "1. Open Inventory, Operations, Replenishment.\n2. Click New and set product, location, minimum, maximum and route.\n3. Review suggested quantities and click Order when appropriate.\n4. Check the resulting RFQ or manufacturing order.",
+   "exercise": "Create a min 10 max 50 rule and trigger it.",
+   "video_codes": [
+    "VID-INV-055",
+    "VID-INV-004",
+    "VID-INV-005"
+   ]
+  },
+  {
+   "code": "L-KB-INV-007",
+   "course_code": "CRS-INVENTORY-ESS",
+   "title": "Units of measure and packaging",
+   "position": 6,
+   "walkthrough": "1. Enable the setting in Inventory configuration if not on.\n2. Set the product inventory unit, then vendor and sales units or packagings.\n3. On purchase and sales lines check the unit shown.\n4. Verify converted quantity on the receipt.",
+   "exercise": "Receive a product bought by the pack and check stocked units.",
+   "video_codes": [
+    "VID-INV-054",
+    "VID-INV-056",
+    "VID-INV-031"
+   ]
+  },
+  {
+   "code": "L-KB-INV-008",
+   "course_code": "CRS-INVENTORY-OPT",
+   "title": "Lots and serial numbers",
+   "position": 2,
+   "walkthrough": "1. Enable the feature in Inventory settings.\n2. Set the product to track by lot or serial.\n3. Enter or select numbers on receipts, production and deliveries.\n4. Use traceability to follow a lot.",
+   "exercise": "Receive two lots and deliver from one.",
+   "video_codes": [
+    "VID-INV-038",
+    "VID-MRP-034"
+   ]
+  },
+  {
+   "code": "L-KB-INV-009",
+   "course_code": "CRS-INVENTORY-ADV",
+   "title": "Warehouses, locations and multi-step routes",
+   "position": 1,
+   "walkthrough": "1. Manage warehouses under Inventory, Configuration, Warehouses.\n2. Enable Multi-Step Routes to choose incoming and outgoing steps.\n3. Map locations to the physical site before enabling.\n4. Test end to end in a training database.",
+   "exercise": "Draw one site’s flow and map it to steps.",
+   "video_codes": [
+    "VID-INV-047",
+    "VID-INV-036",
+    "VID-INV-013"
+   ]
+  },
+  {
+   "code": "L-KB-INV-010",
+   "course_code": "CRS-INVENTORY-OPT",
+   "title": "Barcode operations",
+   "position": 3,
+   "walkthrough": "1. Open the Barcode app and choose the operation.\n2. Scan the document or product and location.\n3. Scan each item and check counts on screen.\n4. Validate.",
+   "exercise": "Scan a training receipt.",
+   "video_codes": [
+    "VID-INV-016",
+    "VID-INV-042",
+    "VID-INV-045"
+   ]
+  },
+  {
+   "code": "L-KB-INV-011",
+   "course_code": "CRS-INVENTORY-ADV",
+   "title": "Landed costs and inventory valuation",
+   "position": 2,
+   "walkthrough": "1. Enable Landed Costs in Inventory settings.\n2. Create a landed-cost product.\n3. Attach freight or duty from the vendor bill to the related receipt.\n4. Review valuation before and after.",
+   "exercise": "Add freight to a training receipt and compare unit cost.",
+   "video_codes": [
+    "VID-INV-050",
+    "VID-INV-037",
+    "VID-INV-061"
+   ]
+  },
+  {
+   "code": "L-KB-INV-012",
+   "course_code": "CRS-INVENTORY-ESS",
+   "title": "Stock reports and availability",
+   "position": 7,
+   "walkthrough": "1. Open Inventory, Reporting, Stock, or the product’s On Hand and Forecasted buttons.\n2. Check the company and location.\n3. Read On Hand and forecasted figures separately before promising stock.",
+   "exercise": "Compare on-hand and forecast for one training product.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-MRP-001",
+   "course_code": "CRS-MANUFACTURING-OPT",
+   "title": "Bills of materials and operations",
+   "position": 1,
+   "walkthrough": "1. Open Manufacturing, Products, Bills of Materials and click New.\n2. Set finished product, quantity and components with units.\n3. Enable Work Orders if operations are tracked, then add operations and work centers.\n4. Have production verify before use.",
+   "exercise": "Draft a BoM for a sample roof sheet with invented training quantities.",
+   "video_codes": [
+    "VID-MRP-035",
+    "VID-MRP-033"
+   ]
+  },
+  {
+   "code": "L-KB-MRP-002",
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "title": "Create and complete a manufacturing order",
+   "position": 1,
+   "walkthrough": "1. Open Manufacturing, Operations, Manufacturing Orders and click New.\n2. Choose product and quantity, check BoM, then Confirm.\n3. Check component availability.\n4. Record work and actual consumption.\n5. Click Produce to mark done.",
+   "exercise": "Produce two units from the training BoM.",
+   "video_codes": [
+    "VID-MRP-051",
+    "VID-MRP-025",
+    "VID-MRP-018"
+   ]
+  },
+  {
+   "code": "L-KB-MRP-003",
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "title": "Shop Floor work orders",
+   "position": 2,
+   "walkthrough": "1. Open Shop Floor from the home menu or the MO button.\n2. Activate the work centers for this station.\n3. Select the order, start work and follow instructions.\n4. Register production (lot or serial if asked) and mark steps done.",
+   "exercise": "Complete one work order in Shop Floor.",
+   "video_codes": [
+    "VID-MRP-045",
+    "VID-MRP-038"
+   ]
+  },
+  {
+   "code": "L-KB-MRP-004",
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "title": "Backorders, scrap and unbuild",
+   "position": 3,
+   "walkthrough": "1. Enter the quantity actually produced and create a backorder for the rest.\n2. Scrap damaged material from the MO actions menu.\n3. Use Unbuild only to reverse a finished product back into components, after checking what is really reusable.",
+   "exercise": "Produce part of an MO and backorder the rest.",
+   "video_codes": [
+    "VID-MRP-019",
+    "VID-MRP-053",
+    "VID-MRP-052"
+   ]
+  },
+  {
+   "code": "L-KB-MRP-005",
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "title": "Planning, lead times, MTO and MPS",
+   "position": 1,
+   "walkthrough": "1. Set realistic customer and production lead times.\n2. Decide which products are made to order and which to stock.\n3. Use planning or the Master Production Schedule for forecast-driven items.",
+   "exercise": "Classify ten sample products as stock or order.",
+   "video_codes": [
+    "VID-MRP-054",
+    "VID-MRP-048",
+    "VID-MRP-055",
+    "VID-MRP-041"
+   ]
+  },
+  {
+   "code": "L-KB-MRP-006",
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "title": "Work centers, maintenance and subcontracting",
+   "position": 2,
+   "walkthrough": "1. Define work centers with capacity, time efficiency and setup times.\n2. Log equipment problems as maintenance requests.\n3. Configure subcontracting only if RSL uses outside processors.",
+   "exercise": "List RSL machines that would be work centers (workshop).",
+   "video_codes": [
+    "VID-MRP-036",
+    "VID-MRP-047",
+    "VID-MRP-016",
+    "VID-MRP-044"
+   ]
+  },
+  {
+   "code": "L-KB-POS-001",
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "title": "Open register, sell and take payment",
+   "position": 1,
+   "walkthrough": "1. Open Point of Sale and click Open Register on your shop.\n2. Enter or verify the opening cash as prompted.\n3. Add products; adjust quantity, discount or price only if permitted.\n4. Click Customer if an invoice is needed.\n5. Click Payment, choose method and amount, then Validate.",
+   "exercise": "Sell two items and pay by cash in a training shop.",
+   "video_codes": [
+    "VID-POS-012",
+    "VID-POS-039"
+   ]
+  },
+  {
+   "code": "L-KB-POS-002",
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "title": "Invoices, receipts and refunds at the counter",
+   "position": 2,
+   "walkthrough": "1. For an invoice, assign the customer and select Invoice before Validate.\n2. For a past order, open Orders, select it and click Invoice.\n3. For a refund, find the original order in Orders, choose the items, and follow the refund flow.\n4. Give the receipt or credit document.",
+   "exercise": "Invoice one training sale, then refund it.",
+   "video_codes": [
+    "VID-POS-004",
+    "VID-POS-013"
+   ]
+  },
+  {
+   "code": "L-KB-POS-003",
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "title": "Close the register and reconcile cash",
+   "position": 3,
+   "walkthrough": "1. Finish or deal with pending orders.\n2. From the register menu choose to close the register.\n3. Count cash and check each payment method total.\n4. Record the counted amounts and explain differences.\n5. Close and follow branch cash-handling steps.",
+   "exercise": "Close a training session with a deliberate difference and explain it.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-POS-004",
+   "course_code": "CRS-POINT-OF-SALE-ADV",
+   "title": "Shop setup, employee login and devices",
+   "position": 1,
+   "walkthrough": "1. Create or configure shops under Point of Sale, Configuration.\n2. Enable Log in with Employees and set PINs or badges.\n3. Configure payment methods, printers and terminals.\n4. Test each device before go-live.",
+   "exercise": "Set PINs for two training cashiers (never real ones).",
+   "video_codes": [
+    "VID-POS-010",
+    "VID-POS-036",
+    "VID-POS-031"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-001",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "title": "Customer invoices: create, confirm and send",
+   "position": 1,
+   "walkthrough": "1. Prefer invoicing from the sales order.\n2. For a manual invoice open Accounting, Customers, Invoices and click New.\n3. Check customer, dates, lines, accounts and taxes.\n4. Click Confirm to post, then send.",
+   "exercise": "Create and post an invoice in a training database.",
+   "video_codes": [
+    "VID-ACC-005",
+    "VID-ACC-006",
+    "VID-ACC-001"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-002",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "title": "Credit notes and debit notes",
+   "position": 2,
+   "walkthrough": "1. Open the posted invoice.\n2. Click Credit Note and give the reason.\n3. Choose to reverse, or reverse and create a replacement invoice.\n4. Review lines and confirm.",
+   "exercise": "Partially credit a training invoice.",
+   "video_codes": [
+    "VID-ACC-007"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-003",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "title": "Vendor bills",
+   "position": 3,
+   "walkthrough": "1. Open Accounting, Vendors, Bills and click New or upload.\n2. Match or auto-complete from the purchase order.\n3. Check vendor reference, date, amounts and taxes.\n4. Confirm.",
+   "exercise": "Create a bill from a training PO.",
+   "video_codes": [
+    "VID-ACC-008",
+    "VID-ACC-009"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-004",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "title": "Register payments and follow up overdue invoices",
+   "position": 4,
+   "walkthrough": "1. Open the invoice or bill and click Pay.\n2. Choose journal, date and amount; click Create Payment.\n3. Filter invoices by Overdue.\n4. Send reminders from the invoice or customer as configured.",
+   "exercise": "Register a partial payment on a training invoice.",
+   "video_codes": [
+    "VID-ACC-011",
+    "VID-ACC-021"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-005",
+   "course_code": "CRS-ACCOUNTING-OPT",
+   "title": "Bank reconciliation",
+   "position": 1,
+   "walkthrough": "1. Open the bank journal’s transactions or the to-reconcile button.\n2. Match each transaction with invoices, bills or payments.\n3. Use reconciliation models for recurring items.\n4. Investigate unmatched items.",
+   "exercise": "Reconcile three training transactions.",
+   "video_codes": [
+    "VID-ACC-016",
+    "VID-ACC-015",
+    "VID-ACC-017"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-006",
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "title": "Taxes and fiscal positions",
+   "position": 1,
+   "walkthrough": "1. Review taxes under Accounting, Configuration, Taxes.\n2. Set sales and purchase taxes on products.\n3. Use fiscal positions to map taxes or accounts for customer types.\n4. Test documents before go-live.",
+   "exercise": "Trace why a training line received its tax.",
+   "video_codes": [
+    "VID-ACC-023",
+    "VID-ACC-020"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-007",
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "title": "Financial reports, period locks and year end",
+   "position": 2,
+   "walkthrough": "1. Open the report from Accounting reporting menus.\n2. Set period, comparison and company filters.\n3. Drill into lines to check entries.\n4. Export to PDF or XLSX if permitted.\n5. Set lock dates only as part of the approved close.",
+   "exercise": "Run an aged receivable report for a training company.",
+   "video_codes": [
+    "VID-ACC-033",
+    "VID-ACC-039"
+   ]
+  },
+  {
+   "code": "L-KB-ACC-008",
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "title": "Multi-currency",
+   "position": 3,
+   "walkthrough": "1. Activate currencies under Accounting, Configuration, Currencies.\n2. Set or update rates per the finance policy.\n3. Select the currency on documents.\n4. Review exchange difference entries.",
+   "exercise": "Enter a training bill in a second currency.",
+   "video_codes": [
+    "VID-ACC-037"
+   ]
+  },
+  {
+   "code": "L-KB-RPT-001",
+   "course_code": "CRS-REPORTING-ESS",
+   "title": "Dashboards, pivot and graph views",
+   "position": 1,
+   "walkthrough": "1. Open Dashboards or an app’s Reporting menu.\n2. Apply date and company filters.\n3. Use pivot or graph view and choose measures.\n4. Click a value to open the underlying records.",
+   "exercise": "Group training sales by salesperson and drill into one.",
+   "video_codes": [
+    "VID-CRM-023",
+    "VID-CRM-013",
+    "VID-ACC-033"
+   ]
+  },
+  {
+   "code": "L-KB-SEC-001",
+   "course_code": "CRS-ACCESS-ESS",
+   "title": "Users and least-privilege access",
+   "position": 1,
+   "walkthrough": "1. Open Settings, Manage Users.\n2. Create one user per person and assign only the access the job needs.\n3. Test with a training account.\n4. Archive users who leave.",
+   "exercise": "Design a warehouse operator role and test what it cannot do.",
+   "video_codes": [
+    "VID-INV-046"
+   ]
+  },
+  {
+   "code": "L-KB-APR-001",
+   "course_code": "CRS-APPROVALS-OPT",
+   "title": "Request and approve with the Approvals app",
+   "position": 1,
+   "walkthrough": "1. Open Approvals and click New Request on the matching type.\n2. Fill in the fields and click Submit.\n3. Approvers open Approvals, Manager, Approvals to Review.\n4. Open the request and Approve or Refuse.",
+   "exercise": "Submit and approve a training General Approval.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-APR-002",
+   "course_code": "CRS-APPROVALS-ADV",
+   "title": "Approval rules on buttons (Studio)",
+   "position": 1,
+   "walkthrough": "1. Agree the rule and approvers in writing.\n2. In Studio select the button and add an approval step.\n3. Test with requester and approver accounts.\n4. Review approval entries in the chatter.",
+   "exercise": "Write a sample rule specification.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-TRB-001",
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "title": "Report a problem and get help safely",
+   "position": 1,
+   "walkthrough": "1. Stop and do not repeat a confirm, post or payment action.\n2. Note company, app, record number, time and exact message.\n3. Refresh and check whether the action already happened.\n4. Send these to your super user; hide sensitive data in screenshots.",
+   "exercise": "Write a ticket for a simulated access error.",
+   "video_codes": []
+  },
+  {
+   "code": "L-KB-OTH-001",
+   "course_code": "CRS-OTHER-APPS-OPT",
+   "title": "Other apps that may be relevant",
+   "position": 1,
+   "walkthrough": "1. Treat each app as out of scope until RSL confirms it.\n2. For each candidate, name a process owner and need.\n3. Candidates: Discuss, Documents, Sign, Helpdesk, Quality, Maintenance, Project, Field Service, Planning, Fleet, Expenses, Employees, Website.\n4. Review licensing and training before enabling.",
+   "exercise": "Rank three candidate apps by need.",
+   "video_codes": [
+    "VID-GEN-001"
+   ]
+  }
+ ]
+}

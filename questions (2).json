@@ -1,0 +1,1588 @@
+{
+ "items": [
+  {
+   "code": "Q-NAV-001-01",
+   "course_code": "CRS-GENERAL-ESS",
+   "assessment_code": "A-CRS-GENERAL-ESS",
+   "assessment_title": "General (essential) check",
+   "prompt": "A record you expect is not in a list. What should you check first?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Whether the database needs reinstalling"
+    },
+    {
+     "id": "B",
+     "text": "Active filter chips and selected company"
+    },
+    {
+     "id": "C",
+     "text": "Whether the record must be typed again"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Preset filters and the company selector both limit what a list shows.",
+   "position": 1
+  },
+  {
+   "code": "Q-NAV-001-02",
+   "course_code": "CRS-GENERAL-ESS",
+   "assessment_code": "A-CRS-GENERAL-ESS",
+   "assessment_title": "General (essential) check",
+   "prompt": "Which search-bar menu organizes a list by a field such as salesperson?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Group By"
+    },
+    {
+     "id": "B",
+     "text": "Archive"
+    },
+    {
+     "id": "C",
+     "text": "Export"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Group By arranges records under the chosen field.",
+   "position": 2
+  },
+  {
+   "code": "Q-NAV-002-01",
+   "course_code": "CRS-GENERAL-ESS",
+   "assessment_code": "A-CRS-GENERAL-ESS",
+   "assessment_title": "General (essential) check",
+   "prompt": "Where do you schedule a follow-up tied to one record?",
+   "options": [
+    {
+     "id": "A",
+     "text": "In the company settings"
+    },
+    {
+     "id": "B",
+     "text": "In the chatter of that record"
+    },
+    {
+     "id": "C",
+     "text": "In a personal spreadsheet"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Activities scheduled from the chatter stay attached to the record.",
+   "position": 3
+  },
+  {
+   "code": "Q-NAV-002-02",
+   "course_code": "CRS-GENERAL-ESS",
+   "assessment_code": "A-CRS-GENERAL-ESS",
+   "assessment_title": "General (essential) check",
+   "prompt": "What should you do after completing an activity?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Delete the record"
+    },
+    {
+     "id": "B",
+     "text": "Mark it done and note the outcome"
+    },
+    {
+     "id": "C",
+     "text": "Create a duplicate activity"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Marking done keeps the history.",
+   "position": 4
+  },
+  {
+   "code": "Q-NAV-003-01",
+   "course_code": "CRS-GENERAL-ESS",
+   "assessment_code": "A-CRS-GENERAL-ESS",
+   "assessment_title": "General (essential) check",
+   "prompt": "A colleague asks to borrow your login to finish an order. What do you do?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Decline and have them request their own access"
+    },
+    {
+     "id": "B",
+     "text": "Share it just once"
+    },
+    {
+     "id": "C",
+     "text": "Email them the password"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Actions are recorded against the user; access is personal.",
+   "position": 5
+  },
+  {
+   "code": "Q-NAV-003-02",
+   "course_code": "CRS-GENERAL-ESS",
+   "assessment_code": "A-CRS-GENERAL-ESS",
+   "assessment_title": "General (essential) check",
+   "prompt": "Where is 2FA enabled for your own account?",
+   "options": [
+    {
+     "id": "A",
+     "text": "My Preferences, Security tab"
+    },
+    {
+     "id": "B",
+     "text": "Inventory settings"
+    },
+    {
+     "id": "C",
+     "text": "The contact form"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "The Security tab of My Preferences holds Enable 2FA.",
+   "position": 6
+  },
+  {
+   "code": "Q-NAV-004-01",
+   "course_code": "CRS-GENERAL-ADV",
+   "assessment_code": "A-CRS-GENERAL-ADV",
+   "assessment_title": "General (advanced) check",
+   "prompt": "Before importing many records you should first:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Turn off access rights"
+    },
+    {
+     "id": "B",
+     "text": "Import everything into production"
+    },
+    {
+     "id": "C",
+     "text": "Test a few rows in a training database"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "A small test exposes mapping errors safely.",
+   "position": 7
+  },
+  {
+   "code": "Q-CON-001-01",
+   "course_code": "CRS-CONTACTS-ESS",
+   "assessment_code": "A-CRS-CONTACTS-ESS",
+   "assessment_title": "Contacts (essential) check",
+   "prompt": "What is the first step before creating a new customer?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Set a discount"
+    },
+    {
+     "id": "B",
+     "text": "Create an invoice"
+    },
+    {
+     "id": "C",
+     "text": "Search for an existing record"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Searching first prevents duplicates.",
+   "position": 8
+  },
+  {
+   "code": "Q-CON-001-02",
+   "course_code": "CRS-CONTACTS-ESS",
+   "assessment_code": "A-CRS-CONTACTS-ESS",
+   "assessment_title": "Contacts (essential) check",
+   "prompt": "Who decides a customer payment term at RSL?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Any user, freely"
+    },
+    {
+     "id": "B",
+     "text": "It must be confirmed by RSL policy"
+    },
+    {
+     "id": "C",
+     "text": "The customer by phone to any staff"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Credit terms are an RSL policy item still to be confirmed.",
+   "position": 9
+  },
+  {
+   "code": "Q-CON-002-01",
+   "course_code": "CRS-CONTACTS-ADV",
+   "assessment_code": "A-CRS-CONTACTS-ADV",
+   "assessment_title": "Contacts (advanced) check",
+   "prompt": "Why verify records before merging?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Merging deletes the app"
+    },
+    {
+     "id": "B",
+     "text": "A merge is difficult to reverse"
+    },
+    {
+     "id": "C",
+     "text": "Merging changes your password"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "History is combined into one record.",
+   "position": 10
+  },
+  {
+   "code": "Q-MCO-001-01",
+   "course_code": "CRS-MULTI-COMPANY-ESS",
+   "assessment_code": "A-CRS-MULTI-COMPANY-ESS",
+   "assessment_title": "Multi-company (essential) check",
+   "prompt": "Before confirming a document in a multi-company database you should check:",
+   "options": [
+    {
+     "id": "A",
+     "text": "The export template"
+    },
+    {
+     "id": "B",
+     "text": "The selected company"
+    },
+    {
+     "id": "C",
+     "text": "The screen brightness"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "The document belongs to a company and affects its stock and books.",
+   "position": 11
+  },
+  {
+   "code": "Q-MCO-002-01",
+   "course_code": "CRS-MULTI-COMPANY-ADV",
+   "assessment_code": "A-CRS-MULTI-COMPANY-ADV",
+   "assessment_title": "Multi-company (advanced) check",
+   "prompt": "Why avoid manually entering the other company’s document when the feature is on?",
+   "options": [
+    {
+     "id": "A",
+     "text": "It removes the customer"
+    },
+    {
+     "id": "B",
+     "text": "It can create a duplicate"
+    },
+    {
+     "id": "C",
+     "text": "It disables the app"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Odoo generates the counterpart.",
+   "position": 12
+  },
+  {
+   "code": "Q-CRM-001-01",
+   "course_code": "CRS-CRM-ESS",
+   "assessment_code": "A-CRS-CRM-ESS",
+   "assessment_title": "CRM (essential) check",
+   "prompt": "What should you check before converting a lead?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The tax lock date"
+    },
+    {
+     "id": "B",
+     "text": "The bill of materials"
+    },
+    {
+     "id": "C",
+     "text": "Similar leads or opportunities"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "This avoids duplicates.",
+   "position": 13
+  },
+  {
+   "code": "Q-CRM-001-02",
+   "course_code": "CRS-CRM-ESS",
+   "assessment_code": "A-CRS-CRM-ESS",
+   "assessment_title": "CRM (essential) check",
+   "prompt": "Every open opportunity should have:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A manufacturing order"
+    },
+    {
+     "id": "B",
+     "text": "A scheduled next activity"
+    },
+    {
+     "id": "C",
+     "text": "A vendor bill"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "A next step prevents neglected enquiries (good practice; confirm RSL rule).",
+   "position": 14
+  },
+  {
+   "code": "Q-CRM-002-01",
+   "course_code": "CRS-CRM-ESS",
+   "assessment_code": "A-CRS-CRM-ESS",
+   "assessment_title": "CRM (essential) check",
+   "prompt": "A customer declines. What is the correct action?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Delete the opportunity"
+    },
+    {
+     "id": "B",
+     "text": "Mark as Lost with a reason"
+    },
+    {
+     "id": "C",
+     "text": "Leave it open forever"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Reasons support analysis.",
+   "position": 15
+  },
+  {
+   "code": "Q-SAL-001-01",
+   "course_code": "CRS-SALES-ESS",
+   "assessment_code": "A-CRS-SALES-ESS",
+   "assessment_title": "Sales (essential) check",
+   "prompt": "When should a quotation be confirmed?",
+   "options": [
+    {
+     "id": "A",
+     "text": "After the customer accepts"
+    },
+    {
+     "id": "B",
+     "text": "As soon as it is drafted"
+    },
+    {
+     "id": "C",
+     "text": "Before adding products"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Confirmation creates a sales order and can trigger operations.",
+   "position": 16
+  },
+  {
+   "code": "Q-SAL-001-02",
+   "course_code": "CRS-SALES-ESS",
+   "assessment_code": "A-CRS-SALES-ESS",
+   "assessment_title": "Sales (essential) check",
+   "prompt": "A price is unexpected on a quote line. Check:",
+   "options": [
+    {
+     "id": "A",
+     "text": "2FA status"
+    },
+    {
+     "id": "B",
+     "text": "Lost reasons"
+    },
+    {
+     "id": "C",
+     "text": "Pricelist and company"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Pricing depends on the pricelist in the selected company.",
+   "position": 17
+  },
+  {
+   "code": "Q-SAL-002-01",
+   "course_code": "CRS-SALES-OPT",
+   "assessment_code": "A-CRS-SALES-OPT",
+   "assessment_title": "Sales (optional) check",
+   "prompt": "A main benefit of quotation templates is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Consistent content with less retyping"
+    },
+    {
+     "id": "B",
+     "text": "Changing user access"
+    },
+    {
+     "id": "C",
+     "text": "Automatic bank reconciliation"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Templates pre-fill lines, sections and notes.",
+   "position": 18
+  },
+  {
+   "code": "Q-SAL-003-01",
+   "course_code": "CRS-SALES-OPT",
+   "assessment_code": "A-CRS-SALES-OPT",
+   "assessment_title": "Sales (optional) check",
+   "prompt": "A discount above your authority is requested. You should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Delete the quotation"
+    },
+    {
+     "id": "B",
+     "text": "Apply it and tell no one"
+    },
+    {
+     "id": "C",
+     "text": "Follow the RSL approval process"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Discount authority is an RSL rule to be confirmed.",
+   "position": 19
+  },
+  {
+   "code": "Q-SAL-004-01",
+   "course_code": "CRS-SALES-ESS",
+   "assessment_code": "A-CRS-SALES-ESS",
+   "assessment_title": "Sales (essential) check",
+   "prompt": "Under a delivered-quantity policy, an order cannot yet be invoiced. A likely reason is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "The customer has a phone number"
+    },
+    {
+     "id": "B",
+     "text": "Nothing has been delivered"
+    },
+    {
+     "id": "C",
+     "text": "The pipeline is empty"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Invoiceable quantity follows validated deliveries.",
+   "position": 20
+  },
+  {
+   "code": "Q-SAL-005-01",
+   "course_code": "CRS-SALES-ESS",
+   "assessment_code": "A-CRS-SALES-ESS",
+   "assessment_title": "Sales (essential) check",
+   "prompt": "After a return is physically received, what keeps stock correct?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Validating the incoming return transfer"
+    },
+    {
+     "id": "B",
+     "text": "Deleting the sales order"
+    },
+    {
+     "id": "C",
+     "text": "Editing the price"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Validation records goods back into stock.",
+   "position": 21
+  },
+  {
+   "code": "Q-PUR-001-01",
+   "course_code": "CRS-PURCHASING-ESS",
+   "assessment_code": "A-CRS-PURCHASING-ESS",
+   "assessment_title": "Purchasing (essential) check",
+   "prompt": "What turns a request for quotation into a purchase order?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Archive"
+    },
+    {
+     "id": "B",
+     "text": "Confirm Order"
+    },
+    {
+     "id": "C",
+     "text": "Mark Done"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Confirmation moves it to the purchase order stage.",
+   "position": 22
+  },
+  {
+   "code": "Q-PUR-001-02",
+   "course_code": "CRS-PURCHASING-ESS",
+   "assessment_code": "A-CRS-PURCHASING-ESS",
+   "assessment_title": "Purchasing (essential) check",
+   "prompt": "Where can vendor price and lead time be stored so they auto-fill?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The user profile"
+    },
+    {
+     "id": "B",
+     "text": "The CRM pipeline"
+    },
+    {
+     "id": "C",
+     "text": "The product Purchase tab or vendor pricelist"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Vendor pricelist lines populate requests.",
+   "position": 23
+  },
+  {
+   "code": "Q-PUR-002-01",
+   "course_code": "CRS-PURCHASING-OPT",
+   "assessment_code": "A-CRS-PURCHASING-OPT",
+   "assessment_title": "Purchasing (optional) check",
+   "prompt": "Three-way matching compares:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Purchase order, receipt and vendor bill"
+    },
+    {
+     "id": "B",
+     "text": "User, group and password"
+    },
+    {
+     "id": "C",
+     "text": "Lead, quote and pipeline"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "It checks what was ordered, received and billed.",
+   "position": 24
+  },
+  {
+   "code": "Q-PUR-003-01",
+   "course_code": "CRS-PURCHASING-ADV",
+   "assessment_code": "A-CRS-PURCHASING-ADV",
+   "assessment_title": "Purchasing (advanced) check",
+   "prompt": "A PO is waiting for approval. You should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Use another person’s login"
+    },
+    {
+     "id": "B",
+     "text": "Ask the authorized approver"
+    },
+    {
+     "id": "C",
+     "text": "Split it to dodge the limit"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Approval limits must not be bypassed.",
+   "position": 25
+  },
+  {
+   "code": "Q-INV-001-01",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "Only part of an order arrives. You should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Delete the purchase order"
+    },
+    {
+     "id": "B",
+     "text": "Record the actual quantity and keep a backorder"
+    },
+    {
+     "id": "C",
+     "text": "Validate the full quantity"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Stock must match what physically arrived.",
+   "position": 26
+  },
+  {
+   "code": "Q-INV-001-02",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "Which button records the received goods?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Preview"
+    },
+    {
+     "id": "B",
+     "text": "Validate"
+    },
+    {
+     "id": "C",
+     "text": "Share"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Validate completes the transfer.",
+   "position": 27
+  },
+  {
+   "code": "Q-INV-002-01",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "A delivery shows Waiting. A likely cause is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "The customer has no tags"
+    },
+    {
+     "id": "B",
+     "text": "2FA is off"
+    },
+    {
+     "id": "C",
+     "text": "Stock or an earlier step is not ready"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Transfers wait for availability or previous operations.",
+   "position": 28
+  },
+  {
+   "code": "Q-INV-003-01",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "To move stock from one branch to another you should use:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A transfer"
+    },
+    {
+     "id": "B",
+     "text": "A credit note"
+    },
+    {
+     "id": "C",
+     "text": "An inventory adjustment at both ends"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Transfers keep traceability.",
+   "position": 29
+  },
+  {
+   "code": "Q-INV-004-01",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "Before applying a large count difference you should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Change the product name"
+    },
+    {
+     "id": "B",
+     "text": "Check open receipts, deliveries and units"
+    },
+    {
+     "id": "C",
+     "text": "Apply immediately"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Unprocessed documents are a common cause.",
+   "position": 30
+  },
+  {
+   "code": "Q-INV-005-01",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "Damaged stock that cannot be sold should be:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Recorded with a scrap order"
+    },
+    {
+     "id": "B",
+     "text": "Delivered to a customer"
+    },
+    {
+     "id": "C",
+     "text": "Left in available stock"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Scrap removes it with a record.",
+   "position": 31
+  },
+  {
+   "code": "Q-INV-006-01",
+   "course_code": "CRS-INVENTORY-OPT",
+   "assessment_code": "A-CRS-INVENTORY-OPT",
+   "assessment_title": "Inventory (optional) check",
+   "prompt": "A reordering rule triggers on:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A user login"
+    },
+    {
+     "id": "B",
+     "text": "A new contact"
+    },
+    {
+     "id": "C",
+     "text": "Forecasted quantity below the minimum"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "It compares the forecast with the minimum.",
+   "position": 32
+  },
+  {
+   "code": "Q-INV-007-01",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "Stock quantity is many times too high after a receipt. First check:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Unit conversion on the order line"
+    },
+    {
+     "id": "B",
+     "text": "Lost reasons"
+    },
+    {
+     "id": "C",
+     "text": "Activity types"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Conversion errors multiply quantities.",
+   "position": 33
+  },
+  {
+   "code": "Q-INV-008-01",
+   "course_code": "CRS-INVENTORY-OPT",
+   "assessment_code": "A-CRS-INVENTORY-OPT",
+   "assessment_title": "Inventory (optional) check",
+   "prompt": "A tracked product will not validate. Likely cause:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A lot or serial number is missing"
+    },
+    {
+     "id": "B",
+     "text": "No sales team"
+    },
+    {
+     "id": "C",
+     "text": "No pricelist"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Tracked moves need numbers.",
+   "position": 34
+  },
+  {
+   "code": "Q-INV-009-01",
+   "course_code": "CRS-INVENTORY-ADV",
+   "assessment_code": "A-CRS-INVENTORY-ADV",
+   "assessment_title": "Inventory (advanced) check",
+   "prompt": "Multi-step routes should be chosen based on:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A video example"
+    },
+    {
+     "id": "B",
+     "text": "The physical process actually followed"
+    },
+    {
+     "id": "C",
+     "text": "The most steps available"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Configuration must mirror operations.",
+   "position": 35
+  },
+  {
+   "code": "Q-INV-010-01",
+   "course_code": "CRS-INVENTORY-OPT",
+   "assessment_code": "A-CRS-INVENTORY-OPT",
+   "assessment_title": "Inventory (optional) check",
+   "prompt": "A barcode is not recognized. Check that:",
+   "options": [
+    {
+     "id": "A",
+     "text": "It is assigned to the product or packaging"
+    },
+    {
+     "id": "B",
+     "text": "The invoice is paid"
+    },
+    {
+     "id": "C",
+     "text": "The lead is converted"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Odoo matches scans to stored barcodes.",
+   "position": 36
+  },
+  {
+   "code": "Q-INV-011-01",
+   "course_code": "CRS-INVENTORY-ADV",
+   "assessment_code": "A-CRS-INVENTORY-ADV",
+   "assessment_title": "Inventory (advanced) check",
+   "prompt": "Landed costs are used to:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Create users"
+    },
+    {
+     "id": "B",
+     "text": "Send quotations"
+    },
+    {
+     "id": "C",
+     "text": "Include charges such as freight in product cost"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "They add acquisition charges to inventory value.",
+   "position": 37
+  },
+  {
+   "code": "Q-INV-012-01",
+   "course_code": "CRS-INVENTORY-ESS",
+   "assessment_code": "A-CRS-INVENTORY-ESS",
+   "assessment_title": "Inventory (essential) check",
+   "prompt": "Before promising stock to a customer, check:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Forecasted or available quantity, not only on hand"
+    },
+    {
+     "id": "B",
+     "text": "Only the product photo"
+    },
+    {
+     "id": "C",
+     "text": "The lost reasons"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Some on-hand stock may be committed.",
+   "position": 38
+  },
+  {
+   "code": "Q-MRP-001-01",
+   "course_code": "CRS-MANUFACTURING-OPT",
+   "assessment_code": "A-CRS-MANUFACTURING-OPT",
+   "assessment_title": "Manufacturing (optional) check",
+   "prompt": "A bill of materials lists:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Customer payment terms"
+    },
+    {
+     "id": "B",
+     "text": "Components and quantities needed to make a product"
+    },
+    {
+     "id": "C",
+     "text": "Bank transactions"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "It drives component demand.",
+   "position": 39
+  },
+  {
+   "code": "Q-MRP-002-01",
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "assessment_code": "A-CRS-MANUFACTURING-ESS",
+   "assessment_title": "Manufacturing (essential) check",
+   "prompt": "Which action confirms finished goods into inventory?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Preview"
+    },
+    {
+     "id": "B",
+     "text": "Export"
+    },
+    {
+     "id": "C",
+     "text": "Produce"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Produce completes the order.",
+   "position": 40
+  },
+  {
+   "code": "Q-MRP-002-02",
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "assessment_code": "A-CRS-MANUFACTURING-ESS",
+   "assessment_title": "Manufacturing (essential) check",
+   "prompt": "Actual material used differs from the BoM. You should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Keep the planned figure regardless"
+    },
+    {
+     "id": "B",
+     "text": "Delete the BoM"
+    },
+    {
+     "id": "C",
+     "text": "Record the actual consumption per RSL rules"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Accurate consumption keeps stock and cost right.",
+   "position": 41
+  },
+  {
+   "code": "Q-MRP-003-01",
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "assessment_code": "A-CRS-MANUFACTURING-ESS",
+   "assessment_title": "Manufacturing (essential) check",
+   "prompt": "A confirmed order is missing from Shop Floor. Check:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Bank journals"
+    },
+    {
+     "id": "B",
+     "text": "Filters and activated work centers"
+    },
+    {
+     "id": "C",
+     "text": "Lost reasons"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "The view is filtered by readiness and work center.",
+   "position": 42
+  },
+  {
+   "code": "Q-MRP-004-01",
+   "course_code": "CRS-MANUFACTURING-ESS",
+   "assessment_code": "A-CRS-MANUFACTURING-ESS",
+   "assessment_title": "Manufacturing (essential) check",
+   "prompt": "Only 60 of 100 units are made today. You should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Record 100"
+    },
+    {
+     "id": "B",
+     "text": "Cancel and forget"
+    },
+    {
+     "id": "C",
+     "text": "Record 60 and backorder 40"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Records must reflect actual output.",
+   "position": 43
+  },
+  {
+   "code": "Q-MRP-005-01",
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "assessment_code": "A-CRS-MANUFACTURING-ADV",
+   "assessment_title": "Manufacturing (advanced) check",
+   "prompt": "Make-to-order means production is triggered by:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A bank statement"
+    },
+    {
+     "id": "B",
+     "text": "A specific demand such as a sales order"
+    },
+    {
+     "id": "C",
+     "text": "A password reset"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Supply is created for the order.",
+   "position": 44
+  },
+  {
+   "code": "Q-MRP-006-01",
+   "course_code": "CRS-MANUFACTURING-ADV",
+   "assessment_code": "A-CRS-MANUFACTURING-ADV",
+   "assessment_title": "Manufacturing (advanced) check",
+   "prompt": "A recurring machine fault should be recorded as:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A sales order"
+    },
+    {
+     "id": "B",
+     "text": "A credit note"
+    },
+    {
+     "id": "C",
+     "text": "A maintenance request"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Maintenance tracks equipment issues.",
+   "position": 45
+  },
+  {
+   "code": "Q-POS-001-01",
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "assessment_code": "A-CRS-POINT-OF-SALE-ESS",
+   "assessment_title": "Point of Sale (essential) check",
+   "prompt": "Which button completes payment?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Validate"
+    },
+    {
+     "id": "B",
+     "text": "Convert"
+    },
+    {
+     "id": "C",
+     "text": "Archive"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Validate finalizes the order.",
+   "position": 46
+  },
+  {
+   "code": "Q-POS-001-02",
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "assessment_code": "A-CRS-POINT-OF-SALE-ESS",
+   "assessment_title": "Point of Sale (essential) check",
+   "prompt": "You picked the wrong payment method before validating. You should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Close the browser"
+    },
+    {
+     "id": "B",
+     "text": "Change it before validating"
+    },
+    {
+     "id": "C",
+     "text": "Validate and ignore it"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Method totals are checked at closing.",
+   "position": 47
+  },
+  {
+   "code": "Q-POS-002-01",
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "assessment_code": "A-CRS-POINT-OF-SALE-ESS",
+   "assessment_title": "Point of Sale (essential) check",
+   "prompt": "What is required to invoice a POS order?",
+   "options": [
+    {
+     "id": "A",
+     "text": "A manufacturing order"
+    },
+    {
+     "id": "B",
+     "text": "A lost reason"
+    },
+    {
+     "id": "C",
+     "text": "A customer on the order"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "The invoice must identify the customer.",
+   "position": 48
+  },
+  {
+   "code": "Q-POS-003-01",
+   "course_code": "CRS-POINT-OF-SALE-ESS",
+   "assessment_code": "A-CRS-POINT-OF-SALE-ESS",
+   "assessment_title": "Point of Sale (essential) check",
+   "prompt": "At closing, the cash figure entered should be:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Zero"
+    },
+    {
+     "id": "B",
+     "text": "The expected amount copied"
+    },
+    {
+     "id": "C",
+     "text": "The amount you actually count"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Differences must be visible.",
+   "position": 49
+  },
+  {
+   "code": "Q-POS-004-01",
+   "course_code": "CRS-POINT-OF-SALE-ADV",
+   "assessment_code": "A-CRS-POINT-OF-SALE-ADV",
+   "assessment_title": "Point of Sale (advanced) check",
+   "prompt": "Employee login on POS helps to:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Identify who performed actions"
+    },
+    {
+     "id": "B",
+     "text": "Merge contacts"
+    },
+    {
+     "id": "C",
+     "text": "Remove the need for stock"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Each cashier is identified.",
+   "position": 50
+  },
+  {
+   "code": "Q-ACC-001-01",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "assessment_code": "A-CRS-ACCOUNTING-ESS",
+   "assessment_title": "Accounting (essential) check",
+   "prompt": "What does confirming a draft invoice do?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Deletes it"
+    },
+    {
+     "id": "B",
+     "text": "Posts it with a journal entry and number"
+    },
+    {
+     "id": "C",
+     "text": "Sends a purchase order"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Confirmation posts the invoice.",
+   "position": 51
+  },
+  {
+   "code": "Q-ACC-002-01",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "assessment_code": "A-CRS-ACCOUNTING-ESS",
+   "assessment_title": "Accounting (essential) check",
+   "prompt": "A posted invoice overcharged one line. The usual correction is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A credit note"
+    },
+    {
+     "id": "B",
+     "text": "A scrap order"
+    },
+    {
+     "id": "C",
+     "text": "Deleting the invoice"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "It keeps the audit trail.",
+   "position": 52
+  },
+  {
+   "code": "Q-ACC-003-01",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "assessment_code": "A-CRS-ACCOUNTING-ESS",
+   "assessment_title": "Accounting (essential) check",
+   "prompt": "How do you reduce duplicate bills?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Enter every email twice"
+    },
+    {
+     "id": "B",
+     "text": "Skip the date"
+    },
+    {
+     "id": "C",
+     "text": "Search by vendor and reference first"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "The vendor reference identifies the bill.",
+   "position": 53
+  },
+  {
+   "code": "Q-ACC-004-01",
+   "course_code": "CRS-ACCOUNTING-ESS",
+   "assessment_code": "A-CRS-ACCOUNTING-ESS",
+   "assessment_title": "Accounting (essential) check",
+   "prompt": "An invoice says In Payment. This can mean:",
+   "options": [
+    {
+     "id": "A",
+     "text": "It is a draft"
+    },
+    {
+     "id": "B",
+     "text": "Payment is registered but not yet reconciled with the bank"
+    },
+    {
+     "id": "C",
+     "text": "It was deleted"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Depending on journal setup, reconciliation completes it.",
+   "position": 54
+  },
+  {
+   "code": "Q-ACC-005-01",
+   "course_code": "CRS-ACCOUNTING-OPT",
+   "assessment_code": "A-CRS-ACCOUNTING-OPT",
+   "assessment_title": "Accounting (optional) check",
+   "prompt": "A bank line has no matching document. You should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Delete the statement"
+    },
+    {
+     "id": "B",
+     "text": "Investigate before posting a counterpart"
+    },
+    {
+     "id": "C",
+     "text": "Match it to any invoice"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Forced matches hide errors.",
+   "position": 55
+  },
+  {
+   "code": "Q-ACC-006-01",
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "assessment_code": "A-CRS-ACCOUNTING-ADV",
+   "assessment_title": "Accounting (advanced) check",
+   "prompt": "Who should approve a tax configuration change?",
+   "options": [
+    {
+     "id": "A",
+     "text": "The customer"
+    },
+    {
+     "id": "B",
+     "text": "Any user"
+    },
+    {
+     "id": "C",
+     "text": "The responsible finance or tax owner"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Errors have legal consequences.",
+   "position": 56
+  },
+  {
+   "code": "Q-ACC-007-01",
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "assessment_code": "A-CRS-ACCOUNTING-ADV",
+   "assessment_title": "Accounting (advanced) check",
+   "prompt": "Posting is refused for an old date. Likely reason:",
+   "options": [
+    {
+     "id": "A",
+     "text": "A lock date"
+    },
+    {
+     "id": "B",
+     "text": "No lost reason"
+    },
+    {
+     "id": "C",
+     "text": "No barcode"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Lock dates protect closed periods.",
+   "position": 57
+  },
+  {
+   "code": "Q-ACC-008-01",
+   "course_code": "CRS-ACCOUNTING-ADV",
+   "assessment_code": "A-CRS-ACCOUNTING-ADV",
+   "assessment_title": "Accounting (advanced) check",
+   "prompt": "Exchange rates should follow:",
+   "options": [
+    {
+     "id": "A",
+     "text": "The product name"
+    },
+    {
+     "id": "B",
+     "text": "Each user’s guess"
+    },
+    {
+     "id": "C",
+     "text": "The approved finance policy and source"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Rates affect the accounts.",
+   "position": 58
+  },
+  {
+   "code": "Q-RPT-001-01",
+   "course_code": "CRS-REPORTING-ESS",
+   "assessment_code": "A-CRS-REPORTING-ESS",
+   "assessment_title": "Reporting (essential) check",
+   "prompt": "Two people get different totals. First compare:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Password length"
+    },
+    {
+     "id": "B",
+     "text": "Filters, company and period"
+    },
+    {
+     "id": "C",
+     "text": "Screen size"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Reports depend on their filters.",
+   "position": 59
+  },
+  {
+   "code": "Q-SEC-001-01",
+   "course_code": "CRS-ACCESS-ESS",
+   "assessment_code": "A-CRS-ACCESS-ESS",
+   "assessment_title": "Access (essential) check",
+   "prompt": "An employee leaves RSL. The user account should be:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Kept active"
+    },
+    {
+     "id": "B",
+     "text": "Archived promptly"
+    },
+    {
+     "id": "C",
+     "text": "Shared with a replacement"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Archiving removes access and keeps history.",
+   "position": 60
+  },
+  {
+   "code": "Q-SEC-001-02",
+   "course_code": "CRS-ACCESS-ESS",
+   "assessment_code": "A-CRS-ACCESS-ESS",
+   "assessment_title": "Access (essential) check",
+   "prompt": "A user reports an access error. The best response is:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Make them administrator"
+    },
+    {
+     "id": "B",
+     "text": "Review the specific need and grant only that"
+    },
+    {
+     "id": "C",
+     "text": "Share an admin login"
+    }
+   ],
+   "correct_option": "B",
+   "explanation": "Least privilege limits risk.",
+   "position": 61
+  },
+  {
+   "code": "Q-APR-001-01",
+   "course_code": "CRS-APPROVALS-OPT",
+   "assessment_code": "A-CRS-APPROVALS-OPT",
+   "assessment_title": "Approvals (optional) check",
+   "prompt": "Who sees a request under Approvals to Review?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Its assigned approvers"
+    },
+    {
+     "id": "B",
+     "text": "Customers"
+    },
+    {
+     "id": "C",
+     "text": "Every employee"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Only assigned approvers act on it.",
+   "position": 62
+  },
+  {
+   "code": "Q-APR-002-01",
+   "course_code": "CRS-APPROVALS-ADV",
+   "assessment_code": "A-CRS-APPROVALS-ADV",
+   "assessment_title": "Approvals (advanced) check",
+   "prompt": "Before configuring an approval rule you need:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Agreed business rules and approvers"
+    },
+    {
+     "id": "B",
+     "text": "A new logo"
+    },
+    {
+     "id": "C",
+     "text": "A bank feed"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "The system should encode approved policy.",
+   "position": 63
+  },
+  {
+   "code": "Q-TRB-001-01",
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "assessment_code": "A-CRS-TROUBLESHOOTING-ESS",
+   "assessment_title": "Troubleshooting (essential) check",
+   "prompt": "After an error when confirming an order, first:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Check whether it was already created"
+    },
+    {
+     "id": "B",
+     "text": "Click Confirm repeatedly"
+    },
+    {
+     "id": "C",
+     "text": "Delete other orders"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "This avoids duplicates.",
+   "position": 64
+  },
+  {
+   "code": "Q-TRB-001-02",
+   "course_code": "CRS-TROUBLESHOOTING-ESS",
+   "assessment_code": "A-CRS-TROUBLESHOOTING-ESS",
+   "assessment_title": "Troubleshooting (essential) check",
+   "prompt": "Which detail should never go in a support message?",
+   "options": [
+    {
+     "id": "A",
+     "text": "Your password or verification code"
+    },
+    {
+     "id": "B",
+     "text": "The error text"
+    },
+    {
+     "id": "C",
+     "text": "The record number"
+    }
+   ],
+   "correct_option": "A",
+   "explanation": "Credentials are never needed to report a problem.",
+   "position": 65
+  },
+  {
+   "code": "Q-OTH-001-01",
+   "course_code": "CRS-OTHER-APPS-OPT",
+   "assessment_code": "A-CRS-OTHER-APPS-OPT",
+   "assessment_title": "Other apps (optional) check",
+   "prompt": "Before enabling a new app, RSL should:",
+   "options": [
+    {
+     "id": "A",
+     "text": "Install everything"
+    },
+    {
+     "id": "B",
+     "text": "Skip training"
+    },
+    {
+     "id": "C",
+     "text": "Confirm need, owner and licensing"
+    }
+   ],
+   "correct_option": "C",
+   "explanation": "Scope should be deliberate.",
+   "position": 66
+  }
+ ]
+}

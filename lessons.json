@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "code": "SAMPLE-L-CRM1",
+      "course_code": "SAMPLE-CRM",
+      "title": "Create and move an opportunity",
+      "position": 1,
+      "walkthrough": "1. Open CRM.\n2. Create a new opportunity in your pipeline.\n3. Drag it to the next stage as it progresses.",
+      "exercise": "In a TRAINING database, create an opportunity and move it one stage.",
+      "video_codes": [
+        "SAMPLE-VID-CRM"
+      ],
+      "status": "published"
+    },
+    {
+      "code": "SAMPLE-L-ACC1",
+      "course_code": "SAMPLE-ACC",
+      "title": "Create a draft invoice",
+      "position": 1,
+      "walkthrough": "1. Open Accounting, Customers, Invoices.\n2. Click New.\n3. Select the customer and add lines.\n4. Confirm only if you are authorised.",
+      "exercise": "In a TRAINING database, prepare a draft invoice.",
+      "video_codes": [
+        "SAMPLE-VID-INV"
+      ],
+      "status": "published"
+    }
+  ]
+}

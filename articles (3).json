@@ -1,0 +1,3836 @@
+{
+ "items": [
+  {
+   "code": "KB-NAV-001",
+   "kind": "odoo",
+   "module": "General",
+   "title": "Search, filter, group and save views",
+   "odoo_version": "20.0",
+   "summary": "Find any record with search, filters and grouping.",
+   "prerequisites": [
+    "Database login"
+   ],
+   "steps": [
+    "Open the app and its list view.",
+    "Type in the search bar and pick the field to search on.",
+    "Use the search dropdown for Filters, Group By and Favorites.",
+    "Remove a preset filter chip if expected records are missing.",
+    "For a repeated view, save the current search under Favorites."
+   ],
+   "troubleshooting": [
+    "Common error: Assuming a record does not exist while a default filter is hiding it.",
+    "Clear all filter chips, then search again.",
+    "Check the company selector."
+   ],
+   "keywords": [
+    "find record",
+    "filter",
+    "group by",
+    "favorite search"
+   ],
+   "training_groups": [
+    "TG01",
+    "TG02",
+    "TG03",
+    "TG04",
+    "TG05",
+    "TG06",
+    "TG07",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 12,
+     "label": "Plans and pricing"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 65,
+     "label": "Odoo explained"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 129,
+     "label": "Apps view UI"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 306,
+     "label": "Apps UI"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 921,
+     "label": "Records view UI"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/essentials/search.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Which shared favorite searches RSL wants each team to use.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-NAV-002",
+   "kind": "odoo",
+   "module": "General",
+   "title": "Apps, views, records and chatter activities",
+   "odoo_version": "20.0",
+   "summary": "Move around Odoo and track follow-ups on records.",
+   "prerequisites": [
+    "Database login"
+   ],
+   "steps": [
+    "Open an app from the home menu.",
+    "Switch between list, kanban and other views with the view buttons.",
+    "Open a record and read its history in the chatter.",
+    "Click Activity at the top of the chatter, choose type, date and assignee, then save.",
+    "When finished, click Mark Done and record the outcome."
+   ],
+   "troubleshooting": [
+    "Common error: Sending a customer-visible message when an internal note was intended.",
+    "Before posting, confirm whether you are sending a message or logging an internal note."
+   ],
+   "keywords": [
+    "home menu",
+    "chatter",
+    "activity",
+    "to-do",
+    "follow up",
+    "log note"
+   ],
+   "training_groups": [
+    "TG01",
+    "TG02",
+    "TG03",
+    "TG04",
+    "TG05",
+    "TG06",
+    "TG07",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 12,
+     "label": "Plans and pricing"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 65,
+     "label": "Odoo explained"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 129,
+     "label": "Apps view UI"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 306,
+     "label": "Apps UI"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 921,
+     "label": "Records view UI"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/essentials/activities.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL rules for response times, activity types and what may be written in chatter.\n\nOdoo 20 release notes: activities can be assigned to a role.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-NAV-003",
+   "kind": "odoo",
+   "module": "General",
+   "title": "Sign-in security and two-factor authentication",
+   "odoo_version": "20.0",
+   "summary": "Protect your account and know how to get help.",
+   "prerequisites": [
+    "Database login",
+    "Authenticator app"
+   ],
+   "steps": [
+    "Click your avatar, then My Preferences.",
+    "Open the Security tab and click Enable 2FA.",
+    "Confirm your password, scan the QR code with an authenticator app, enter the code and enable.",
+    "At later logins enter the current code after your password."
+   ],
+   "troubleshooting": [
+    "Common error: Sharing a login with a colleague.",
+    "Common error: Losing the authenticator phone without telling IT.",
+    "Wrong code: check the phone clock is set automatically.",
+    "Locked out: ask IT; never send a password or code in chat."
+   ],
+   "keywords": [
+    "2FA",
+    "password",
+    "authenticator",
+    "reset password",
+    "login"
+   ],
+   "training_groups": [
+    "TG01",
+    "TG02",
+    "TG03",
+    "TG04",
+    "TG05",
+    "TG06",
+    "TG07",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/general/users/2fa.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/general/users.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Whether RSL enforces 2FA or uses single sign-on.\n- RSL password reset and lost-device procedure.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-NAV-004",
+   "kind": "odoo",
+   "module": "General",
+   "title": "Export and import data safely",
+   "odoo_version": "20.0",
+   "summary": "Extract data responsibly.",
+   "prerequisites": [
+    "Export/import permission"
+   ],
+   "steps": [
+    "Select records in a list view.",
+    "Choose Export from the actions menu.",
+    "Pick fields in order; save an export template for repeats.",
+    "Click Export.",
+    "Test any import on a training database with a few rows before loading more."
+   ],
+   "troubleshooting": [
+    "Common error: Importing into production without a test.",
+    "Common error: Sharing exported personal or financial data.",
+    "Import errors: check column mapping, required fields and date formats."
+   ],
+   "keywords": [
+    "export",
+    "excel",
+    "csv",
+    "import",
+    "spreadsheet"
+   ],
+   "training_groups": [
+    "TG08",
+    "TG09"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/essentials/export_import_data.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Who may export or import, and data-handling rules.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-CON-001",
+   "kind": "odoo",
+   "module": "Contacts",
+   "title": "Create and maintain customer and vendor contacts",
+   "odoo_version": "20.0",
+   "summary": "Create clean contact records without duplicates.",
+   "prerequisites": [
+    "Contacts access"
+   ],
+   "steps": [
+    "Search for the contact first.",
+    "Open Contacts and click New.",
+    "Choose person or company and enter name, address, phone and email.",
+    "Set salesperson, pricelist or payment terms on the Sales & Purchase tab only if your role allows.",
+    "Save."
+   ],
+   "troubleshooting": [
+    "Common error: Creating a duplicate.",
+    "Common error: Editing payment terms without authority.",
+    "Cannot find it: search by email, phone or tax ID, and check archived records."
+   ],
+   "keywords": [
+    "customer",
+    "vendor",
+    "supplier",
+    "address",
+    "new contact",
+    "payment terms"
+   ],
+   "training_groups": [
+    "TG01",
+    "TG02",
+    "TG03",
+    "TG06",
+    "TG07"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/essentials/contacts.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL naming standard, required fields and who may set credit or payment terms.\n\nOdoo 20 adds multiple partner identifiers and a hierarchical contact view.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-CON-002",
+   "kind": "odoo",
+   "module": "Contacts",
+   "title": "Merge duplicate contacts",
+   "odoo_version": "20.0",
+   "summary": "Consolidate duplicates safely.",
+   "prerequisites": [
+    "Administrator or delegated data rights"
+   ],
+   "steps": [
+    "In Contacts, switch to list view and tick the duplicates.",
+    "Open Actions and choose Merge.",
+    "Remove any that are not true duplicates and choose the destination contact.",
+    "Click Merge Contacts."
+   ],
+   "troubleshooting": [
+    "Common error: Merging different legal entities with similar names.",
+    "Merge is hard to reverse; verify tax ID and history first."
+   ],
+   "keywords": [
+    "duplicate",
+    "merge",
+    "dedupe"
+   ],
+   "training_groups": [
+    "TG09",
+    "TG06"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/essentials/contacts/merge.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Who approves merges, especially for contacts with invoices.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-MCO-001",
+   "kind": "odoo",
+   "module": "Multi-company",
+   "title": "Work in the correct company or branch",
+   "odoo_version": "20.0",
+   "summary": "Always transact in the right company.",
+   "prerequisites": [
+    "Access to more than one company"
+   ],
+   "steps": [
+    "Look at the company selector in the top-right header.",
+    "Click it and select the company you are working for.",
+    "Confirm the company on the document before saving or confirming."
+   ],
+   "troubleshooting": [
+    "Common error: Creating a sale, purchase or invoice under the wrong company.",
+    "Missing records: tick the relevant company in the selector.",
+    "Access error: ask your administrator; do not work around it."
+   ],
+   "keywords": [
+    "company selector",
+    "branch",
+    "wrong company",
+    "multi company"
+   ],
+   "training_groups": [
+    "TG01",
+    "TG02",
+    "TG03",
+    "TG04",
+    "TG05",
+    "TG06",
+    "TG07",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=5YieUrBCoMU",
+     "seconds": 0,
+     "label": "Multi-company and branch management"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/general/companies/multi_company.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL legal entities, branches and which warehouses and journals belong to each.\n- Whether locations are companies, branches or warehouses.\n\nBranch and company setup differs by configuration.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-MCO-002",
+   "kind": "odoo",
+   "module": "Multi-company",
+   "title": "Inter-company transactions and transfers",
+   "odoo_version": "20.0",
+   "summary": "Understand how one company’s document creates another’s.",
+   "prerequisites": [
+    "Multi-company configuration"
+   ],
+   "steps": [
+    "Select the company in the selector and open Settings, Companies section.",
+    "Enable Inter-Company Transactions and save.",
+    "Choose which counterpart documents are created automatically.",
+    "Test a full sale and purchase pair in a training database."
+   ],
+   "troubleshooting": [
+    "Common error: Manually duplicating a counterpart that Odoo already created.",
+    "Check the counterpart company, its product data and access."
+   ],
+   "keywords": [
+    "intercompany",
+    "between companies",
+    "resupply"
+   ],
+   "training_groups": [
+    "TG06",
+    "TG08",
+    "TG09",
+    "TG04"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=5YieUrBCoMU",
+     "seconds": 0,
+     "label": "Multi-company and branch management"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/general/companies/multi_company.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Whether RSL trades between its companies; transfer pricing and accounting treatment (Accounting to validate).\n\nOdoo 20 release notes list improved inter-company flows, including delivery from another company warehouse.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-CRM-001",
+   "kind": "odoo",
+   "module": "CRM",
+   "title": "Leads and opportunities: create, convert and move",
+   "odoo_version": "20.0",
+   "summary": "Manage an enquiry from lead to opportunity.",
+   "prerequisites": [
+    "CRM app access"
+   ],
+   "steps": [
+    "If Leads is enabled, open CRM, Leads and open the lead.",
+    "Check the Similar Leads button before converting.",
+    "Click Convert to Opportunity and create or merge.",
+    "In the pipeline, move the card to the next stage as the deal progresses.",
+    "Schedule the next activity on every open opportunity."
+   ],
+   "troubleshooting": [
+    "Common error: Converting a duplicate lead.",
+    "Common error: Leaving opportunities without a next activity.",
+    "No Leads menu: the Leads setting is off.",
+    "Missing opportunity: remove default filters."
+   ],
+   "keywords": [
+    "lead",
+    "opportunity",
+    "pipeline",
+    "convert",
+    "stage"
+   ],
+   "training_groups": [
+    "TG02",
+    "TG08",
+    "TG07"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+     "seconds": 56,
+     "label": "Pipelines"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+     "seconds": 170,
+     "label": "Create opportunities"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+     "seconds": 268,
+     "label": "Scheduled activities"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+     "seconds": 414,
+     "label": "Moving opportunities"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+     "seconds": 468,
+     "label": "Opportunity form"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=c0vTFtwZlVI",
+     "seconds": 40,
+     "label": "Recap"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=c0vTFtwZlVI",
+     "seconds": 53,
+     "label": "Activities from Kanban"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=c0vTFtwZlVI",
+     "seconds": 76,
+     "label": "Schedule an activity"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=c0vTFtwZlVI",
+     "seconds": 183,
+     "label": "Chatter history"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=c0vTFtwZlVI",
+     "seconds": 220,
+     "label": "Move stages"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=B3EESqfAoVE",
+     "seconds": 22,
+     "label": "Leads versus opportunities"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=B3EESqfAoVE",
+     "seconds": 66,
+     "label": "Enabling leads"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=B3EESqfAoVE",
+     "seconds": 94,
+     "label": "Dashboard"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=B3EESqfAoVE",
+     "seconds": 107,
+     "label": "Email alias"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=B3EESqfAoVE",
+     "seconds": 129,
+     "label": "Create leads manually"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/crm/acquire_leads/convert.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/crm.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL pipeline stages, qualification rules and lead assignment.\n\nOdoo 20 adds a pipeline switcher and new lead rotation options.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-CRM-002",
+   "kind": "odoo",
+   "module": "CRM",
+   "title": "Won, lost and pipeline follow-up",
+   "odoo_version": "20.0",
+   "summary": "Close opportunities so reporting stays accurate.",
+   "prerequisites": [
+    "CRM opportunity"
+   ],
+   "steps": [
+    "Open the opportunity.",
+    "Click Won when the customer accepts.",
+    "Otherwise click Lost, choose a reason, add a note and click Mark as Lost.",
+    "Review lost opportunities by removing default filters and filtering for Lost."
+   ],
+   "troubleshooting": [
+    "Common error: Deleting a lost opportunity instead of marking it lost.",
+    "Cannot see it after losing: add the Lost filter."
+   ],
+   "keywords": [
+    "lost reason",
+    "won",
+    "mark lost",
+    "forecast"
+   ],
+   "training_groups": [
+    "TG02",
+    "TG08"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=u6kfb1oyneU",
+     "seconds": 0,
+     "label": "Won and lost opportunities"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/crm/pipeline/lost_opportunities.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL list of lost reasons.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-SAL-001",
+   "kind": "odoo",
+   "module": "Sales",
+   "title": "Create, send and confirm a quotation",
+   "odoo_version": "20.0",
+   "summary": "Produce an accurate quotation and turn it into an order.",
+   "prerequisites": [
+    "Sales access",
+    "Customer and products exist"
+   ],
+   "steps": [
+    "Open Sales and click New (choose a template from the dropdown if offered).",
+    "Select the customer and check pricelist, payment terms and expiration.",
+    "Add products and quantities; check unit of measure and price.",
+    "Preview, then Send.",
+    "Click Confirm only after the customer accepts."
+   ],
+   "troubleshooting": [
+    "Common error: Confirming too early, which can create deliveries or manufacturing.",
+    "Common error: Wrong unit of measure.",
+    "Price looks wrong: check the pricelist and company.",
+    "No delivery created: check product type and Inventory setup."
+   ],
+   "keywords": [
+    "quote",
+    "quotation",
+    "sales order",
+    "estimate",
+    "send quote",
+    "confirm"
+   ],
+   "training_groups": [
+    "TG02",
+    "TG07",
+    "TG08"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Q0MKrE5YfnQ",
+     "seconds": 21,
+     "label": "Create quotation"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Q0MKrE5YfnQ",
+     "seconds": 31,
+     "label": "Quotation form"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Q0MKrE5YfnQ",
+     "seconds": 106,
+     "label": "Order lines tab"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Q0MKrE5YfnQ",
+     "seconds": 229,
+     "label": "Optional products tab"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Q0MKrE5YfnQ",
+     "seconds": 259,
+     "label": "Quote builder tab"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IwvVR2H7gvE",
+     "seconds": 41,
+     "label": "Dashboard"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IwvVR2H7gvE",
+     "seconds": 63,
+     "label": "Settings"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IwvVR2H7gvE",
+     "seconds": 85,
+     "label": "Reporting"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IwvVR2H7gvE",
+     "seconds": 105,
+     "label": "Products"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=IwvVR2H7gvE",
+     "seconds": 140,
+     "label": "To invoice"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/sales_quotations/create_quotations.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Discount limits, price approval, quote validity and deposit rules.\n\nOdoo 20: sales order lines no longer require a product unless the Mandatory Product setting is on.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-SAL-002",
+   "kind": "odoo",
+   "module": "Sales",
+   "title": "Quotation templates and PDF quote builder",
+   "odoo_version": "20.0",
+   "summary": "Standardize quotations.",
+   "prerequisites": [
+    "Sales configuration rights"
+   ],
+   "steps": [
+    "Open Sales, Configuration, Templates and click New.",
+    "Add products, sections and notes.",
+    "Use the template from the New dropdown when quoting.",
+    "For branded PDFs, configure the quote builder headers and footers and preview the result."
+   ],
+   "troubleshooting": [
+    "Common error: Leaving outdated terms or prices in templates.",
+    "Template not offered: check company and that templates are enabled."
+   ],
+   "keywords": [
+    "template",
+    "PDF quote",
+    "header footer",
+    "quote builder"
+   ],
+   "training_groups": [
+    "TG02",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=MBrOVjjfdJw",
+     "seconds": 39,
+     "label": "Configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MBrOVjjfdJw",
+     "seconds": 92,
+     "label": "Template page"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MBrOVjjfdJw",
+     "seconds": 121,
+     "label": "Template form"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MBrOVjjfdJw",
+     "seconds": 439,
+     "label": "Use templates"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SIvlo2JFU_U",
+     "seconds": 70,
+     "label": "Configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SIvlo2JFU_U",
+     "seconds": 93,
+     "label": "Headers and footers"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SIvlo2JFU_U",
+     "seconds": 195,
+     "label": "Dynamic fields"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SIvlo2JFU_U",
+     "seconds": 290,
+     "label": "Field names"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SIvlo2JFU_U",
+     "seconds": 354,
+     "label": "Exporting and uploading PDFs"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0_2HOLaGS7A",
+     "seconds": 0,
+     "label": "Quotation templates for sales teams"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/sales_quotations/quote_template.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/sales_quotations/pdf_quote_builder.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Approved RSL wording, terms and branding.",
+   "source": "Assignment 001; partly_checked_verify_on_rsl_version"
+  },
+  {
+   "code": "KB-SAL-003",
+   "kind": "odoo",
+   "module": "Sales",
+   "title": "Pricelists and discounts",
+   "odoo_version": "20.0",
+   "summary": "Apply the correct price.",
+   "prerequisites": [
+    "Pricing settings enabled"
+   ],
+   "steps": [
+    "In Sales, Configuration, Settings, enable Pricelists and/or Discounts.",
+    "Manage pricelists under Sales, Products, Pricelists.",
+    "On a quotation select the pricelist and check line prices.",
+    "Enter any permitted discount in the Disc.% column."
+   ],
+   "troubleshooting": [
+    "Common error: Editing price manually instead of using the right pricelist.",
+    "Check which pricelist is on the order and its date or quantity conditions."
+   ],
+   "keywords": [
+    "pricelist",
+    "discount",
+    "price level",
+    "trade price"
+   ],
+   "training_groups": [
+    "TG02",
+    "TG07",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=VeQxtSIfMuc",
+     "seconds": 37,
+     "label": "Setting"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VeQxtSIfMuc",
+     "seconds": 57,
+     "label": "Pricelists"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VeQxtSIfMuc",
+     "seconds": 91,
+     "label": "Create pricelist"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VeQxtSIfMuc",
+     "seconds": 280,
+     "label": "Show discount on website"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VeQxtSIfMuc",
+     "seconds": 328,
+     "label": "Simple pricelist config"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/products_prices/prices/pricing.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/products_prices/prices/discounts.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL price tiers, discount authority and approval.\n\nOdoo 20 applies attribute extra prices on top of fixed-price pricelist rules.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-SAL-004",
+   "kind": "odoo",
+   "module": "Sales",
+   "title": "Invoicing policy and down payments",
+   "odoo_version": "20.0",
+   "summary": "Invoice an order correctly.",
+   "prerequisites": [
+    "Confirmed sales order"
+   ],
+   "steps": [
+    "Check whether products invoice on ordered or delivered quantities.",
+    "On the confirmed order click Create Invoice.",
+    "Choose a regular invoice or a down payment.",
+    "Click Create Draft, review, then Confirm if you are authorized."
+   ],
+   "troubleshooting": [
+    "Common error: Nothing to invoice because delivery is not validated under a delivered-quantity policy.",
+    "Check delivery status and product invoicing policy."
+   ],
+   "keywords": [
+    "down payment",
+    "deposit",
+    "invoice policy",
+    "delivered quantity",
+    "create invoice"
+   ],
+   "training_groups": [
+    "TG02",
+    "TG06"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Nk3Ro_2vqP4",
+     "seconds": 0,
+     "label": "Invoicing policies"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=14AIEJ_B7rA",
+     "seconds": 0,
+     "label": "Customer invoice from sales order"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/invoicing/invoicing_policy.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/invoicing/down_payment.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Deposit percentages, who may post invoices, tax treatment of deposits (Accounting to validate).",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-SAL-005",
+   "kind": "odoo",
+   "module": "Sales",
+   "title": "Customer returns and refunds",
+   "odoo_version": "20.0",
+   "summary": "Handle a return so stock and accounts agree.",
+   "prerequisites": [
+    "Validated delivery"
+   ],
+   "steps": [
+    "Open the sales order and its Delivery button.",
+    "On the validated delivery click Return and set the quantity actually coming back.",
+    "Warehouse validates the incoming return after physically receiving and checking goods.",
+    "If invoiced, an authorized user issues a credit note from the posted invoice."
+   ],
+   "troubleshooting": [
+    "Common error: Refunding without receiving goods, or receiving goods without crediting.",
+    "No Return button: the delivery may not be validated."
+   ],
+   "keywords": [
+    "return",
+    "refund",
+    "credit note",
+    "RMA",
+    "reverse transfer"
+   ],
+   "training_groups": [
+    "TG02",
+    "TG04",
+    "TG06",
+    "TG07"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=EXzYonqzDSw",
+     "seconds": 60,
+     "label": "Configure returns operation"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=EXzYonqzDSw",
+     "seconds": 174,
+     "label": "Add to delivery operation"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=EXzYonqzDSw",
+     "seconds": 243,
+     "label": "Process return order"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/sales/products_prices/returns.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Return authorization, inspection, restocking fees and refund approval.\n\nIMPORTANT: Odoo 20 release notes state the return wizard was removed and returns simplified. The documentation page still describes a pop-up. Verify the exact clicks on RSL’s version.",
+   "source": "Assignment 001; partly_checked_verify_on_rsl_version"
+  },
+  {
+   "code": "KB-PUR-001",
+   "kind": "odoo",
+   "module": "Purchasing",
+   "title": "Request for quotation to purchase order",
+   "odoo_version": "20.0",
+   "summary": "Raise an accurate purchase order.",
+   "prerequisites": [
+    "Purchase access",
+    "Vendor and products exist"
+   ],
+   "steps": [
+    "Open Purchase and click New.",
+    "Select the vendor and add products, quantities and expected date.",
+    "Send the request if a vendor quote is needed.",
+    "Check prices and terms, then click Confirm Order.",
+    "Follow the receipt from the order."
+   ],
+   "troubleshooting": [
+    "Common error: Wrong vendor, unit or company.",
+    "Common error: Ordering without authority.",
+    "Price or lead time not filled: add a vendor line on the product Purchase tab."
+   ],
+   "keywords": [
+    "RFQ",
+    "purchase order",
+    "PO",
+    "vendor",
+    "order stock"
+   ],
+   "training_groups": [
+    "TG03",
+    "TG04",
+    "TG06",
+    "TG08"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=LX_kRgiqUj0",
+     "seconds": 0,
+     "label": "Purchase and RFQ basics"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MtO2XNCE-xw",
+     "seconds": 31,
+     "label": "Vendor pricelist per product"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MtO2XNCE-xw",
+     "seconds": 86,
+     "label": "Vendor discount"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MtO2XNCE-xw",
+     "seconds": 152,
+     "label": "Import vendor pricelist"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=MtO2XNCE-xw",
+     "seconds": 230,
+     "label": "Automatic price adjustment"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/purchase/manage_deals/rfq.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Purchase limits, approvers, preferred vendors, import procedures.\n\nOdoo 20 lets you edit expected arrival while keeping the vendor’s original date.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-PUR-002",
+   "kind": "odoo",
+   "module": "Purchasing",
+   "title": "Bill control and three-way matching",
+   "odoo_version": "20.0",
+   "summary": "Pay only for what was ordered and received.",
+   "prerequisites": [
+    "Purchase and Accounting configured"
+   ],
+   "steps": [
+    "Check each product’s Control Policy (ordered or received quantities).",
+    "If used, enable 3-way matching in Purchase settings.",
+    "Create the bill from the purchase order.",
+    "Compare PO, receipt and vendor bill; review Should Be Paid before payment."
+   ],
+   "troubleshooting": [
+    "Common error: Paying for goods not received.",
+    "Difference between bill and PO: resolve with Purchasing and the vendor before posting."
+   ],
+   "keywords": [
+    "3-way match",
+    "bill control",
+    "received quantity",
+    "should be paid"
+   ],
+   "training_groups": [
+    "TG03",
+    "TG06"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Yu48MWUVxgI",
+     "seconds": 44,
+     "label": "Control policy (company)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Yu48MWUVxgI",
+     "seconds": 97,
+     "label": "Control policy (product)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Yu48MWUVxgI",
+     "seconds": 137,
+     "label": "Received quantities"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Yu48MWUVxgI",
+     "seconds": 240,
+     "label": "Ordered quantities"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/purchase/manage_deals/control_bills.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/purchase.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL control policy and tolerance for price or quantity differences (Accounting to validate).",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-PUR-003",
+   "kind": "odoo",
+   "module": "Purchasing",
+   "title": "Purchase approvals, warnings, blanket orders and tenders",
+   "odoo_version": "20.0",
+   "summary": "Recognize advanced buying controls.",
+   "prerequisites": [
+    "Purchase settings"
+   ],
+   "steps": [
+    "Configure purchase order approval thresholds only with management sign-off.",
+    "Use a blanket order for repeated buying at agreed terms.",
+    "Use alternative requests to compare vendors, then confirm the chosen one."
+   ],
+   "troubleshooting": [
+    "Common error: Confirming several alternative requests by mistake.",
+    "Order waiting: it needs a user with approval rights."
+   ],
+   "keywords": [
+    "PO approval",
+    "blanket order",
+    "call for tenders",
+    "alternative RFQ"
+   ],
+   "training_groups": [
+    "TG03",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=VubhZlCYDp0",
+     "seconds": 47,
+     "label": "PO approval setup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VubhZlCYDp0",
+     "seconds": 83,
+     "label": "User settings"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VubhZlCYDp0",
+     "seconds": 132,
+     "label": "Warnings setup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VubhZlCYDp0",
+     "seconds": 248,
+     "label": "Blocking message"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=VubhZlCYDp0",
+     "seconds": 303,
+     "label": "Warnings and blocks"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qybxkC1tENs",
+     "seconds": 54,
+     "label": "Create blanket order"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qybxkC1tENs",
+     "seconds": 175,
+     "label": "Create RFQ or orders"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qybxkC1tENs",
+     "seconds": 282,
+     "label": "Reporting"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=qybxkC1tENs",
+     "seconds": 344,
+     "label": "Bill blanket order"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Z0Y9Xo6rSjI",
+     "seconds": 0,
+     "label": "Call for tenders (alternative RFQs)"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/purchase/manage_deals/blanket_orders.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/purchase/manage_deals/calls_for_tenders.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Approval thresholds and approvers (Management to confirm).",
+   "source": "Assignment 001; not_checked_against_docs"
+  },
+  {
+   "code": "KB-INV-001",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Receive goods against a purchase order",
+   "odoo_version": "20.0",
+   "summary": "Record receipts accurately.",
+   "prerequisites": [
+    "Confirmed PO"
+   ],
+   "steps": [
+    "Open Inventory and the Receipts operation, or the Receipt button on the PO.",
+    "Count the goods and compare with the document.",
+    "Enter actual quantities (and lot or serial numbers if required).",
+    "Click Validate; create a backorder if the rest is still expected."
+   ],
+   "troubleshooting": [
+    "Common error: Validating full quantity without counting.",
+    "Common error: Receiving twice by creating a manual receipt.",
+    "No receipt: check the PO is confirmed and the product is a stocked good.",
+    "Goods in Input location: a second put-away step is configured."
+   ],
+   "keywords": [
+    "receipt",
+    "receiving",
+    "GRN",
+    "goods in",
+    "validate"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG03",
+    "TG07"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=0r575dWbkMk",
+     "seconds": 36,
+     "label": "Configure product"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0r575dWbkMk",
+     "seconds": 129,
+     "label": "Configure locations"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0r575dWbkMk",
+     "seconds": 233,
+     "label": "Inventory dashboard"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0r575dWbkMk",
+     "seconds": 275,
+     "label": "Receive and store products"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=0r575dWbkMk",
+     "seconds": 460,
+     "label": "Check and adjust stock levels"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6_mi7NKfzpA",
+     "seconds": 0,
+     "label": "Inventory basics: receive and store stock (newer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6AJHG7irp-w",
+     "seconds": 46,
+     "label": "Setup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6AJHG7irp-w",
+     "seconds": 119,
+     "label": "Locations"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6AJHG7irp-w",
+     "seconds": 145,
+     "label": "Putaway rules"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6AJHG7irp-w",
+     "seconds": 191,
+     "label": "Create PO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=6AJHG7irp-w",
+     "seconds": 322,
+     "label": "Receive input to stock"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/receipts_delivery_one_step.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/receipts_delivery_two_steps.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Receiving steps per warehouse, inspection and discrepancy reporting.\n\nOdoo 20 shows the vendor reference on receipts and suggests batches.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-002",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Pick, pack and deliver sales orders",
+   "odoo_version": "20.0",
+   "summary": "Fulfil orders with correct stock records.",
+   "prerequisites": [
+    "Confirmed sales order"
+   ],
+   "steps": [
+    "Open Inventory and the Delivery Orders (or Pick) operation.",
+    "Open the transfer and check availability.",
+    "Pick the physical goods and enter done quantities.",
+    "Validate; for multi-step flows complete each transfer in order."
+   ],
+   "troubleshooting": [
+    "Common error: Validating before goods leave.",
+    "Common error: Skipping a pick or pack step.",
+    "Waiting status: stock not available or a previous step is open."
+   ],
+   "keywords": [
+    "delivery",
+    "picking",
+    "dispatch",
+    "goods out",
+    "backorder"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG07",
+    "TG02"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=I341PwdY-jY",
+     "seconds": 31,
+     "label": "Configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=I341PwdY-jY",
+     "seconds": 138,
+     "label": "Barcode field"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=I341PwdY-jY",
+     "seconds": 181,
+     "label": "Picking list"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=I341PwdY-jY",
+     "seconds": 238,
+     "label": "Picking in Barcode"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=I341PwdY-jY",
+     "seconds": 403,
+     "label": "Delivery orders"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=zIswRW3wIkw",
+     "seconds": 0,
+     "label": "Inventory basics and outgoing shipments (newer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=o9987zzf9Rg",
+     "seconds": 51,
+     "label": "Picking policy setting"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=o9987zzf9Rg",
+     "seconds": 78,
+     "label": "Ship all products workflow"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=o9987zzf9Rg",
+     "seconds": 267,
+     "label": "Backorder workflow"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/shipping_receiving/daily_operations/delivery_three_steps.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/shipping_receiving/reservation_methods.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Dispatch paperwork, delivery proof, vehicle loading and multi-step flow per site.\n\nOdoo 20 adds CMR download and pickup notifications.",
+   "source": "Assignment 001; partly_checked_verify_on_rsl_version"
+  },
+  {
+   "code": "KB-INV-003",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Internal transfers and warehouse resupply",
+   "odoo_version": "20.0",
+   "summary": "Move stock with a traceable document.",
+   "prerequisites": [
+    "Storage Locations enabled"
+   ],
+   "steps": [
+    "Create an internal transfer or replenishment from the correct operation type.",
+    "Set source and destination locations.",
+    "Add products and quantities.",
+    "Sender and receiver validate their steps as configured."
+   ],
+   "troubleshooting": [
+    "Common error: Using an inventory adjustment to move stock between sites.",
+    "Cannot choose a location: Storage Locations may be off or you are in the wrong company."
+   ],
+   "keywords": [
+    "transfer between branches",
+    "move stock",
+    "resupply",
+    "internal transfer"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG07"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=5KjbxYNlQ9k",
+     "seconds": 33,
+     "label": "Enable features"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5KjbxYNlQ9k",
+     "seconds": 59,
+     "label": "Warehouse configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5KjbxYNlQ9k",
+     "seconds": 152,
+     "label": "Routes and replenishment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5KjbxYNlQ9k",
+     "seconds": 214,
+     "label": "Trigger reordering rule"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5KjbxYNlQ9k",
+     "seconds": 275,
+     "label": "Resupply from another warehouse"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/resupply_warehouses.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- How RSL moves stock between locations and whether transit locations are used.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-004",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Physical counts and inventory adjustments",
+   "odoo_version": "20.0",
+   "summary": "Keep book stock equal to physical stock.",
+   "prerequisites": [
+    "Count permission"
+   ],
+   "steps": [
+    "Open Inventory, Operations, Physical Inventory.",
+    "Count the shelf and enter Counted quantities (lot or serial where tracked).",
+    "Review differences and investigate large ones.",
+    "Click Apply / Apply All only when authorized."
+   ],
+   "troubleshooting": [
+    "Common error: Adjusting to hide an unprocessed receipt or delivery.",
+    "Before adjusting, check open transfers and unit of measure."
+   ],
+   "keywords": [
+    "stock count",
+    "cycle count",
+    "adjustment",
+    "wrong quantity",
+    "stocktake"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG07",
+    "TG06"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=vR4-iTmo1UI",
+     "seconds": 74,
+     "label": "Manually adjust stock"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vR4-iTmo1UI",
+     "seconds": 179,
+     "label": "Annual stock count"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vR4-iTmo1UI",
+     "seconds": 218,
+     "label": "Perform inventory audit"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vR4-iTmo1UI",
+     "seconds": 370,
+     "label": "Request a count"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=vR4-iTmo1UI",
+     "seconds": 405,
+     "label": "Cycle count setup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=3kRnqfKyljk",
+     "seconds": 0,
+     "label": "Inventory adjustments and cycle counts (2026)"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/count_products.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/cycle_counts.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Count schedule, variance limits and who may apply adjustments (accounting impact).",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-005",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Scrap damaged stock",
+   "odoo_version": "20.0",
+   "summary": "Record damaged goods properly.",
+   "prerequisites": [
+    "Permission to scrap"
+   ],
+   "steps": [
+    "Open Inventory, Operations, Scrap and click New (or use Scrap from a transfer).",
+    "Select product, quantity and source location.",
+    "Confirm."
+   ],
+   "troubleshooting": [
+    "Common error: Scrapping reusable or returnable goods.",
+    "Check the location and lot before confirming."
+   ],
+   "keywords": [
+    "scrap",
+    "damaged",
+    "write off",
+    "waste"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG05"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=S4s_cGdzXyM",
+     "seconds": 0,
+     "label": "Scrap orders (newer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XddbBYkDAl4",
+     "seconds": 43,
+     "label": "Configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XddbBYkDAl4",
+     "seconds": 120,
+     "label": "One-step workflow"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XddbBYkDAl4",
+     "seconds": 265,
+     "label": "Scrap finished product"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XddbBYkDAl4",
+     "seconds": 307,
+     "label": "Two and three-step workflow"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/scrap_inventory.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Scrap authority, evidence and accounting treatment.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-006",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Reordering rules and replenishment",
+   "odoo_version": "20.0",
+   "summary": "Keep stock within target levels.",
+   "prerequisites": [
+    "Stocked product with vendor or BoM"
+   ],
+   "steps": [
+    "Open Inventory, Operations, Replenishment.",
+    "Click New and set product, location, minimum, maximum and route.",
+    "Review suggested quantities and click Order when appropriate.",
+    "Check the resulting RFQ or manufacturing order."
+   ],
+   "troubleshooting": [
+    "Common error: Rules without a vendor or BoM.",
+    "Common error: Wrong multiple or unit.",
+    "Nothing generated: check forecasted quantity, route and company."
+   ],
+   "keywords": [
+    "min max",
+    "reorder",
+    "replenishment",
+    "low stock"
+   ],
+   "training_groups": [
+    "TG03",
+    "TG04",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=nJ2grHTSOwo",
+     "seconds": 0,
+     "label": "Reordering rules (2026)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=deIREJ1FFj4",
+     "seconds": 51,
+     "label": "Setup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=deIREJ1FFj4",
+     "seconds": 164,
+     "label": "Manual reordering rules"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=deIREJ1FFj4",
+     "seconds": 210,
+     "label": "Show vendor lead times"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=deIREJ1FFj4",
+     "seconds": 261,
+     "label": "Order to max"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=deIREJ1FFj4",
+     "seconds": 291,
+     "label": "Review purchase orders"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XEJZrCjoXaU",
+     "seconds": 36,
+     "label": "Create reordering rule"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XEJZrCjoXaU",
+     "seconds": 162,
+     "label": "Trigger via scheduler"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XEJZrCjoXaU",
+     "seconds": 288,
+     "label": "Trigger via sales order"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/warehouses_storage/replenishment/reordering_rules.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Min/max per location and lead times.\n\nOdoo 20 suggests min/max from demand and merges the order buttons into one Order button.",
+   "source": "Assignment 001; partly_checked_verify_on_rsl_version"
+  },
+  {
+   "code": "KB-INV-007",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Units of measure and packaging",
+   "odoo_version": "20.0",
+   "summary": "Avoid quantity errors from unit conversion.",
+   "prerequisites": [
+    "Units of Measure & Packagings enabled"
+   ],
+   "steps": [
+    "Enable the setting in Inventory configuration if not on.",
+    "Set the product inventory unit, then vendor and sales units or packagings.",
+    "On purchase and sales lines check the unit shown.",
+    "Verify converted quantity on the receipt."
+   ],
+   "troubleshooting": [
+    "Common error: Buying in weight or coil and stocking in length with a wrong factor.",
+    "Unexpected quantity: check conversion factors and line unit."
+   ],
+   "keywords": [
+    "UoM",
+    "metre",
+    "sheet",
+    "coil",
+    "kg",
+    "packaging",
+    "conversion"
+   ],
+   "training_groups": [
+    "TG03",
+    "TG04",
+    "TG05",
+    "TG02"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=nDfTxCAihFs",
+     "seconds": 0,
+     "label": "Units of measure (2026)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=t5pyxwbDG6Q",
+     "seconds": 0,
+     "label": "Product packaging (2026)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BmNBFYpegmw",
+     "seconds": 60,
+     "label": "Inventory settings"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BmNBFYpegmw",
+     "seconds": 81,
+     "label": "Units and packagings"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BmNBFYpegmw",
+     "seconds": 114,
+     "label": "Reference unit"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BmNBFYpegmw",
+     "seconds": 154,
+     "label": "Creating a unit"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=BmNBFYpegmw",
+     "seconds": 218,
+     "label": "Units in product and vendor"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/product_management/configure/uom.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL units for coil, sheet and accessories and approved conversion factors.\n\nOdoo 20 allows variant-specific packagings. Unit and packaging handling has changed across recent versions; older packaging videos may not match.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-008",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Lots and serial numbers",
+   "odoo_version": "20.0",
+   "summary": "Trace material from receipt to delivery.",
+   "prerequisites": [
+    "Lots & Serial Numbers enabled"
+   ],
+   "steps": [
+    "Enable the feature in Inventory settings.",
+    "Set the product to track by lot or serial.",
+    "Enter or select numbers on receipts, production and deliveries.",
+    "Use traceability to follow a lot."
+   ],
+   "troubleshooting": [
+    "Common error: Inventing a lot number to get past a prompt.",
+    "Cannot validate: a tracked line is missing its number."
+   ],
+   "keywords": [
+    "lot",
+    "serial",
+    "batch number",
+    "traceability",
+    "coil number"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG05"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=XWJjWc0Vl04",
+     "seconds": 112,
+     "label": "Enable feature"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XWJjWc0Vl04",
+     "seconds": 142,
+     "label": "Product configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XWJjWc0Vl04",
+     "seconds": 220,
+     "label": "Receiving from a PO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XWJjWc0Vl04",
+     "seconds": 267,
+     "label": "Adding lot numbers"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XWJjWc0Vl04",
+     "seconds": 332,
+     "label": "Adding serial numbers"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=UUr5EK3ocxU",
+     "seconds": 0,
+     "label": "Manufacture with lots and serial numbers"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/product_management/product_tracking/lots.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Whether RSL traces coils or batches, and the numbering format.\n\nOdoo 20 improves the traceability report.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-009",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Warehouses, locations and multi-step routes",
+   "odoo_version": "20.0",
+   "summary": "Configure warehouses to match reality.",
+   "prerequisites": [
+    "Inventory administrator"
+   ],
+   "steps": [
+    "Manage warehouses under Inventory, Configuration, Warehouses.",
+    "Enable Multi-Step Routes to choose incoming and outgoing steps.",
+    "Map locations to the physical site before enabling.",
+    "Test end to end in a training database."
+   ],
+   "troubleshooting": [
+    "Common error: Enabling more steps than the floor actually performs.",
+    "Unexpected extra transfers: review warehouse step settings."
+   ],
+   "keywords": [
+    "warehouse setup",
+    "locations",
+    "routes",
+    "2-step",
+    "3-step",
+    "putaway"
+   ],
+   "training_groups": [
+    "TG09",
+    "TG04",
+    "TG08"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=SM0NBkX_V2s",
+     "seconds": 0,
+     "label": "Warehouses and locations"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZfixUdS64j8",
+     "seconds": 60,
+     "label": "Team roles"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZfixUdS64j8",
+     "seconds": 108,
+     "label": "One-step receipt"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZfixUdS64j8",
+     "seconds": 123,
+     "label": "Two-step receipt"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZfixUdS64j8",
+     "seconds": 148,
+     "label": "Three-step receipt"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=ZfixUdS64j8",
+     "seconds": 185,
+     "label": "One-step delivery"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xsm0Eia6CEQ",
+     "seconds": 84,
+     "label": "Multi-step routes"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xsm0Eia6CEQ",
+     "seconds": 111,
+     "label": "Enable 3-step receipts"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xsm0Eia6CEQ",
+     "seconds": 134,
+     "label": "Storage locations"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xsm0Eia6CEQ",
+     "seconds": 152,
+     "label": "Step 1 input"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=xsm0Eia6CEQ",
+     "seconds": 242,
+     "label": "Step 2 quality control"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/warehouses_storage/inventory_management/warehouses.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Physical layout, sites and flows for every RSL warehouse.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-010",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Barcode operations",
+   "odoo_version": "20.0",
+   "summary": "Process stock moves with scanning.",
+   "prerequisites": [
+    "Barcode app, scanners, product barcodes"
+   ],
+   "steps": [
+    "Open the Barcode app and choose the operation.",
+    "Scan the document or product and location.",
+    "Scan each item and check counts on screen.",
+    "Validate."
+   ],
+   "troubleshooting": [
+    "Common error: Typing quantities without scanning where scanning is required.",
+    "Scan not recognized: confirm the barcode is on the product or packaging."
+   ],
+   "keywords": [
+    "barcode",
+    "scanner",
+    "scan"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG07"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=myzf7yEq8Hg",
+     "seconds": 78,
+     "label": "Enable barcodes"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=myzf7yEq8Hg",
+     "seconds": 129,
+     "label": "Add barcodes to products"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=myzf7yEq8Hg",
+     "seconds": 234,
+     "label": "Receipts"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=myzf7yEq8Hg",
+     "seconds": 322,
+     "label": "Deliveries"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=LGJJemFE-C0",
+     "seconds": 0,
+     "label": "Barcode basics"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=fvIcbQpZq9c",
+     "seconds": 0,
+     "label": "Assigning product barcodes"
+    }
+   ],
+   "docs": [],
+   "rsl_notes": "Needs RSL confirmation:\n- Whether RSL uses the Barcode app, scanner models and label standard.\n\nNo 20.0 barcode documentation page was checked for this article.",
+   "source": "Assignment 001; not_checked_against_docs"
+  },
+  {
+   "code": "KB-INV-011",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Landed costs and inventory valuation",
+   "odoo_version": "20.0",
+   "summary": "Understand true product cost.",
+   "prerequisites": [
+    "Landed Costs enabled; costing method set"
+   ],
+   "steps": [
+    "Enable Landed Costs in Inventory settings.",
+    "Create a landed-cost product.",
+    "Attach freight or duty from the vendor bill to the related receipt.",
+    "Review valuation before and after."
+   ],
+   "troubleshooting": [
+    "Common error: Changing costing method casually.",
+    "Cost not moving: check product category costing and that the transfer is validated."
+   ],
+   "keywords": [
+    "landed cost",
+    "freight",
+    "duty",
+    "FIFO",
+    "AVCO",
+    "valuation"
+   ],
+   "training_groups": [
+    "TG06",
+    "TG03",
+    "TG08"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=u_JhVbCjslA",
+     "seconds": 0,
+     "label": "Integrate landed costs (newer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cTk1jTgM2Og",
+     "seconds": 45,
+     "label": "Standard price"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cTk1jTgM2Og",
+     "seconds": 173,
+     "label": "Average cost"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cTk1jTgM2Og",
+     "seconds": 339,
+     "label": "FIFO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cTk1jTgM2Og",
+     "seconds": 520,
+     "label": "FIFO and returns"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=cTk1jTgM2Og",
+     "seconds": 621,
+     "label": "How to choose"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=lR-heAbxKPo",
+     "seconds": 0,
+     "label": "Inventory valuation: impact of operations"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/inventory_valuation/landed_costs.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Costing method, import duty and freight treatment (Accounting to validate).\n\nOdoo 20 allows landed costs on specific products of a transfer.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-INV-012",
+   "kind": "odoo",
+   "module": "Inventory",
+   "title": "Stock reports and availability",
+   "odoo_version": "20.0",
+   "summary": "Read stock availability correctly.",
+   "prerequisites": [
+    "Inventory or product access"
+   ],
+   "steps": [
+    "Open Inventory, Reporting, Stock, or the product’s On Hand and Forecasted buttons.",
+    "Check the company and location.",
+    "Read On Hand and forecasted figures separately before promising stock."
+   ],
+   "troubleshooting": [
+    "Common error: Promising on-hand stock that is already reserved.",
+    "Figure looks wrong: open moves history and pending transfers."
+   ],
+   "keywords": [
+    "stock on hand",
+    "availability",
+    "forecast",
+    "how much stock"
+   ],
+   "training_groups": [
+    "TG04",
+    "TG02",
+    "TG07",
+    "TG03",
+    "TG08"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/inventory/warehouses_storage/reporting/stock.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Which roles see cost values and other branches.\n\nOdoo 20 adds past-date inventory and a stock aging report.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-MRP-001",
+   "kind": "odoo",
+   "module": "Manufacturing",
+   "title": "Bills of materials and operations",
+   "odoo_version": "20.0",
+   "summary": "Define how a product is made.",
+   "prerequisites": [
+    "Manufacturing access"
+   ],
+   "steps": [
+    "Open Manufacturing, Products, Bills of Materials and click New.",
+    "Set finished product, quantity and components with units.",
+    "Enable Work Orders if operations are tracked, then add operations and work centers.",
+    "Have production verify before use."
+   ],
+   "troubleshooting": [
+    "Common error: Wrong component unit or quantity basis.",
+    "MO missing components: check the BoM selected and variant."
+   ],
+   "keywords": [
+    "BoM",
+    "recipe",
+    "components",
+    "routing",
+    "work order"
+   ],
+   "training_groups": [
+    "TG05",
+    "TG09",
+    "TG08"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=EQMjhnHTV5s",
+     "seconds": 0,
+     "label": "Bill of materials basics"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5Pn9iBsXQBo",
+     "seconds": 91,
+     "label": "Settings"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5Pn9iBsXQBo",
+     "seconds": 119,
+     "label": "Variant configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5Pn9iBsXQBo",
+     "seconds": 160,
+     "label": "Variant BoMs"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5Pn9iBsXQBo",
+     "seconds": 235,
+     "label": "Selling a variant"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5Pn9iBsXQBo",
+     "seconds": 281,
+     "label": "Variant MO"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/bill_configuration.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL roofing profiles, coil consumption factors, variants and BoM owners.\n\nOdoo 20 lets components be managed from the BoM and compares BoMs.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-MRP-002",
+   "kind": "odoo",
+   "module": "Manufacturing",
+   "title": "Create and complete a manufacturing order",
+   "odoo_version": "20.0",
+   "summary": "Run a production order.",
+   "prerequisites": [
+    "BoM exists"
+   ],
+   "steps": [
+    "Open Manufacturing, Operations, Manufacturing Orders and click New.",
+    "Choose product and quantity, check BoM, then Confirm.",
+    "Check component availability.",
+    "Record work and actual consumption.",
+    "Click Produce to mark done."
+   ],
+   "troubleshooting": [
+    "Common error: Producing without recording actual consumption.",
+    "Components unavailable: check stock and replenishment.",
+    "Cannot finish: a tracked lot or quality check may be pending."
+   ],
+   "keywords": [
+    "MO",
+    "production order",
+    "produce",
+    "manufacture"
+   ],
+   "training_groups": [
+    "TG05",
+    "TG04"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Ha_iKYLFsYk",
+     "seconds": 0,
+     "label": "Manufacturing in one step"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=r5JewejnfQ4",
+     "seconds": 58,
+     "label": "Create MO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=r5JewejnfQ4",
+     "seconds": 245,
+     "label": "Confirm MO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=r5JewejnfQ4",
+     "seconds": 370,
+     "label": "Start work orders"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=r5JewejnfQ4",
+     "seconds": 408,
+     "label": "Complete work orders"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=r5JewejnfQ4",
+     "seconds": 420,
+     "label": "Close MO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=grZ9oj8CqNI",
+     "seconds": 43,
+     "label": "One-step workflow"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=grZ9oj8CqNI",
+     "seconds": 171,
+     "label": "Step setting"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=grZ9oj8CqNI",
+     "seconds": 240,
+     "label": "Two and three-step"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/basic_setup/one_step_manufacturing.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Production release, consumption recording, offcuts and yield rules.\n\nOdoo 20 removed the flexible consumption setting: all MOs use flexible consumption by default.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-MRP-003",
+   "kind": "odoo",
+   "module": "Manufacturing",
+   "title": "Shop Floor work orders",
+   "odoo_version": "20.0",
+   "summary": "Record production at the workstation.",
+   "prerequisites": [
+    "Work Orders enabled; Shop Floor access"
+   ],
+   "steps": [
+    "Open Shop Floor from the home menu or the MO button.",
+    "Activate the work centers for this station.",
+    "Select the order, start work and follow instructions.",
+    "Register production (lot or serial if asked) and mark steps done."
+   ],
+   "troubleshooting": [
+    "Common error: Working on the wrong work center or order.",
+    "Common error: Leaving timers running.",
+    "Order not visible: check the MO Ready filter and work center selection."
+   ],
+   "keywords": [
+    "shop floor",
+    "tablet",
+    "work center",
+    "start timer"
+   ],
+   "training_groups": [
+    "TG05"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Jh-hvxXaiq8",
+     "seconds": 70,
+     "label": "Configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Jh-hvxXaiq8",
+     "seconds": 103,
+     "label": "Operations tab"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Jh-hvxXaiq8",
+     "seconds": 205,
+     "label": "Process the MO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=hRTlVBlyNn8",
+     "seconds": 0,
+     "label": "Shop Floor overview (May 2026 b)"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/shop_floor/shop_floor_overview.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Stations, devices, operator sign-in and whether RSL uses Shop Floor.\n\nOdoo 20 records produced quantities on work orders and offers continuous production.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-MRP-004",
+   "kind": "odoo",
+   "module": "Manufacturing",
+   "title": "Backorders, scrap and unbuild",
+   "odoo_version": "20.0",
+   "summary": "Handle production exceptions.",
+   "prerequisites": [
+    "Manufacturing order"
+   ],
+   "steps": [
+    "Enter the quantity actually produced and create a backorder for the rest.",
+    "Scrap damaged material from the MO actions menu.",
+    "Use Unbuild only to reverse a finished product back into components, after checking what is really reusable."
+   ],
+   "troubleshooting": [
+    "Common error: Closing full quantity when only part was made.",
+    "Common error: Unbuilding cut material that cannot be restored.",
+    "Verify quantities and lots before confirming."
+   ],
+   "keywords": [
+    "partial production",
+    "backorder",
+    "scrap",
+    "unbuild",
+    "dismantle"
+   ],
+   "training_groups": [
+    "TG05"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=OIrkwN0RXRo",
+     "seconds": 50,
+     "label": "Create MO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OIrkwN0RXRo",
+     "seconds": 110,
+     "label": "Shop Floor backorders"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OIrkwN0RXRo",
+     "seconds": 233,
+     "label": "Backend MO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=2Y6FDX8V_tA",
+     "seconds": 0,
+     "label": "Unbuild orders (newer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=S4s_cGdzXyM",
+     "seconds": 0,
+     "label": "Scrap orders (newer)"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/workflows/manufacturing_backorders.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/workflows/scrap_manufacturing.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/workflows/unbuild_orders.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Scrap and offcut handling for roofing material.\n\nOdoo 20 auto-plans backorders of planned productions.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-MRP-005",
+   "kind": "odoo",
+   "module": "Manufacturing",
+   "title": "Planning, lead times, MTO and MPS",
+   "odoo_version": "20.0",
+   "summary": "Choose how production is triggered.",
+   "prerequisites": [
+    "Manufacturing configured"
+   ],
+   "steps": [
+    "Set realistic customer and production lead times.",
+    "Decide which products are made to order and which to stock.",
+    "Use planning or the Master Production Schedule for forecast-driven items."
+   ],
+   "troubleshooting": [
+    "Common error: Mixing make-to-order and reorder rules so demand is doubled.",
+    "Unexpected extra MOs: review routes and rules."
+   ],
+   "keywords": [
+    "schedule",
+    "MPS",
+    "make to order",
+    "lead time",
+    "capacity"
+   ],
+   "training_groups": [
+    "TG05",
+    "TG08",
+    "TG03"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=tkU9KHZQOtY",
+     "seconds": 0,
+     "label": "Master Production Schedule part 2"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SBpBYwP-3Mo",
+     "seconds": 58,
+     "label": "Configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SBpBYwP-3Mo",
+     "seconds": 101,
+     "label": "MPS dashboard"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SBpBYwP-3Mo",
+     "seconds": 254,
+     "label": "Row calculations"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=SBpBYwP-3Mo",
+     "seconds": 358,
+     "label": "Track demand and replenishment"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=NFTX095BEy4",
+     "seconds": 0,
+     "label": "Manufacturing planning (newer)"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XOq9meepDQ8",
+     "seconds": 96,
+     "label": "Enable MTO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XOq9meepDQ8",
+     "seconds": 128,
+     "label": "Configure product"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XOq9meepDQ8",
+     "seconds": 197,
+     "label": "Confirm SO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=XOq9meepDQ8",
+     "seconds": 303,
+     "label": "Wrap up"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/workflows/use_mps.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- RSL planning method, capacity and made-to-order products.",
+   "source": "Assignment 001; not_checked_against_docs"
+  },
+  {
+   "code": "KB-MRP-006",
+   "kind": "odoo",
+   "module": "Manufacturing",
+   "title": "Work centers, maintenance and subcontracting",
+   "odoo_version": "20.0",
+   "summary": "Know the advanced production functions.",
+   "prerequisites": [
+    "Related apps enabled"
+   ],
+   "steps": [
+    "Define work centers with capacity, time efficiency and setup times.",
+    "Log equipment problems as maintenance requests.",
+    "Configure subcontracting only if RSL uses outside processors."
+   ],
+   "troubleshooting": [
+    "Common error: Enabling subcontracting or maintenance without a process owner.",
+    "Unrealistic durations: review work center parameters."
+   ],
+   "keywords": [
+    "work center",
+    "OEE",
+    "maintenance",
+    "subcontract"
+   ],
+   "training_groups": [
+    "TG05",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=7Sfp9zO3IaQ",
+     "seconds": 66,
+     "label": "Work order settings"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7Sfp9zO3IaQ",
+     "seconds": 92,
+     "label": "Overview page"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7Sfp9zO3IaQ",
+     "seconds": 167,
+     "label": "Create a work center"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7Sfp9zO3IaQ",
+     "seconds": 276,
+     "label": "General information tab"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=7Sfp9zO3IaQ",
+     "seconds": 324,
+     "label": "Product capacities tab"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=W4kmt-YFAF0",
+     "seconds": 75,
+     "label": "Time efficiency"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=W4kmt-YFAF0",
+     "seconds": 183,
+     "label": "Setup and cleanup times"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=W4kmt-YFAF0",
+     "seconds": 230,
+     "label": "Product capacities"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=W4kmt-YFAF0",
+     "seconds": 317,
+     "label": "Demo"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=W4kmt-YFAF0",
+     "seconds": 348,
+     "label": "Set time efficiency"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yj6ko6AVjqQ",
+     "seconds": 32,
+     "label": "Create request"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yj6ko6AVjqQ",
+     "seconds": 120,
+     "label": "Request form"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yj6ko6AVjqQ",
+     "seconds": 326,
+     "label": "Manage request"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=yj6ko6AVjqQ",
+     "seconds": 384,
+     "label": "Calendar"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wV2rYy2QMBY",
+     "seconds": 64,
+     "label": "Configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wV2rYy2QMBY",
+     "seconds": 85,
+     "label": "Vendor pricelist"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wV2rYy2QMBY",
+     "seconds": 185,
+     "label": "BoM"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wV2rYy2QMBY",
+     "seconds": 237,
+     "label": "Create and confirm PO"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=wV2rYy2QMBY",
+     "seconds": 310,
+     "label": "Validate receipt"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/inventory_and_mrp/manufacturing/subcontracting.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Whether maintenance, quality or subcontracting are in scope.",
+   "source": "Assignment 001; not_checked_against_docs"
+  },
+  {
+   "code": "KB-POS-001",
+   "kind": "odoo",
+   "module": "Point of Sale",
+   "title": "Open register, sell and take payment",
+   "odoo_version": "20.0",
+   "summary": "Complete a counter sale.",
+   "prerequisites": [
+    "POS access; shop configured"
+   ],
+   "steps": [
+    "Open Point of Sale and click Open Register on your shop.",
+    "Enter or verify the opening cash as prompted.",
+    "Add products; adjust quantity, discount or price only if permitted.",
+    "Click Customer if an invoice is needed.",
+    "Click Payment, choose method and amount, then Validate."
+   ],
+   "troubleshooting": [
+    "Common error: Wrong payment method, which unbalances the session.",
+    "Product missing: check it is available in POS and in this shop’s categories.",
+    "Offline or slow: keep the browser open and tell IT."
+   ],
+   "keywords": [
+    "POS",
+    "till",
+    "cash sale",
+    "counter sale",
+    "register"
+   ],
+   "training_groups": [
+    "TG07"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=3pfUEX2B3Z4",
+     "seconds": 0,
+     "label": "Sell products"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5g8SxQlEcls",
+     "seconds": 17,
+     "label": "Cash methods"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5g8SxQlEcls",
+     "seconds": 33,
+     "label": "Creating methods"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=5g8SxQlEcls",
+     "seconds": 157,
+     "label": "Methods in register"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/point_of_sale/use.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/point_of_sale/payment_methods.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Opening float, payment methods, discount and price-change limits.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-POS-002",
+   "kind": "odoo",
+   "module": "Point of Sale",
+   "title": "Invoices, receipts and refunds at the counter",
+   "odoo_version": "20.0",
+   "summary": "Issue correct POS documents.",
+   "prerequisites": [
+    "Open session"
+   ],
+   "steps": [
+    "For an invoice, assign the customer and select Invoice before Validate.",
+    "For a past order, open Orders, select it and click Invoice.",
+    "For a refund, find the original order in Orders, choose the items, and follow the refund flow.",
+    "Give the receipt or credit document."
+   ],
+   "troubleshooting": [
+    "Common error: Refunding without the original order.",
+    "Common error: Invoice for an anonymous sale.",
+    "Cannot invoice: customer not set."
+   ],
+   "keywords": [
+    "POS invoice",
+    "receipt",
+    "refund",
+    "return at counter"
+   ],
+   "training_groups": [
+    "TG07",
+    "TG06"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=w_DKgHcIV0U",
+     "seconds": 27,
+     "label": "Settings"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=w_DKgHcIV0U",
+     "seconds": 164,
+     "label": "Invoice generation"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=rQrjFex8-yg",
+     "seconds": 0,
+     "label": "Refund customers"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/point_of_sale/use/pos_invoices.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Refund authority, time limit, proof required and tax invoice rules.\n\nRefund clicks were not verified on the 20.0 documentation; see the official video.",
+   "source": "Assignment 001; partly_checked_verify_on_rsl_version"
+  },
+  {
+   "code": "KB-POS-003",
+   "kind": "odoo",
+   "module": "Point of Sale",
+   "title": "Close the register and reconcile cash",
+   "odoo_version": "20.0",
+   "summary": "Close a till accurately.",
+   "prerequisites": [
+    "Open session"
+   ],
+   "steps": [
+    "Finish or deal with pending orders.",
+    "From the register menu choose to close the register.",
+    "Count cash and check each payment method total.",
+    "Record the counted amounts and explain differences.",
+    "Close and follow branch cash-handling steps."
+   ],
+   "troubleshooting": [
+    "Common error: Entering the expected figure without counting.",
+    "Common error: Leaving sessions open overnight.",
+    "Difference: check refunds, cash in/out and wrong payment methods."
+   ],
+   "keywords": [
+    "close session",
+    "cash count",
+    "end of day",
+    "difference"
+   ],
+   "training_groups": [
+    "TG07",
+    "TG06",
+    "TG08"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/point_of_sale/use.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Cash count, variance limit, sign-off and banking procedure (Accounting to validate).\n\nClosing screen steps were not verified on the 20.0 documentation.",
+   "source": "Assignment 001; not_checked_against_docs"
+  },
+  {
+   "code": "KB-POS-004",
+   "kind": "odoo",
+   "module": "Point of Sale",
+   "title": "Shop setup, employee login and devices",
+   "odoo_version": "20.0",
+   "summary": "Set up a secure shop.",
+   "prerequisites": [
+    "POS administrator"
+   ],
+   "steps": [
+    "Create or configure shops under Point of Sale, Configuration.",
+    "Enable Log in with Employees and set PINs or badges.",
+    "Configure payment methods, printers and terminals.",
+    "Test each device before go-live."
+   ],
+   "troubleshooting": [
+    "Common error: Sharing one PIN.",
+    "Common error: Untested printers or terminals.",
+    "Printer or terminal offline: check network, certificate and device guide."
+   ],
+   "keywords": [
+    "configure POS",
+    "PIN",
+    "badge",
+    "printer",
+    "terminal"
+   ],
+   "training_groups": [
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=CqV29x-7tRE",
+     "seconds": 0,
+     "label": "Set up printers"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FwOAZlOo1hQ",
+     "seconds": 32,
+     "label": "Prerequisites"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FwOAZlOo1hQ",
+     "seconds": 156,
+     "label": "Hardware setup"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FwOAZlOo1hQ",
+     "seconds": 275,
+     "label": "Browser flags and iOS"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FwOAZlOo1hQ",
+     "seconds": 316,
+     "label": "Configure LNA"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=FwOAZlOo1hQ",
+     "seconds": 364,
+     "label": "Connect in POS"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=OUUi6N_xT-U",
+     "seconds": 0,
+     "label": "Receipt printers without IoT"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/point_of_sale/extra/employee_login.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/sales/point_of_sale/payment_methods.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Hardware models, payment terminal provider, network and receipt layout.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-001",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Customer invoices: create, confirm and send",
+   "odoo_version": "20.0",
+   "summary": "Issue a correct invoice.",
+   "prerequisites": [
+    "Invoicing access"
+   ],
+   "steps": [
+    "Prefer invoicing from the sales order.",
+    "For a manual invoice open Accounting, Customers, Invoices and click New.",
+    "Check customer, dates, lines, accounts and taxes.",
+    "Click Confirm to post, then send."
+   ],
+   "troubleshooting": [
+    "Common error: Posting with wrong tax or date.",
+    "Need a change after posting: do not improvise; use Reset to draft only if allowed, or a credit note."
+   ],
+   "keywords": [
+    "invoice",
+    "post",
+    "send invoice",
+    "draft"
+   ],
+   "training_groups": [
+    "TG06",
+    "TG02"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+     "seconds": 27,
+     "label": "Invoice creation"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+     "seconds": 147,
+     "label": "Journal items tab"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+     "seconds": 173,
+     "label": "Confirmation and sending"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+     "seconds": 230,
+     "label": "Invoice list view"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+     "seconds": 270,
+     "label": "To review by accountant"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=14AIEJ_B7rA",
+     "seconds": 0,
+     "label": "Customer invoice from sales order"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CZOXYz73gZM",
+     "seconds": 47,
+     "label": "Settings and fiscal localizations"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CZOXYz73gZM",
+     "seconds": 121,
+     "label": "Dashboard, Customers, Vendors menus"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CZOXYz73gZM",
+     "seconds": 191,
+     "label": "Accounting basics"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=CZOXYz73gZM",
+     "seconds": 322,
+     "label": "Accounting, Review, Reporting, Configuration menus"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/customer_invoices.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Numbering, tax codes, e-invoicing obligations and who may post (Accounting/tax validation required).",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-002",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Credit notes and debit notes",
+   "odoo_version": "20.0",
+   "summary": "Correct posted invoices properly.",
+   "prerequisites": [
+    "Posted invoice"
+   ],
+   "steps": [
+    "Open the posted invoice.",
+    "Click Credit Note and give the reason.",
+    "Choose to reverse, or reverse and create a replacement invoice.",
+    "Review lines and confirm."
+   ],
+   "troubleshooting": [
+    "Common error: Crediting the wrong invoice or full amount for a partial return.",
+    "Check reconciliation and payment status afterwards."
+   ],
+   "keywords": [
+    "credit note",
+    "reverse invoice",
+    "debit note"
+   ],
+   "training_groups": [
+    "TG06"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=TEYLpHVcbdY",
+     "seconds": 0,
+     "label": "Issue a credit note"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/customer_invoices/credit_notes.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Credit approval, tax effect and permitted period (Accounting validation).\n\nVerify button labels on the RSL version.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-003",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Vendor bills",
+   "odoo_version": "20.0",
+   "summary": "Record supplier invoices accurately.",
+   "prerequisites": [
+    "Accounting access"
+   ],
+   "steps": [
+    "Open Accounting, Vendors, Bills and click New or upload.",
+    "Match or auto-complete from the purchase order.",
+    "Check vendor reference, date, amounts and taxes.",
+    "Confirm."
+   ],
+   "troubleshooting": [
+    "Common error: Entering the same bill twice.",
+    "Search by vendor reference before entering.",
+    "PO not selectable: check vendor and company."
+   ],
+   "keywords": [
+    "vendor bill",
+    "supplier invoice",
+    "AP",
+    "match PO"
+   ],
+   "training_groups": [
+    "TG06",
+    "TG03"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=5NVXNP19fCQ",
+     "seconds": 0,
+     "label": "Register a vendor bill"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=--wsuIKjPjY",
+     "seconds": 0,
+     "label": "Vendor bill digitization"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/vendor_bills.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Approval path, document retention, withholding and tax rules.\n\nOdoo 20 release notes: approved expenses now create draft bills.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-004",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Register payments and follow up overdue invoices",
+   "odoo_version": "20.0",
+   "summary": "Record money in and out and chase overdue accounts.",
+   "prerequisites": [
+    "Posted document"
+   ],
+   "steps": [
+    "Open the invoice or bill and click Pay.",
+    "Choose journal, date and amount; click Create Payment.",
+    "Filter invoices by Overdue.",
+    "Send reminders from the invoice or customer as configured."
+   ],
+   "troubleshooting": [
+    "Common error: Recording a payment that was also imported or entered elsewhere.",
+    "Invoice shows In Payment: it may await bank reconciliation."
+   ],
+   "keywords": [
+    "payment",
+    "receipt",
+    "overdue",
+    "reminder",
+    "follow-up",
+    "statement"
+   ],
+   "training_groups": [
+    "TG06"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=Xl_TkVccuxs",
+     "seconds": 0,
+     "label": "Payment statuses"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xl_TkVccuxs",
+     "seconds": 45,
+     "label": "Outstanding accounts"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xl_TkVccuxs",
+     "seconds": 105,
+     "label": "Bank journal configuration"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xl_TkVccuxs",
+     "seconds": 150,
+     "label": "Register multiple payments"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Xl_TkVccuxs",
+     "seconds": 237,
+     "label": "Register single payments from invoice or bill"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WgtcfHFvIZo",
+     "seconds": 46,
+     "label": "Follow-up levels"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WgtcfHFvIZo",
+     "seconds": 134,
+     "label": "Invoice follow-ups"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WgtcfHFvIZo",
+     "seconds": 163,
+     "label": "Follow-ups for one customer"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=WgtcfHFvIZo",
+     "seconds": 274,
+     "label": "Follow-ups for all customers due"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/payments.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/payments/follow_up.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Payment authority, journals, reminder schedule and credit control.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-005",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Bank reconciliation",
+   "odoo_version": "20.0",
+   "summary": "Agree the books to the bank.",
+   "prerequisites": [
+    "Bank journal and transactions"
+   ],
+   "steps": [
+    "Open the bank journal’s transactions or the to-reconcile button.",
+    "Match each transaction with invoices, bills or payments.",
+    "Use reconciliation models for recurring items.",
+    "Investigate unmatched items."
+   ],
+   "troubleshooting": [
+    "Common error: Forcing a match to the wrong partner.",
+    "Use unreconcile on a wrong match, subject to lock dates."
+   ],
+   "keywords": [
+    "reconcile",
+    "bank statement",
+    "matching"
+   ],
+   "training_groups": [
+    "TG06"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=P8EItiKqm5k",
+     "seconds": 31,
+     "label": "Transaction journal entries"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=P8EItiKqm5k",
+     "seconds": 115,
+     "label": "Transaction overview"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=P8EItiKqm5k",
+     "seconds": 214,
+     "label": "Reconciliation examples"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=P8EItiKqm5k",
+     "seconds": 410,
+     "label": "Edit and unreconcile"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=97Skkg-wjwQ",
+     "seconds": 42,
+     "label": "Transaction overview and chatter"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=97Skkg-wjwQ",
+     "seconds": 130,
+     "label": "Bank statements"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=97Skkg-wjwQ",
+     "seconds": 199,
+     "label": "Bank journal synchronization"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=97Skkg-wjwQ",
+     "seconds": 280,
+     "label": "Statement import"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=97Skkg-wjwQ",
+     "seconds": 367,
+     "label": "Manual creation, editing, deleting"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U43jzqotC9Y",
+     "seconds": 40,
+     "label": "Model overview"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U43jzqotC9Y",
+     "seconds": 116,
+     "label": "Model form view"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U43jzqotC9Y",
+     "seconds": 257,
+     "label": "Model use"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=U43jzqotC9Y",
+     "seconds": 344,
+     "label": "Automatic model creation"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/bank/reconciliation.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/bank/reconciliation_models.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Banks, feed method, currencies and segregation of duties.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-006",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Taxes and fiscal positions",
+   "odoo_version": "20.0",
+   "summary": "Know what drives the tax on a document.",
+   "prerequisites": [
+    "Accounting administrator; localization installed"
+   ],
+   "steps": [
+    "Review taxes under Accounting, Configuration, Taxes.",
+    "Set sales and purchase taxes on products.",
+    "Use fiscal positions to map taxes or accounts for customer types.",
+    "Test documents before go-live."
+   ],
+   "troubleshooting": [
+    "Common error: Changing tax settings without finance approval.",
+    "Wrong tax on a line: check product, fiscal position and company."
+   ],
+   "keywords": [
+    "VAT",
+    "tax",
+    "fiscal position",
+    "exempt"
+   ],
+   "training_groups": [
+    "TG06",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=gROf9hemmlo",
+     "seconds": 53,
+     "label": "Tax mapping"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gROf9hemmlo",
+     "seconds": 109,
+     "label": "Account mapping"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gROf9hemmlo",
+     "seconds": 167,
+     "label": "Using fiscal positions"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=Pk5D_40CW80",
+     "seconds": 0,
+     "label": "Taxes and VAT"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/taxes.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/taxes/fiscal_positions.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- All tax rates, exemptions and localization must be validated by Accounting or a tax adviser.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-007",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Financial reports, period locks and year end",
+   "odoo_version": "20.0",
+   "summary": "Read and close financial periods responsibly.",
+   "prerequisites": [
+    "Accounting reporting rights"
+   ],
+   "steps": [
+    "Open the report from Accounting reporting menus.",
+    "Set period, comparison and company filters.",
+    "Drill into lines to check entries.",
+    "Export to PDF or XLSX if permitted.",
+    "Set lock dates only as part of the approved close."
+   ],
+   "troubleshooting": [
+    "Common error: Reading a report with the wrong company or period.",
+    "Cannot post: a lock date may cover the date."
+   ],
+   "keywords": [
+    "balance sheet",
+    "P&L",
+    "aged receivable",
+    "lock date",
+    "closing"
+   ],
+   "training_groups": [
+    "TG06",
+    "TG08"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 17,
+     "label": "Reporting menu and filters"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 161,
+     "label": "Financial budgets"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 291,
+     "label": "More accounting reports"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 332,
+     "label": "Download and save reports"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 356,
+     "label": "Journal audit report"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=_-ydqXCp4N8",
+     "seconds": 0,
+     "label": "Closing the fiscal year"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/reporting/year_end.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Close calendar, consolidation and report distribution.\n\nOdoo 20 replaces account groups with parent accounts and makes account codes optional.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-ACC-008",
+   "kind": "odoo",
+   "module": "Accounting",
+   "title": "Multi-currency",
+   "odoo_version": "20.0",
+   "summary": "Handle foreign-currency documents.",
+   "prerequisites": [
+    "Multiple currencies enabled"
+   ],
+   "steps": [
+    "Activate currencies under Accounting, Configuration, Currencies.",
+    "Set or update rates per the finance policy.",
+    "Select the currency on documents.",
+    "Review exchange difference entries."
+   ],
+   "troubleshooting": [
+    "Common error: Using the wrong currency on a vendor order.",
+    "Check rate date and company currency."
+   ],
+   "keywords": [
+    "foreign currency",
+    "exchange rate",
+    "USD"
+   ],
+   "training_groups": [
+    "TG06",
+    "TG03"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=2FIHBXqq99k",
+     "seconds": 0,
+     "label": "Multi-currency realized gains and losses"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/finance/accounting/get_started/multi_currency.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Currencies used, rate source and revaluation policy.\n\nCurrency videos date from 2022 and may not match current screens.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-RPT-001",
+   "kind": "odoo",
+   "module": "Reporting",
+   "title": "Dashboards, pivot and graph views",
+   "odoo_version": "20.0",
+   "summary": "Read reports and verify them against records.",
+   "prerequisites": [
+    "Reporting access"
+   ],
+   "steps": [
+    "Open Dashboards or an app’s Reporting menu.",
+    "Apply date and company filters.",
+    "Use pivot or graph view and choose measures.",
+    "Click a value to open the underlying records."
+   ],
+   "troubleshooting": [
+    "Common error: Comparing figures with different filters.",
+    "Numbers differ: compare filters, company and record status."
+   ],
+   "keywords": [
+    "dashboard",
+    "report",
+    "pivot",
+    "chart",
+    "KPI"
+   ],
+   "training_groups": [
+    "TG08",
+    "TG06",
+    "TG02",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=WsOAEc89BwY",
+     "seconds": 0,
+     "label": "CRM pipeline analysis reports"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=uypSO1MBMrw",
+     "seconds": 0,
+     "label": "Sales team reporting"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 17,
+     "label": "Reporting menu and filters"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 161,
+     "label": "Financial budgets"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 291,
+     "label": "More accounting reports"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 332,
+     "label": "Download and save reports"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=miONjMNmz6M",
+     "seconds": 356,
+     "label": "Journal audit report"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/essentials/reporting.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/productivity/dashboards.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- KPI definitions, owners and audience.\n\nOdoo 20 adds private dashboards, favorite filters and a fiscal year filter.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-SEC-001",
+   "kind": "odoo",
+   "module": "Access",
+   "title": "Users and least-privilege access",
+   "odoo_version": "20.0",
+   "summary": "Grant only needed access.",
+   "prerequisites": [
+    "Administrator"
+   ],
+   "steps": [
+    "Open Settings, Manage Users.",
+    "Create one user per person and assign only the access the job needs.",
+    "Test with a training account.",
+    "Archive users who leave."
+   ],
+   "troubleshooting": [
+    "Common error: Making everyone an administrator.",
+    "Common error: Leaving leavers active.",
+    "Access error: note the message and record, then review the user’s rights; do not grant broad admin to fix it."
+   ],
+   "keywords": [
+    "new user",
+    "access rights",
+    "permissions",
+    "role",
+    "deactivate"
+   ],
+   "training_groups": [
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=gTBdKnX3IQw",
+     "seconds": 60,
+     "label": "Warehouse manager profile"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gTBdKnX3IQw",
+     "seconds": 180,
+     "label": "Warehouse operator profile"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gTBdKnX3IQw",
+     "seconds": 271,
+     "label": "Manage purchase orders"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=gTBdKnX3IQw",
+     "seconds": 317,
+     "label": "Validate receipt"
+    }
+   ],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/general/users.html",
+     "title": "Odoo documentation"
+    },
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/general/users/access_rights.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Role matrix, approvers, joiner/mover/leaver process.\n\nOdoo 20 simplified access rights (record rules replaced by domains on access rights). Odoo 19 screens differ; the 2025 access video predates this.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-APR-001",
+   "kind": "odoo",
+   "module": "Approvals",
+   "title": "Request and approve with the Approvals app",
+   "odoo_version": "20.0",
+   "summary": "Submit and decide requests with a record.",
+   "prerequisites": [
+    "Approvals app installed"
+   ],
+   "steps": [
+    "Open Approvals and click New Request on the matching type.",
+    "Fill in the fields and click Submit.",
+    "Approvers open Approvals, Manager, Approvals to Review.",
+    "Open the request and Approve or Refuse."
+   ],
+   "troubleshooting": [
+    "Common error: Acting before approval is granted.",
+    "Request not visible to approver: check they are listed on it."
+   ],
+   "keywords": [
+    "approval",
+    "request",
+    "approve",
+    "refuse"
+   ],
+   "training_groups": [
+    "TG01",
+    "TG03",
+    "TG06",
+    "TG08"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/hr/approvals.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Whether the app is used, types, approvers and thresholds.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-APR-002",
+   "kind": "odoo",
+   "module": "Approvals",
+   "title": "Approval rules on buttons (Studio)",
+   "odoo_version": "20.0",
+   "summary": "Know how button approvals work.",
+   "prerequisites": [
+    "Studio available"
+   ],
+   "steps": [
+    "Agree the rule and approvers in writing.",
+    "In Studio select the button and add an approval step.",
+    "Test with requester and approver accounts.",
+    "Review approval entries in the chatter."
+   ],
+   "troubleshooting": [
+    "Common error: Building rules before the business has approved them.",
+    "Button blocked: check which step is pending."
+   ],
+   "keywords": [
+    "studio",
+    "approval rule",
+    "restrict button"
+   ],
+   "training_groups": [
+    "TG09"
+   ],
+   "videos": [],
+   "docs": [
+    {
+     "url": "https://www.odoo.com/documentation/20.0/applications/studio/approval_rules.html",
+     "title": "Odoo documentation"
+    }
+   ],
+   "rsl_notes": "Needs RSL confirmation:\n- Whether Studio is licensed; all approval rules need department sign-off.",
+   "source": "Assignment 001; main_path_checked_against_20.0_docs"
+  },
+  {
+   "code": "KB-TRB-001",
+   "kind": "troubleshooting",
+   "module": "Troubleshooting",
+   "title": "Report a problem and get help safely",
+   "odoo_version": "20.0",
+   "summary": "Escalate issues with useful information.",
+   "prerequisites": [
+    "None"
+   ],
+   "steps": [
+    "Stop and do not repeat a confirm, post or payment action.",
+    "Note company, app, record number, time and exact message.",
+    "Refresh and check whether the action already happened.",
+    "Send these to your super user; hide sensitive data in screenshots."
+   ],
+   "troubleshooting": [
+    "Common error: Retrying many times and creating duplicates.",
+    "Common causes: wrong company, filters, missing access, missing setup or earlier step unfinished."
+   ],
+   "keywords": [
+    "error",
+    "not working",
+    "help",
+    "support",
+    "bug"
+   ],
+   "training_groups": [
+    "TG01",
+    "TG02",
+    "TG03",
+    "TG04",
+    "TG05",
+    "TG06",
+    "TG07",
+    "TG08",
+    "TG09"
+   ],
+   "videos": [],
+   "docs": [],
+   "rsl_notes": "Needs RSL confirmation:\n- Support contacts, priority levels and response times.\n\nRSL support process to be defined.",
+   "source": "Assignment 001; not_checked_against_docs"
+  },
+  {
+   "code": "KB-OTH-001",
+   "kind": "odoo",
+   "module": "Other apps",
+   "title": "Other apps that may be relevant",
+   "odoo_version": "20.0",
+   "summary": "Scope additional apps deliberately.",
+   "prerequisites": [
+    "Scope decision"
+   ],
+   "steps": [
+    "Treat each app as out of scope until RSL confirms it.",
+    "For each candidate, name a process owner and need.",
+    "Candidates: Discuss, Documents, Sign, Helpdesk, Quality, Maintenance, Project, Field Service, Planning, Fleet, Expenses, Employees, Website.",
+    "Review licensing and training before enabling."
+   ],
+   "troubleshooting": [
+    "Common error: Installing apps to try them in production.",
+    "Feature missing: the app or edition may not be enabled."
+   ],
+   "keywords": [
+    "documents",
+    "sign",
+    "discuss",
+    "helpdesk",
+    "project",
+    "fleet",
+    "field service",
+    "HR",
+    "quality"
+   ],
+   "training_groups": [
+    "TG08",
+    "TG09"
+   ],
+   "videos": [
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 12,
+     "label": "Plans and pricing"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 65,
+     "label": "Odoo explained"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 129,
+     "label": "Apps view UI"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 306,
+     "label": "Apps UI"
+    },
+    {
+     "url": "https://www.youtube.com/watch?v=KL-xWoDksdk",
+     "seconds": 921,
+     "label": "Records view UI"
+    }
+   ],
+   "docs": [],
+   "rsl_notes": "Needs RSL confirmation:\n- Which apps and edition RSL licenses.\n\nNo procedures are given; app relevance is an assessment, not verified RSL need.",
+   "source": "Assignment 001; not_checked_against_docs"
+  }
+ ]
+}

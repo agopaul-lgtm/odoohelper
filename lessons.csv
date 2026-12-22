@@ -1,0 +1,8 @@
+code,course_code,title,position,walkthrough,exercise,video_codes,status
+SAMPLE-L-CRM1,SAMPLE-CRM,Create and move an opportunity,1,"1. Open CRM.
+2. Create a new opportunity in your pipeline.
+3. Drag it to the next stage as it progresses.","In a TRAINING database, create an opportunity and move it one stage.",SAMPLE-VID-CRM,published
+SAMPLE-L-ACC1,SAMPLE-ACC,Create a draft invoice,1,"1. Open Accounting, Customers, Invoices.
+2. Click New.
+3. Select the customer and add lines.
+4. Confirm only if you are authorised.","In a TRAINING database, prepare a draft invoice.",SAMPLE-VID-INV,published

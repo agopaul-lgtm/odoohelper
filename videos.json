@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "code": "SAMPLE-VID-CRM",
+      "title": "CRM Basics - Pipelines & Opportunities (Odoo)",
+      "url": "https://www.youtube.com/watch?v=RpPKOl85kuc",
+      "duration_seconds": 572,
+      "timestamps": [
+        {
+          "seconds": 56,
+          "label": "Pipelines"
+        },
+        {
+          "seconds": 170,
+          "label": "Create opportunities"
+        },
+        {
+          "seconds": 414,
+          "label": "Moving opportunities"
+        }
+      ]
+    },
+    {
+      "code": "SAMPLE-VID-INV",
+      "title": "Issue a customer invoice (Odoo)",
+      "url": "https://www.youtube.com/watch?v=t4NeOj_zEIY",
+      "duration_seconds": 324,
+      "timestamps": [
+        {
+          "seconds": 27,
+          "label": "Invoice creation"
+        },
+        {
+          "seconds": 173,
+          "label": "Confirmation and sending"
+        }
+      ]
+    }
+  ]
+}

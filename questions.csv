@@ -1,0 +1,4 @@
+code,course_code,assessment_code,assessment_title,prompt,correct_option,explanation,position,option_a,option_b,option_c,option_d
+SAMPLE-Q-1,SAMPLE-CRM,SAMPLE-A-CRM,SAMPLE: CRM check,What shows the stage an opportunity has reached?,A,Pipeline columns represent stages.,1,Its column in the pipeline,The invoice number,The user's password,
+SAMPLE-Q-2,SAMPLE-CRM,SAMPLE-A-CRM,SAMPLE: CRM check,Where should practical exercises be performed?,B,Training data must not affect real records.,2,In production,In a training database,,
+SAMPLE-Q-3,SAMPLE-ACC,SAMPLE-A-ACC,SAMPLE: Invoice check,Which action posts a draft invoice?,B,Confirm posts the invoice.,1,Preview,Confirm,,
