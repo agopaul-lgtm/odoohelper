@@ -1,0 +1,2 @@
+# odoohelper
+Helper for Odoo
